@@ -2707,21 +2707,30 @@
     "google": {
       "rating": 0,
       "reviewCount": 0,
-      "description": "Soul Sanctuary. specializing in Energy Medicine / Reiki / Holistic. in the Energy Medicine & Alternative Healing category. located at Sioux Falls. Energy medicine + holistic healing"
+      "description": "Soul Sanctuary specializes in energy medicine, reiki, and holistic healing in Sioux Falls, SD."
     },
     "practice": {
-      "description": "Soul Sanctuary. specializing in Energy Medicine / Reiki / Holistic. in the Energy Medicine & Alternative Healing category. located at Sioux Falls. Energy medicine + holistic healing",
-      "newPatients": true
+      "description": "Soul Sanctuary specializes in energy medicine, reiki, and holistic healing in Sioux Falls, SD. Energy medicine and holistic healing services.",
+      "newPatients": true,
+      "about": [
+        "Soul Sanctuary offers energy medicine and reiki services in the Sioux Falls area. The practice focuses on holistic approaches to wellness and healing.",
+        "Energy medicine and reiki are complementary practices that some people seek for stress relief, emotional balance, and overall wellbeing.",
+        "For more information about services and availability, visit yoursoulsanctuary.org."
+      ]
     },
     "specialtyTags": [
       "Reiki Practitioner",
       "Energy Healer",
       "Reiki",
       "Energy Healing",
-      "Stress",
-      "Emotional Healing"
+      "Holistic Healing",
+      "Energy Medicine & Alternative Healing"
     ],
-    "services": [],
+    "services": [
+      "Reiki",
+      "Energy medicine",
+      "Holistic healing"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -2731,11 +2740,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/energy-medicine-alternative-healing/soul-sanctuary",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "soul-sanctuary",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-05T19:29:32.104Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-05T19:29:32.104Z"
     }
   },
   "soulheim": {
