@@ -2996,21 +2996,31 @@
     "google": {
       "rating": 4.8,
       "reviewCount": 238,
-      "description": "605 NINJA. specializing in Parkour / Ninja / Aerial Silks. in the Fitness & Movement Studios category. located at 2101 W 41st St Ste 41, Sioux Falls, SD 57105. Phone: (605) 550-8770. 238 reviews"
+      "description": "605 NINJA is a parkour, ninja, and aerial silks training studio in Sioux Falls, SD, rated 4.8 stars with 238 reviews."
     },
     "practice": {
-      "description": "605 NINJA. specializing in Parkour / Ninja / Aerial Silks. in the Fitness & Movement Studios category. located at 2101 W 41st St Ste 41, Sioux Falls, SD 57105. Phone: (605) 550-8770. 238 reviews",
-      "newPatients": true
+      "description": "605 NINJA specializes in parkour, ninja training, and aerial silks instruction in Sioux Falls. Located at 2101 W 41st St Ste 41, the facility offers movement-based fitness and training programs. Rated 4.8 stars with 238 reviews.",
+      "newPatients": true,
+      "about": [
+        "605 NINJA is a fitness and movement studio located in Sioux Falls, SD, specializing in parkour, ninja training, and aerial silks.",
+        "The facility is situated at 2101 W 41st St Ste 41, Sioux Falls, SD 57105.",
+        "The studio has a 4.8-star rating based on 238 customer reviews."
+      ]
     },
     "specialtyTags": [
-      "Fitness Instructor",
       "Parkour",
-      "Aerial Fitness",
+      "Ninja Training",
+      "Aerial Silks",
+      "Movement Training",
       "Fitness & Movement Studios",
-      "Parkour / Ninja / Aerial Silks",
-      "Fitness & Gyms"
+      "Sports Performance"
     ],
-    "services": [],
+    "services": [
+      "Parkour instruction",
+      "Ninja training",
+      "Aerial silks classes",
+      "Movement-based fitness"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -3020,11 +3030,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/sports-medicine/605-ninja",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "605-ninja",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "aloe-dance-fitness": {
@@ -3042,21 +3056,30 @@
     "google": {
       "rating": 4.6,
       "reviewCount": 0,
-      "description": "A.L.O.E. Dance Fitness. specializing in Dance/Aerobic Studios. in the Fitness & Movement Studios category. located at 5008 S Marion Rd. Zumba dance fitness"
+      "description": "A.L.O.E. Dance Fitness is a dance and aerobic fitness studio in Sioux Falls, SD with a 4.6 rating."
     },
     "practice": {
-      "description": "A.L.O.E. Dance Fitness. specializing in Dance/Aerobic Studios. in the Fitness & Movement Studios category. located at 5008 S Marion Rd. Zumba dance fitness",
-      "newPatients": true
+      "description": "A.L.O.E. Dance Fitness specializes in dance and aerobic fitness classes in Sioux Falls. Located at 5008 S Marion Rd, the studio offers Zumba dance fitness and related group movement classes.",
+      "newPatients": true,
+      "about": [
+        "A.L.O.E. Dance Fitness is a dance and aerobic fitness studio located in Sioux Falls, SD.",
+        "The studio specializes in dance-based fitness classes, including Zumba dance fitness.",
+        "Classes are designed as group fitness experiences focused on movement and aerobic exercise."
+      ]
     },
     "specialtyTags": [
-      "Dance Instructor",
       "Dance Fitness",
+      "Zumba",
+      "Aerobic Classes",
       "Group Fitness",
-      "Fitness & Movement Studios",
-      "Dance/Aerobic Studios",
-      "Fitness & Gyms"
+      "Dance Studio",
+      "Fitness & Movement Studios"
     ],
-    "services": [],
+    "services": [
+      "Dance fitness classes",
+      "Zumba dance fitness",
+      "Group aerobic classes"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -3066,11 +3089,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/fitness-studios/aloe-dance-fitness",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "name",
       "sourceSlug": "a-l-o-e-dance-fitness",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "amt-amy-miller-training": {
@@ -3088,21 +3115,29 @@
     "google": {
       "rating": 4.5,
       "reviewCount": 0,
-      "description": "AMT - Amy Miller Training. specializing in Yoga & Hot Fitness. in the Fitness & Movement Studios category. located at Sioux Falls. Phone: (605) XXXX-XXXX. Infrared heated fitness"
+      "description": "AMT - Amy Miller Training is a yoga and hot fitness studio in Sioux Falls, SD with a 4.5 rating."
     },
     "practice": {
-      "description": "AMT - Amy Miller Training. specializing in Yoga & Hot Fitness. in the Fitness & Movement Studios category. located at Sioux Falls. Phone: (605) XXXX-XXXX. Infrared heated fitness",
-      "newPatients": true
+      "description": "AMT - Amy Miller Training specializes in yoga and hot fitness classes in Sioux Falls. The studio offers infrared heated fitness options for members seeking movement and wellness.",
+      "newPatients": true,
+      "about": [
+        "AMT - Amy Miller Training is a fitness studio located in Sioux Falls, SD, focused on yoga and hot fitness programming.",
+        "The studio features infrared heated fitness classes as part of its offerings.",
+        "For more information about class schedules and membership options, visit their website or contact the studio directly."
+      ]
     },
     "specialtyTags": [
-      "Yoga Instructor",
       "Yoga",
-      "Stress",
-      "Flexibility",
-      "Back Pain",
+      "Hot Yoga",
+      "Infrared Heat Fitness",
+      "Group Fitness Classes",
       "Fitness & Movement Studios"
     ],
-    "services": [],
+    "services": [
+      "Heated yoga classes",
+      "Hot fitness classes",
+      "Infrared fitness"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -3112,11 +3147,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/fitness-studios/amt-amy-miller-training",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "amt-amy-miller-training",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "air-madness-trampoline-park": {
@@ -3180,21 +3219,30 @@
     "google": {
       "rating": 4.7,
       "reviewCount": 89,
-      "description": "All American Gymnastics Academy. specializing in Gymnastics + Ninja. in the Fitness & Movement Studios category. located at 7321 S Grasslands Pl, Sioux Falls, SD 57108. Phone: (605) 334-4311. 89 reviews"
+      "description": "All American Gymnastics Academy specializes in gymnastics and ninja training in Sioux Falls, SD, with a 4.7-star rating from 89 reviews."
     },
     "practice": {
-      "description": "All American Gymnastics Academy. specializing in Gymnastics + Ninja. in the Fitness & Movement Studios category. located at 7321 S Grasslands Pl, Sioux Falls, SD 57108. Phone: (605) 334-4311. 89 reviews",
-      "newPatients": true
+      "description": "All American Gymnastics Academy specializes in gymnastics and ninja training in Sioux Falls. Located at 7321 S Grasslands Pl, the studio serves the community with classes for various skill levels. (605) 334-4311. 4.7 stars, 89 reviews.",
+      "newPatients": true,
+      "about": [
+        "All American Gymnastics Academy is a gymnastics and ninja training facility located in Sioux Falls, SD.",
+        "The academy offers instruction in gymnastics and ninja disciplines for participants of different ages and abilities.",
+        "The studio is situated at 7321 S Grasslands Pl, Sioux Falls, SD 57108."
+      ]
     },
     "specialtyTags": [
-      "Gymnastics Coach",
       "Gymnastics",
-      "Fitness & Movement Studios",
-      "Gymnastics + Ninja",
-      "Fitness & Gyms",
-      "Sioux Falls"
+      "Ninja Training",
+      "Youth Fitness",
+      "Movement & Fitness",
+      "Gymnastics Instruction",
+      "Fitness Studios"
     ],
-    "services": [],
+    "services": [
+      "Gymnastics classes",
+      "Ninja training",
+      "Movement instruction"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -3204,11 +3252,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/fitness-studios/all-american-gymnastics-academy",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "all-american-gymnastics-academy",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "anytime-fitness-north": {
@@ -3410,21 +3462,30 @@
     "google": {
       "rating": 4.6,
       "reviewCount": 0,
-      "description": "Burn Boot Camp East. specializing in Boot Camp/HIIT. in the Fitness & Movement Studios category. located at 5101 E Rosa Parks Pl. Phone: (605) 496-9584. HIIT boot camp workouts"
+      "description": "Burn Boot Camp East is a HIIT boot camp fitness studio in Sioux Falls, SD with a 4.6 Google rating."
     },
     "practice": {
-      "description": "Burn Boot Camp East. specializing in Boot Camp/HIIT. in the Fitness & Movement Studios category. located at 5101 E Rosa Parks Pl. Phone: (605) 496-9584. HIIT boot camp workouts",
-      "newPatients": true
+      "description": "Burn Boot Camp East specializes in high-intensity interval training (HIIT) boot camp workouts. Located at 5101 E Rosa Parks Pl in Sioux Falls, SD, the facility offers group fitness classes designed for cardiovascular conditioning and strength training.",
+      "newPatients": true,
+      "about": [
+        "Burn Boot Camp East is a fitness studio offering HIIT boot camp classes in Sioux Falls. The facility is located at 5101 E Rosa Parks Pl and can be reached at (605) 496-9584.",
+        "The studio specializes in high-intensity interval training workouts delivered in a group boot camp format. Classes are designed to combine cardio and strength training elements.",
+        "With a Google rating of 4.6, the facility serves the Sioux Falls community. More information about class schedules and membership options is available on their website."
+      ]
     },
     "specialtyTags": [
-      "Fitness Coach",
       "HIIT Training",
       "Boot Camp",
-      "Fitness Goals",
-      "Weight Management",
-      "Fitness & Movement Studios"
+      "Fitness Coach",
+      "Group Fitness Classes",
+      "Cardio & Strength",
+      "Sioux Falls"
     ],
-    "services": [],
+    "services": [
+      "HIIT boot camp workouts",
+      "Group fitness classes",
+      "High-intensity interval training"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -3434,11 +3495,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/sports-medicine/burn-boot-camp-east",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "burn-boot-camp-east",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "burn-boot-camp-south": {
@@ -3456,21 +3521,30 @@
     "google": {
       "rating": 4.6,
       "reviewCount": 0,
-      "description": "Burn Boot Camp South. specializing in Boot Camp/HIIT. in the Fitness & Movement Studios category. located at 7640 S Louise Ave. Phone: (605) 496-9584. HIIT boot camp workouts"
+      "description": "Burn Boot Camp South is a HIIT boot camp fitness studio in Sioux Falls with a 4.6 Google rating."
     },
     "practice": {
-      "description": "Burn Boot Camp South. specializing in Boot Camp/HIIT. in the Fitness & Movement Studios category. located at 7640 S Louise Ave. Phone: (605) 496-9584. HIIT boot camp workouts",
-      "newPatients": true
+      "description": "Burn Boot Camp South specializes in high-intensity interval training (HIIT) boot camp workouts. Located at 7640 S Louise Ave in Sioux Falls, the facility offers group fitness classes designed for cardiovascular conditioning and strength training.",
+      "newPatients": true,
+      "about": [
+        "Burn Boot Camp South is a HIIT boot camp facility located in Sioux Falls, SD. The studio focuses on high-intensity interval training workouts delivered in a group class format.",
+        "The facility is rated 4.6 on Google, reflecting customer experience with their boot camp programming.",
+        "Classes combine cardio and strength training elements typical of HIIT boot camp formats."
+      ]
     },
     "specialtyTags": [
-      "Fitness Coach",
       "HIIT Training",
       "Boot Camp",
-      "Fitness Goals",
-      "Weight Management",
-      "Fitness & Movement Studios"
+      "Group Fitness",
+      "Fitness Coach",
+      "Cardio Training",
+      "Strength Training"
     ],
-    "services": [],
+    "services": [
+      "HIIT boot camp classes",
+      "Group fitness workouts",
+      "High-intensity interval training"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -3480,11 +3554,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/sports-medicine/burn-boot-camp-south",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "burn-boot-camp-south",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "bwell-fitness": {
@@ -3732,21 +3810,30 @@
     "google": {
       "rating": 4.7,
       "reviewCount": 30,
-      "description": "CrossFit Sioux Falls. specializing in CrossFit. in the Fitness & Movement Studios category. located at 3505 S Phillips Ave, Sioux Falls, SD 57105. Phone: (605) 505-0002. 30 reviews"
+      "description": "CrossFit Sioux Falls specializes in CrossFit training, located at 3505 S Phillips Ave, Sioux Falls, SD 57105, rated 4.7 stars."
     },
     "practice": {
-      "description": "CrossFit Sioux Falls. specializing in CrossFit. in the Fitness & Movement Studios category. located at 3505 S Phillips Ave, Sioux Falls, SD 57105. Phone: (605) 505-0002. 30 reviews",
-      "newPatients": true
+      "description": "CrossFit Sioux Falls specializes in CrossFit training and conditioning. Located at 3505 S Phillips Ave, Sioux Falls, SD 57105. Rated 4.7 stars with 30 reviews.",
+      "newPatients": true,
+      "about": [
+        "CrossFit Sioux Falls is a fitness studio specializing in CrossFit programming and training.",
+        "The studio is located at 3505 S Phillips Ave in Sioux Falls, SD 57105.",
+        "Contact CrossFit Sioux Falls at (605) 505-0002 for more information about classes and membership."
+      ]
     },
     "specialtyTags": [
-      "CrossFit Coach",
       "CrossFit",
+      "Fitness Training",
       "Group Fitness",
+      "Strength & Conditioning",
       "Fitness Goals",
-      "Fitness & Movement Studios",
-      "Fitness & Gyms"
+      "Fitness & Movement Studios"
     ],
-    "services": [],
+    "services": [
+      "CrossFit classes",
+      "Fitness conditioning",
+      "Group training"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -3756,11 +3843,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/fitness-studios/crossfit-sioux-falls",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "crossfit-sioux-falls",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "crunch-fitness": {
@@ -4070,21 +4161,30 @@
     "google": {
       "rating": 4.4,
       "reviewCount": 0,
-      "description": "EmBe Aquatics. specializing in Swimming & Aquatic. in the Fitness & Movement Studios category. located at Sioux Falls. Swim lessons & training"
+      "description": "EmBe Aquatics specializes in swimming and aquatic fitness in Sioux Falls, rated 4.4 stars."
     },
     "practice": {
-      "description": "EmBe Aquatics. specializing in Swimming & Aquatic. in the Fitness & Movement Studios category. located at Sioux Falls. Swim lessons & training",
-      "newPatients": true
+      "description": "EmBe Aquatics specializes in swimming and aquatic fitness in Sioux Falls. They offer swim lessons and training programs.",
+      "newPatients": true,
+      "about": [
+        "EmBe Aquatics is located in Sioux Falls and focuses on swimming and aquatic-based fitness and movement.",
+        "The facility provides swim lessons and training services for participants interested in aquatic activities.",
+        "As a sports medicine and performance-focused provider, EmBe Aquatics serves the local community with water-based instruction."
+      ]
     },
     "specialtyTags": [
       "Swim Instructor",
       "Aquatic Fitness",
       "Swim Lessons",
-      "Fitness & Movement Studios",
       "Swimming & Aquatic",
-      "Fitness & Gyms"
+      "Fitness & Movement Studios",
+      "Sioux Falls"
     ],
-    "services": [],
+    "services": [
+      "Swim lessons",
+      "Aquatic training",
+      "Swimming instruction"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -4094,11 +4194,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/sports-medicine/embe-aquatics",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "embe-aquatics",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "exercise-coach": {
@@ -4176,21 +4280,32 @@
     "google": {
       "rating": 4.5,
       "reviewCount": 0,
-      "description": "FORM Fitness Studio. specializing in Hot Yoga & Fitness. in the Fitness & Movement Studios category. located at 2210 W 69th St #150. Phone: (605) 359-7131. Barre yoga pilates TRX"
+      "description": "FORM Fitness Studio specializes in hot yoga and fitness classes in Sioux Falls, SD, with a 4.5 rating."
     },
     "practice": {
-      "description": "FORM Fitness Studio. specializing in Hot Yoga & Fitness. in the Fitness & Movement Studios category. located at 2210 W 69th St #150. Phone: (605) 359-7131. Barre yoga pilates TRX",
-      "newPatients": true
+      "description": "FORM Fitness Studio specializes in hot yoga and fitness classes in Sioux Falls. Located at 2210 W 69th St #150, the studio offers barre, yoga, pilates, and TRX.",
+      "newPatients": true,
+      "about": [
+        "FORM Fitness Studio is a fitness and movement studio located in Sioux Falls, SD, specializing in hot yoga and fitness classes.",
+        "The studio offers a variety of class formats including barre, yoga, pilates, and TRX training.",
+        "Located at 2210 W 69th St #150, FORM Fitness Studio can be reached at (605) 359-7131 for class schedules and inquiries."
+      ]
     },
     "specialtyTags": [
-      "Yoga Instructor",
-      "Yoga",
-      "Stress",
-      "Flexibility",
-      "Back Pain",
+      "Hot Yoga",
+      "Barre",
+      "Pilates",
+      "TRX Training",
+      "Fitness Classes",
+      "Group Fitness",
       "Fitness & Movement Studios"
     ],
-    "services": [],
+    "services": [
+      "Hot yoga classes",
+      "Barre fitness",
+      "Pilates",
+      "TRX training"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -4200,11 +4315,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/fitness-studios/form-fitness-studio",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "form-fitness-studio",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "form-fitness-studio-boutique": {
@@ -4222,21 +4341,32 @@
     "google": {
       "rating": 4.9,
       "reviewCount": 49,
-      "description": "FORM Fitness Studio + Boutique. specializing in Boutique Multi-Modality (barre/yoga/TRX/reformer). in the Fitness & Movement Studios category. located at 2210 W 69th St Ste 150, Sioux Falls, SD 57108. Phone: (605) 359-7131. Strong VGL fit; 49 reviews"
+      "description": "FORM Fitness Studio + Boutique is a boutique fitness studio in Sioux Falls offering barre, yoga, TRX, and reformer classes, rated 4.9 stars."
     },
     "practice": {
-      "description": "FORM Fitness Studio + Boutique. specializing in Boutique Multi-Modality (barre/yoga/TRX/reformer). in the Fitness & Movement Studios category. located at 2210 W 69th St Ste 150, Sioux Falls, SD 57108. Phone: (605) 359-7131. Strong VGL fit; 49 reviews",
-      "newPatients": true
+      "description": "FORM Fitness Studio + Boutique specializes in boutique multi-modality fitness classes including barre, yoga, TRX, and reformer. Located in Sioux Falls with a 4.9 rating across 49 reviews.",
+      "newPatients": true,
+      "about": [
+        "FORM Fitness Studio + Boutique offers a variety of group fitness classes combining multiple movement modalities in one studio setting.",
+        "The studio is located at 2210 W 69th St Ste 150 in Sioux Falls, SD and can be reached at (605) 359-7131.",
+        "Class offerings include barre, yoga, TRX suspension training, and reformer pilates."
+      ]
     },
     "specialtyTags": [
-      "Fitness Instructor",
       "Barre",
+      "Yoga",
+      "TRX",
+      "Reformer Pilates",
       "Group Fitness",
-      "Fitness Goals",
-      "VGL Partner",
+      "Boutique Fitness",
       "Fitness & Movement Studios"
     ],
-    "services": [],
+    "services": [
+      "Barre classes",
+      "Yoga classes",
+      "TRX suspension training",
+      "Reformer pilates classes"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -4246,11 +4376,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/fitness-studios/form-fitness-studio-boutique",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "form-fitness-studio-boutique",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "fitlife-gym": {
@@ -4268,21 +4402,29 @@
     "google": {
       "rating": 4.4,
       "reviewCount": 0,
-      "description": "FitLife Gym. specializing in Fitness & Personal Training. in the Fitness & Movement Studios category. located at 915 S Marion Rd. Personal training & nutrition"
+      "description": "FitLife Gym is a fitness studio specializing in personal training and nutrition in Sioux Falls, SD, with a 4.4 Google rating."
     },
     "practice": {
-      "description": "FitLife Gym. specializing in Fitness & Personal Training. in the Fitness & Movement Studios category. located at 915 S Marion Rd. Personal training & nutrition",
-      "newPatients": true
+      "description": "FitLife Gym specializes in fitness and personal training at 915 S Marion Rd in Sioux Falls, SD. The facility offers personal training and nutrition services to support fitness goals.",
+      "newPatients": true,
+      "about": [
+        "FitLife Gym is a fitness studio located in Sioux Falls, SD, focused on personal training and fitness support.",
+        "The gym offers personal training services designed to help members work toward their fitness goals.",
+        "Nutrition guidance is available as part of the gym's service offerings."
+      ]
     },
     "specialtyTags": [
-      "Personal Trainer",
-      "Fitness Coach",
       "Personal Training",
-      "Group Fitness",
-      "Weight Management",
-      "Fitness Goals"
+      "Fitness Goals",
+      "Nutrition Guidance",
+      "Fitness & Movement Studios",
+      "Gym"
     ],
-    "services": [],
+    "services": [
+      "Personal training",
+      "Nutrition services",
+      "Fitness coaching"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -4292,11 +4434,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/fitness-studios/fitlife-gym",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "fitlife-gym",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "flex-factory": {
@@ -4314,21 +4460,31 @@
     "google": {
       "rating": 4.7,
       "reviewCount": 0,
-      "description": "Flex Factory. specializing in Strength / Bodybuilding Gym. in the Fitness & Movement Studios category. located at 101 N Kiwanis Ave, Sioux Falls, SD 57104. 24/7; plate-loaded; high-end equipment"
+      "description": "Flex Factory is a strength and bodybuilding gym in Sioux Falls, SD with 24/7 access and high-end plate-loaded equipment."
     },
     "practice": {
-      "description": "Flex Factory. specializing in Strength / Bodybuilding Gym. in the Fitness & Movement Studios category. located at 101 N Kiwanis Ave, Sioux Falls, SD 57104. 24/7; plate-loaded; high-end equipment",
-      "newPatients": true
+      "description": "Flex Factory is a strength and bodybuilding gym located at 101 N Kiwanis Ave in Sioux Falls, SD. The facility offers 24/7 access, plate-loaded equipment, and high-end gym amenities.",
+      "newPatients": true,
+      "about": [
+        "Flex Factory specializes in strength training and bodybuilding in Sioux Falls. The gym is open 24/7 to accommodate varied schedules.",
+        "The facility features plate-loaded equipment and high-end gym machines designed for serious strength training and muscle development.",
+        "Located at 101 N Kiwanis Ave, Flex Factory serves the Sioux Falls community with dedicated strength and bodybuilding resources."
+      ]
     },
     "specialtyTags": [
-      "Personal Trainer",
       "Strength Training",
-      "Fitness Goals",
-      "24/7 Available",
+      "Bodybuilding",
+      "Weight Training",
+      "Gym",
       "Fitness & Movement Studios",
-      "Strength / Bodybuilding Gym"
+      "Muscle Development"
     ],
-    "services": [],
+    "services": [
+      "Strength training",
+      "Bodybuilding",
+      "24/7 gym access",
+      "Plate-loaded equipment"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -4338,11 +4494,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/fitness-studios/flex-factory",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "flex-factory",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "forged-strength": {
@@ -4420,21 +4580,30 @@
     "google": {
       "rating": 4.9,
       "reviewCount": 0,
-      "description": "Frontier Climbing & Fitness. specializing in Rock Climbing. in the Fitness & Movement Studios category. located at 5045 Grant St. 150+ routes 58-foot walls"
+      "description": "Frontier Climbing & Fitness is a rock climbing gym in Sioux Falls, SD with 150+ routes and 58-foot walls, rated 4.9 stars."
     },
     "practice": {
-      "description": "Frontier Climbing & Fitness. specializing in Rock Climbing. in the Fitness & Movement Studios category. located at 5045 Grant St. 150+ routes 58-foot walls",
-      "newPatients": true
+      "description": "Frontier Climbing & Fitness specializes in rock climbing in the Fitness & Movement Studios category, located at 5045 Grant St in Sioux Falls, SD. The facility features 150+ routes and 58-foot walls.",
+      "newPatients": true,
+      "about": [
+        "Frontier Climbing & Fitness is a rock climbing gym located in Sioux Falls. The facility offers a range of climbing routes and walls for climbers of different skill levels.",
+        "The gym features 150+ climbing routes and 58-foot walls, providing varied terrain and difficulty levels for practice and training.",
+        "Visit frontierclimbing.com/climbing/ for more information about the facility, hours, and membership options."
+      ]
     },
     "specialtyTags": [
-      "Climbing Instructor",
       "Rock Climbing",
+      "Climbing Gym",
+      "Indoor Climbing",
       "Fitness & Movement Studios",
-      "Fitness & Gyms",
-      "Sioux Falls",
-      "South Dakota"
+      "Climbing Routes",
+      "Climbing Walls"
     ],
-    "services": [],
+    "services": [
+      "Rock climbing",
+      "Indoor climbing routes",
+      "Climbing wall access"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -4444,11 +4613,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/fitness-studios/frontier-climbing-fitness",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "frontier-climbing-fitness",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "frontier-climbing-and-fitness": {
@@ -4466,21 +4639,29 @@
     "google": {
       "rating": 4.6,
       "reviewCount": 184,
-      "description": "Frontier Climbing and Fitness. specializing in Rock Climbing Gym. in the Fitness & Movement Studios category. located at 5045 Grant St Ste B, Sioux Falls, SD 57110. Phone: (605) 305-4500. 184 reviews"
+      "description": "Frontier Climbing and Fitness is a rock climbing gym in Sioux Falls, SD with a 4.6 star rating from 184 reviews."
     },
     "practice": {
-      "description": "Frontier Climbing and Fitness. specializing in Rock Climbing Gym. in the Fitness & Movement Studios category. located at 5045 Grant St Ste B, Sioux Falls, SD 57110. Phone: (605) 305-4500. 184 reviews",
-      "newPatients": true
+      "description": "Frontier Climbing and Fitness is a rock climbing gym located in Sioux Falls, SD. The facility specializes in climbing and fitness activities.",
+      "newPatients": true,
+      "about": [
+        "Frontier Climbing and Fitness operates a rock climbing gym in Sioux Falls. The facility is located at 5045 Grant St Ste B.",
+        "The gym has a 4.6 star rating based on 184 reviews from the local community.",
+        "Contact the facility at (605) 305-4500 for information about memberships, hours, and climbing wall access."
+      ]
     },
     "specialtyTags": [
-      "Climbing Instructor",
       "Rock Climbing",
-      "Fitness & Movement Studios",
-      "Rock Climbing Gym",
-      "Fitness & Gyms",
-      "Sioux Falls"
+      "Climbing Gym",
+      "Fitness",
+      "Indoor Climbing",
+      "Fitness & Movement Studios"
     ],
-    "services": [],
+    "services": [
+      "Rock climbing",
+      "Climbing wall access",
+      "Fitness activities"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -4490,11 +4671,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/fitness-studios/frontier-climbing-and-fitness",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "frontier-climbing-and-fitness",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "greatlife-41st-sertoma": {
@@ -4711,21 +4896,29 @@
     "google": {
       "rating": 5,
       "reviewCount": 147,
-      "description": "Ignite Fitness Studio. specializing in Hot Yoga + Strength. in the Fitness & Movement Studios category. located at 6144 S Lyncrest Ave, Sioux Falls, SD 57108. Phone: (605) 271-0382. 147 reviews; strong community"
+      "description": "Ignite Fitness Studio specializes in hot yoga and strength training in Sioux Falls, SD, with a 5-star rating from 147 reviews."
     },
     "practice": {
-      "description": "Ignite Fitness Studio. specializing in Hot Yoga + Strength. in the Fitness & Movement Studios category. located at 6144 S Lyncrest Ave, Sioux Falls, SD 57108. Phone: (605) 271-0382. 147 reviews; strong community",
-      "newPatients": true
+      "description": "Ignite Fitness Studio specializes in hot yoga and strength training in Sioux Falls. Located at 6144 S Lyncrest Ave with 147 reviews and a 5-star rating.",
+      "newPatients": true,
+      "about": [
+        "Ignite Fitness Studio offers hot yoga and strength training classes in Sioux Falls, SD. The studio is located at 6144 S Lyncrest Ave.",
+        "The studio has built a strong community with 147 reviews and maintains a 5-star rating.",
+        "For more information or to schedule a class, contact the studio at (605) 271-0382."
+      ]
     },
     "specialtyTags": [
-      "Yoga Instructor",
-      "Yoga",
-      "Stress",
-      "Flexibility",
-      "Back Pain",
+      "Hot Yoga",
+      "Strength Training",
+      "Yoga Classes",
+      "Group Fitness",
       "Fitness & Movement Studios"
     ],
-    "services": [],
+    "services": [
+      "Hot yoga classes",
+      "Strength training",
+      "Group fitness classes"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -4735,11 +4928,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/fitness-studios/ignite-fitness-studio",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "ignite-fitness-studio",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "joy-collective-yoga-studio": {
@@ -4757,21 +4954,29 @@
     "google": {
       "rating": 4.9,
       "reviewCount": 45,
-      "description": "Joy Collective Yoga Studio. specializing in Yoga + Teacher Training. in the Fitness & Movement Studios category. located at 319 N Main Ave #1, Sioux Falls, SD 57103. Phone: (605) 937-8952. 45 reviews; yoga teacher training"
+      "description": "Joy Collective Yoga Studio specializes in yoga and teacher training in Sioux Falls, rated 4.9 stars with 45 reviews."
     },
     "practice": {
-      "description": "Joy Collective Yoga Studio. specializing in Yoga + Teacher Training. in the Fitness & Movement Studios category. located at 319 N Main Ave #1, Sioux Falls, SD 57103. Phone: (605) 937-8952. 45 reviews; yoga teacher training",
-      "newPatients": true
+      "description": "Joy Collective Yoga Studio specializes in yoga and teacher training in Sioux Falls. Located at 319 N Main Ave #1, the studio offers classes and yoga instructor certification programs. Rated 4.9 stars with 45 reviews.",
+      "newPatients": true,
+      "about": [
+        "Joy Collective Yoga Studio is a yoga and teacher training studio located in downtown Sioux Falls at 319 N Main Ave #1.",
+        "The studio specializes in yoga instruction and yoga teacher training programs.",
+        "Contact the studio at (605) 937-8952 for class schedules, teacher training details, and enrollment information."
+      ]
     },
     "specialtyTags": [
-      "Yoga Instructor",
       "Yoga",
-      "Stress",
-      "Flexibility",
-      "Back Pain",
-      "Fitness & Movement Studios"
+      "Yoga Teacher Training",
+      "Yoga Instructor",
+      "Fitness & Movement Studios",
+      "Yoga Classes"
     ],
-    "services": [],
+    "services": [
+      "Yoga classes",
+      "Yoga teacher training",
+      "Yoga instruction"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -4781,11 +4986,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/fitness-studios/joy-collective-yoga-studio",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "joy-collective-yoga-studio",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "kb-fit-training": {
@@ -4955,21 +5164,30 @@
     "google": {
       "rating": 4.7,
       "reviewCount": 47,
-      "description": "Los Campeones. specializing in Powerlifting / Strongman / Competitions. in the Fitness & Movement Studios category. located at 3400 S Sheldon Ln, Sioux Falls, SD 57105. Phone: (605) 261-9986. Competition events; 47 reviews"
+      "description": "Los Campeones, a powerlifting and strongman competition facility in Sioux Falls, SD, rated 4.7 stars."
     },
     "practice": {
-      "description": "Los Campeones. specializing in Powerlifting / Strongman / Competitions. in the Fitness & Movement Studios category. located at 3400 S Sheldon Ln, Sioux Falls, SD 57105. Phone: (605) 261-9986. Competition events; 47 reviews",
-      "newPatients": true
+      "description": "Los Campeones specializes in powerlifting, strongman, and competitive lifting in Sioux Falls. Located at 3400 S Sheldon Ln with a 4.7-star rating from 47 reviews.",
+      "newPatients": true,
+      "about": [
+        "Los Campeones is a fitness and movement studio in Sioux Falls focused on powerlifting, strongman training, and competition preparation.",
+        "The facility serves athletes and competitors interested in strength sports and lifting competitions.",
+        "Located at 3400 S Sheldon Ln, Sioux Falls, SD 57105. Phone: (605) 261-9986."
+      ]
     },
     "specialtyTags": [
-      "Strength Coach",
       "Powerlifting",
-      "Strength Training",
+      "Strongman Training",
+      "Strength Sports",
+      "Competition Training",
       "Fitness & Movement Studios",
-      "Powerlifting / Strongman / Competitions",
-      "Fitness & Gyms"
+      "Sioux Falls"
     ],
-    "services": [],
+    "services": [
+      "Powerlifting training",
+      "Strongman competition preparation",
+      "Strength training"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -4979,11 +5197,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/sports-medicine/los-campeones",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "los-campeones",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "los-campeones-gym": {
@@ -5001,21 +5223,30 @@
     "google": {
       "rating": 4.5,
       "reviewCount": 0,
-      "description": "Los Campeones Gym. specializing in Gyms & Fitness Centers. in the Fitness & Movement Studios category. located at Multiple Locations. Expert personal trainers"
+      "description": "Los Campeones Gym is a gyms and fitness centers facility with multiple locations in Sioux Falls, SD, rated 4.5 stars."
     },
     "practice": {
-      "description": "Los Campeones Gym. specializing in Gyms & Fitness Centers. in the Fitness & Movement Studios category. located at Multiple Locations. Expert personal trainers",
-      "newPatients": true
+      "description": "Los Campeones Gym specializes in gyms and fitness centers with multiple locations in Sioux Falls, SD. The facility features expert personal trainers to support fitness goals.",
+      "newPatients": true,
+      "about": [
+        "Los Campeones Gym operates multiple locations throughout Sioux Falls, SD, serving the local fitness community.",
+        "The gym employs expert personal trainers available to assist members with their fitness needs and goals.",
+        "With a 4.5 rating, Los Campeones Gym is a recognized fitness facility in the Sioux Falls area."
+      ]
     },
     "specialtyTags": [
       "Personal Trainer",
       "Fitness Coach",
       "Personal Training",
-      "Group Fitness",
-      "Weight Management",
-      "Fitness Goals"
+      "Gyms & Fitness Centers",
+      "Fitness Goals",
+      "Fitness & Movement Studios"
     ],
-    "services": [],
+    "services": [
+      "Personal training",
+      "Gym membership",
+      "Fitness coaching"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -5025,11 +5256,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/fitness-studios/los-campeones-gym",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "los-campeones-gym",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "midco-aquatic-center": {
@@ -5047,21 +5282,31 @@
     "google": {
       "rating": 4.1,
       "reviewCount": 24,
-      "description": "Midco Aquatic Center. specializing in Aquatic / Swim / Community Rec. in the Fitness & Movement Studios category. located at 1601 S Western Ave, Sioux Falls, SD 57105. Phone: (605) 367-7665. 1,024 reviews; city facility"
+      "description": "Midco Aquatic Center is a community aquatic facility in Sioux Falls, SD with a 4.1 rating, located at 1601 S Western Ave."
     },
     "practice": {
-      "description": "Midco Aquatic Center. specializing in Aquatic / Swim / Community Rec. in the Fitness & Movement Studios category. located at 1601 S Western Ave, Sioux Falls, SD 57105. Phone: (605) 367-7665. 1,024 reviews; city facility",
-      "newPatients": true
+      "description": "Midco Aquatic Center is a community aquatic facility in Sioux Falls specializing in swimming and water-based activities. Located at 1601 S Western Ave, the center serves the local community with aquatic programming and recreation.",
+      "newPatients": true,
+      "about": [
+        "Midco Aquatic Center is a public aquatic facility located in Sioux Falls, SD. The center is situated at 1601 S Western Ave and serves as a community resource for swimming and water-based activities.",
+        "The facility specializes in aquatic and swim programming as part of the broader sports medicine and fitness community. It operates as a city facility open to the public.",
+        "For more information about programs, hours, and availability, contact the center directly at (605) 367-7665."
+      ]
     },
     "specialtyTags": [
-      "Swim Instructor",
-      "Aquatic Fitness",
-      "Swim Lessons",
-      "Fitness & Movement Studios",
-      "Aquatic / Swim / Community Rec",
-      "Fitness & Gyms"
+      "Aquatic Center",
+      "Swimming",
+      "Community Recreation",
+      "Water-Based Fitness",
+      "Swim Programs",
+      "Sioux Falls"
     ],
-    "services": [],
+    "services": [
+      "Aquatic programming",
+      "Swimming",
+      "Water recreation",
+      "Community aquatic activities"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -5071,11 +5316,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/sports-medicine/midco-aquatic-center",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "midco-aquatic-center",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "midwest-martial-arts-academy": {
@@ -5093,21 +5342,33 @@
     "google": {
       "rating": 4.7,
       "reviewCount": 0,
-      "description": "Midwest Martial Arts Academy. specializing in Martial Arts / Boxing. in the Fitness & Movement Studios category. located at Sioux Falls. Muay Thai Judo Brazilian Jiu Jitsu"
+      "description": "Midwest Martial Arts Academy specializes in martial arts and boxing in Sioux Falls, SD, with a 4.7 rating."
     },
     "practice": {
-      "description": "Midwest Martial Arts Academy. specializing in Martial Arts / Boxing. in the Fitness & Movement Studios category. located at Sioux Falls. Muay Thai Judo Brazilian Jiu Jitsu",
-      "newPatients": true
+      "description": "Midwest Martial Arts Academy specializes in martial arts and boxing instruction in Sioux Falls. Offerings include Muay Thai, Judo, and Brazilian Jiu Jitsu.",
+      "newPatients": true,
+      "about": [
+        "Midwest Martial Arts Academy is a martial arts and boxing fitness studio located in Sioux Falls, SD.",
+        "The academy offers instruction in multiple martial arts disciplines including Muay Thai, Judo, and Brazilian Jiu Jitsu.",
+        "The facility serves the Sioux Falls community with martial arts training and fitness programming."
+      ]
     },
     "specialtyTags": [
-      "Martial Arts Instructor",
       "Martial Arts",
       "Boxing",
-      "Fitness Goals",
+      "Muay Thai",
+      "Judo",
+      "Brazilian Jiu Jitsu",
       "Self-Defense",
       "Fitness & Movement Studios"
     ],
-    "services": [],
+    "services": [
+      "Martial arts instruction",
+      "Boxing training",
+      "Muay Thai classes",
+      "Judo instruction",
+      "Brazilian Jiu Jitsu training"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -5117,11 +5378,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/fitness-studios/midwest-martial-arts-academy",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "midwest-martial-arts-academy",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "mōtiv-fitness": {
@@ -5139,21 +5404,30 @@
     "google": {
       "rating": 4.4,
       "reviewCount": 0,
-      "description": "Mōtiv Fitness. specializing in Barre & Cycle Hybrid. in the Fitness & Movement Studios category. located at Sioux Falls. 30/30 cycle and barre hybrid"
+      "description": "Mōtiv Fitness is a barre and cycle hybrid fitness studio in Sioux Falls, SD with a 4.4 rating."
     },
     "practice": {
-      "description": "Mōtiv Fitness. specializing in Barre & Cycle Hybrid. in the Fitness & Movement Studios category. located at Sioux Falls. 30/30 cycle and barre hybrid",
-      "newPatients": true
+      "description": "Mōtiv Fitness specializes in barre and cycle hybrid classes in Sioux Falls. The studio offers 30/30 cycle and barre hybrid workouts combining cardio and strength training.",
+      "newPatients": true,
+      "about": [
+        "Mōtiv Fitness is a fitness studio located in Sioux Falls, SD offering barre and cycle hybrid classes.",
+        "The studio's 30/30 format combines cycle and barre exercises in a single workout session.",
+        "Classes blend cardio conditioning from cycling with strength and flexibility work from barre."
+      ]
     },
     "specialtyTags": [
-      "Fitness Instructor",
-      "Barre",
+      "Barre Classes",
+      "Cycle Classes",
+      "Hybrid Fitness",
       "Group Fitness",
-      "Fitness Goals",
-      "Fitness & Movement Studios",
-      "Barre & Cycle Hybrid"
+      "Cardio & Strength",
+      "Fitness & Movement Studios"
     ],
-    "services": [],
+    "services": [
+      "Barre and cycle hybrid classes",
+      "30/30 cycle and barre workouts",
+      "Group fitness classes"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -5163,11 +5437,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/fitness-studios/mōtiv-fitness",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "name",
       "sourceSlug": "m-tiv-fitness",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "next-edge-academy": {
@@ -5185,21 +5463,32 @@
     "google": {
       "rating": 4.9,
       "reviewCount": 70,
-      "description": "Next Edge Academy. specializing in MMA / Martial Arts. in the Fitness & Movement Studios category. located at 909 E 8th St, Sioux Falls, SD 57103. Phone: (605) 740-5955. 70 reviews; women's MMA"
+      "description": "Next Edge Academy specializes in MMA and martial arts training in Sioux Falls, SD, with a 4.9 rating from 70 reviews."
     },
     "practice": {
-      "description": "Next Edge Academy. specializing in MMA / Martial Arts. in the Fitness & Movement Studios category. located at 909 E 8th St, Sioux Falls, SD 57103. Phone: (605) 740-5955. 70 reviews; women's MMA",
-      "newPatients": true
+      "description": "Next Edge Academy specializes in MMA and martial arts training in Sioux Falls. Located at 909 E 8th St, the studio offers instruction for both competitive and fitness-focused participants, including women's MMA programs.",
+      "newPatients": true,
+      "about": [
+        "Next Edge Academy is an MMA and martial arts fitness studio located in Sioux Falls, SD. The facility serves the local community with specialized instruction in mixed martial arts and related combat sports.",
+        "The studio maintains a 4.9 rating based on 70 reviews, reflecting consistent feedback from members and participants.",
+        "Next Edge Academy offers programming that serves both competitive athletes and fitness-focused individuals interested in martial arts training."
+      ]
     },
     "specialtyTags": [
-      "Martial Arts Instructor",
       "Martial Arts",
-      "Boxing",
-      "Fitness Goals",
+      "MMA",
+      "Mixed Martial Arts",
+      "Martial Arts Instructor",
+      "Women's MMA",
       "Self-Defense",
-      "Women'S Health"
+      "Fitness & Movement Studios"
     ],
-    "services": [],
+    "services": [
+      "MMA training",
+      "Martial arts instruction",
+      "Women's MMA classes",
+      "Combat sports fitness"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -5209,11 +5498,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/fitness-studios/next-edge-academy",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "next-edge-academy",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "orangetheory-fitness": {
@@ -5231,21 +5524,30 @@
     "google": {
       "rating": 0,
       "reviewCount": 0,
-      "description": "Orangetheory Fitness. specializing in Group Fitness (Franchise). in the Fitness & Movement Studios category. located at 419 W 85th St, Sioux Falls, SD 57108. Phone: (605) 274-7700. Heart-rate zone training"
+      "description": "Orangetheory Fitness group fitness studio in Sioux Falls specializing in heart-rate zone training."
     },
     "practice": {
-      "description": "Orangetheory Fitness. specializing in Group Fitness (Franchise). in the Fitness & Movement Studios category. located at 419 W 85th St, Sioux Falls, SD 57108. Phone: (605) 274-7700. Heart-rate zone training",
-      "newPatients": true
+      "description": "Orangetheory Fitness specializes in group fitness classes using heart-rate zone training. Located in Sioux Falls, the franchise offers structured workout programs designed around cardiovascular performance and fitness goals.",
+      "newPatients": true,
+      "about": [
+        "Orangetheory Fitness is a group fitness franchise located at 419 W 85th St in Sioux Falls, SD. The studio offers heart-rate zone training as a core component of its fitness programming.",
+        "Heart-rate zone training uses real-time heart rate monitoring to help participants work at appropriate intensity levels during group fitness classes. This approach is designed to optimize cardiovascular training and fitness outcomes.",
+        "The facility operates as part of the Orangetheory Fitness franchise network, which focuses on group-based fitness instruction and performance tracking."
+      ]
     },
     "specialtyTags": [
-      "Personal Trainer",
-      "Fitness Coach",
-      "Personal Training",
       "Group Fitness",
-      "Weight Management",
-      "Fitness Goals"
+      "Heart-Rate Zone Training",
+      "Fitness & Movement Studios",
+      "Cardiovascular Training",
+      "Fitness Classes",
+      "Sioux Falls"
     ],
-    "services": [],
+    "services": [
+      "Group fitness classes",
+      "Heart-rate zone training",
+      "Fitness instruction"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -5255,11 +5557,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/sports-medicine/orangetheory-fitness",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "orangetheory-fitness",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "origin-strength": {
@@ -5719,21 +6025,31 @@
     "google": {
       "rating": 5,
       "reviewCount": 348,
-      "description": "SISU Fit. specializing in Premium Gym + Personal Training + Kinstretch. in the Fitness & Movement Studios category. located at 324 N Reid Pl, Sioux Falls, SD 57103. Phone: (605) 679-0292. Sauna; kinstretch; 348 reviews"
+      "description": "SISU Fit is a premium gym and personal training studio with Kinstretch classes in Sioux Falls, SD, rated 5 stars with 348 reviews."
     },
     "practice": {
-      "description": "SISU Fit. specializing in Premium Gym + Personal Training + Kinstretch. in the Fitness & Movement Studios category. located at 324 N Reid Pl, Sioux Falls, SD 57103. Phone: (605) 679-0292. Sauna; kinstretch; 348 reviews",
-      "newPatients": true
+      "description": "SISU Fit is a premium gym and personal training studio in Sioux Falls offering fitness training, Kinstretch movement classes, and sauna access. Located at 324 N Reid Pl with a 5-star rating across 348 reviews.",
+      "newPatients": true,
+      "about": [
+        "SISU Fit specializes in premium gym facilities, personal training, and Kinstretch classes. The studio is located at 324 N Reid Pl in Sioux Falls, SD.",
+        "The facility includes sauna access as part of its amenities.",
+        "SISU Fit has a 5-star Google rating based on 348 customer reviews."
+      ]
     },
     "specialtyTags": [
-      "Personal Trainer",
-      "Fitness Coach",
       "Personal Training",
-      "Group Fitness",
-      "Sauna",
-      "Weight Management"
+      "Gym",
+      "Kinstretch",
+      "Fitness Goals",
+      "Movement Training",
+      "Fitness & Movement Studios"
     ],
-    "services": [],
+    "services": [
+      "Personal training",
+      "Kinstretch classes",
+      "Gym membership",
+      "Sauna access"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -5743,11 +6059,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/fitness-studios/sisu-fit",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "sisu-fit",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "safesplash-swim-school-south": {
@@ -6056,21 +6376,32 @@
     "google": {
       "rating": 3.5,
       "reviewCount": 65,
-      "description": "Sioux Falls Family YMCA. specializing in Community Fitness / Pool / Programs. in the Fitness & Movement Studios category. located at 220 S Minnesota Ave, Sioux Falls, SD 57104. Phone: (605) 336-3190. 65 reviews; boxing gym + pool"
+      "description": "Sioux Falls Family YMCA is a community fitness and aquatic facility in Sioux Falls, SD with 3.5 stars from 65 reviews."
     },
     "practice": {
-      "description": "Sioux Falls Family YMCA. specializing in Community Fitness / Pool / Programs. in the Fitness & Movement Studios category. located at 220 S Minnesota Ave, Sioux Falls, SD 57104. Phone: (605) 336-3190. 65 reviews; boxing gym + pool",
-      "newPatients": true
+      "description": "Sioux Falls Family YMCA offers community fitness, aquatic programs, and recreational facilities. Located at 220 S Minnesota Ave, the facility serves the Sioux Falls area with group fitness and pool-based activities.",
+      "newPatients": true,
+      "about": [
+        "Sioux Falls Family YMCA is a community fitness facility located at 220 S Minnesota Ave in Sioux Falls, SD 57104.",
+        "The facility provides access to fitness equipment, swimming pools, and group fitness programs for members of the community.",
+        "With 65 reviews and a 3.5 rating, the YMCA serves as a local resource for fitness and aquatic recreation.",
+        "Contact the facility at (605) 336-3190 for information about membership, programs, and facility hours."
+      ]
     },
     "specialtyTags": [
-      "Personal Trainer",
-      "Fitness Coach",
-      "Personal Training",
+      "Community Fitness",
+      "Pool Programs",
       "Group Fitness",
-      "Weight Management",
-      "Fitness Goals"
+      "Aquatic Activities",
+      "Fitness & Movement Studios",
+      "Sioux Falls"
     ],
-    "services": [],
+    "services": [
+      "Swimming and pool access",
+      "Group fitness classes",
+      "Community fitness programs",
+      "Recreational facilities"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -6080,11 +6411,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/sports-medicine/sioux-falls-family-ymca",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "sioux-falls-family-ymca",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "sioux-falls-hapkido-and-judo-club": {
@@ -6148,21 +6483,30 @@
     "google": {
       "rating": 4.6,
       "reviewCount": 0,
-      "description": "Sky Zone Trampoline Park. specializing in Trampoline & Bounce. in the Fitness & Movement Studios category. located at 5129 S Solberg Ave. Phone: (605) XXXX-XXXX. SkyRobics classes"
+      "description": "Sky Zone Trampoline Park in Sioux Falls specializes in trampoline and bounce fitness, rated 4.6 on Google."
     },
     "practice": {
-      "description": "Sky Zone Trampoline Park. specializing in Trampoline & Bounce. in the Fitness & Movement Studios category. located at 5129 S Solberg Ave. Phone: (605) XXXX-XXXX. SkyRobics classes",
-      "newPatients": true
+      "description": "Sky Zone Trampoline Park specializes in trampoline and bounce fitness activities in Sioux Falls. Offers SkyRobics classes and indoor trampoline recreation.",
+      "newPatients": true,
+      "about": [
+        "Sky Zone Trampoline Park is located at 5129 S Solberg Ave in Sioux Falls, SD. The facility specializes in trampoline and bounce activities as part of sports medicine and fitness programming.",
+        "The park offers SkyRobics classes, combining trampoline exercise with fitness instruction.",
+        "Sky Zone is rated 4.6 on Google, reflecting customer experience at the facility."
+      ]
     },
     "specialtyTags": [
-      "Fitness Instructor",
       "Trampoline Fitness",
+      "Bounce Activities",
       "Fitness & Movement Studios",
-      "Trampoline & Bounce",
-      "Fitness & Gyms",
+      "Sports Medicine",
+      "SkyRobics Classes",
       "Sioux Falls"
     ],
-    "services": [],
+    "services": [
+      "Trampoline exercise classes",
+      "SkyRobics fitness classes",
+      "Indoor trampoline recreation"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -6172,11 +6516,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/sports-medicine/sky-zone-trampoline-park",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "sky-zone-trampoline-park",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "snap-fitness": {
@@ -6438,21 +6786,30 @@
     "google": {
       "rating": 5,
       "reviewCount": 14,
-      "description": "Vargas Boxing. specializing in Boxing / Faith + Community. in the Fitness & Movement Studios category. located at 220 S Minnesota Ave 2nd Fl, Sioux Falls, SD 57101. Phone: (605) 254-2329. Family-led; authentic brand story; 14 reviews"
+      "description": "Vargas Boxing is a boxing and faith-based community fitness studio in Sioux Falls, SD with a 5-star rating."
     },
     "practice": {
-      "description": "Vargas Boxing. specializing in Boxing / Faith + Community. in the Fitness & Movement Studios category. located at 220 S Minnesota Ave 2nd Fl, Sioux Falls, SD 57101. Phone: (605) 254-2329. Family-led; authentic brand story; 14 reviews",
-      "newPatients": true
+      "description": "Vargas Boxing specializes in boxing and faith-based community fitness. Located at 220 S Minnesota Ave 2nd Fl, Sioux Falls, SD 57101. Phone: (605) 254-2329. Family-led; 5-star rating with 14 reviews.",
+      "newPatients": true,
+      "about": [
+        "Vargas Boxing is a boxing fitness studio in downtown Sioux Falls with a family-led approach and community focus.",
+        "The studio integrates faith and community values into its boxing programming and fitness offerings.",
+        "Located on the second floor of 220 S Minnesota Ave, the studio serves the Sioux Falls area."
+      ]
     },
     "specialtyTags": [
-      "Martial Arts Instructor",
-      "Martial Arts",
       "Boxing",
-      "Fitness Goals",
-      "Self-Defense",
-      "Faith-Based"
+      "Fitness & Movement Studios",
+      "Community Fitness",
+      "Faith-Based Fitness",
+      "Martial Arts",
+      "Fitness Goals"
     ],
-    "services": [],
+    "services": [
+      "Boxing classes",
+      "Community fitness programming",
+      "Faith-integrated fitness"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -6462,11 +6819,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/fitness-studios/vargas-boxing",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "vargas-boxing",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "we-rock-the-spectrum": {
@@ -6484,21 +6845,30 @@
     "google": {
       "rating": 5,
       "reviewCount": 28,
-      "description": "We Rock The Spectrum. specializing in Inclusive / Sensory Play + Fitness. in the Fitness & Movement Studios category. located at 3224 E 10th St, Sioux Falls, SD 57103. Phone: (605) 271-0103. Sensory gym; autism-friendly; 28 reviews"
+      "description": "We Rock The Spectrum is a 5-star rated sensory gym in Sioux Falls specializing in inclusive, autism-friendly fitness and play."
     },
     "practice": {
-      "description": "We Rock The Spectrum. specializing in Inclusive / Sensory Play + Fitness. in the Fitness & Movement Studios category. located at 3224 E 10th St, Sioux Falls, SD 57103. Phone: (605) 271-0103. Sensory gym; autism-friendly; 28 reviews",
-      "newPatients": true
+      "description": "We Rock The Spectrum specializes in inclusive sensory play and fitness in Sioux Falls. The facility offers autism-friendly programming designed for movement and physical activity in a sensory-conscious environment.",
+      "newPatients": true,
+      "about": [
+        "We Rock The Spectrum is located at 3224 E 10th St, Sioux Falls, SD 57103. The facility is rated 5 stars based on 28 reviews.",
+        "The practice specializes in inclusive and sensory-friendly fitness and movement programming. The environment is designed to accommodate individuals with varying sensory needs and abilities.",
+        "The facility operates as a sensory gym with autism-friendly programming, offering a space for physical activity and play adapted to sensory considerations."
+      ]
     },
     "specialtyTags": [
-      "Fitness Instructor",
-      "Adaptive Fitness",
+      "Sensory Gym",
+      "Autism-Friendly Fitness",
+      "Inclusive Movement",
       "Sensory Play",
-      "Autism Spectrum",
-      "Special Needs Fitness",
-      "Fitness & Movement Studios"
+      "Fitness & Movement Studios",
+      "Sioux Falls"
     ],
-    "services": [],
+    "services": [
+      "Sensory-friendly fitness",
+      "Inclusive play programming",
+      "Autism-friendly movement activities"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -6508,11 +6878,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/sports-medicine/we-rock-the-spectrum",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "we-rock-the-spectrum",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "westside-recreation-center": {
@@ -6530,21 +6904,29 @@
     "google": {
       "rating": 4.3,
       "reviewCount": 30,
-      "description": "Westside Recreation Center. specializing in Community Fitness / Sauna / Steam. in the Fitness & Movement Studios category. located at 8701 W 32nd St, Sioux Falls, SD 57106. Phone: (605) 367-8222. 30 reviews; steam room + pool"
+      "description": "Westside Recreation Center is a community fitness facility with sauna and steam amenities in Sioux Falls, SD, rated 4.3 stars from 30 reviews."
     },
     "practice": {
-      "description": "Westside Recreation Center. specializing in Community Fitness / Sauna / Steam. in the Fitness & Movement Studios category. located at 8701 W 32nd St, Sioux Falls, SD 57106. Phone: (605) 367-8222. 30 reviews; steam room + pool",
-      "newPatients": true
+      "description": "Westside Recreation Center is a community fitness facility in Sioux Falls offering sauna and steam amenities. Located at 8701 W 32nd St with a 4.3-star rating from 30 reviews.",
+      "newPatients": true,
+      "about": [
+        "Westside Recreation Center serves the Sioux Falls community as a fitness and wellness facility. The center is located at 8701 W 32nd St, Sioux Falls, SD 57106.",
+        "The facility includes sauna and steam room amenities for members and visitors.",
+        "For more information or to inquire about membership and hours, contact the center at (605) 367-8222."
+      ]
     },
     "specialtyTags": [
-      "Personal Trainer",
-      "Fitness Coach",
-      "Personal Training",
-      "Group Fitness",
-      "Weight Management",
-      "Fitness Goals"
+      "Community Fitness",
+      "Sauna & Steam",
+      "Fitness & Movement Studios",
+      "Sioux Falls",
+      "Recreation Center"
     ],
-    "services": [],
+    "services": [
+      "Sauna access",
+      "Steam room",
+      "Community fitness"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -6554,11 +6936,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/sports-medicine/westside-recreation-center",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "westside-recreation-center",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "wings-gymnastics-academy": {
@@ -6576,21 +6962,29 @@
     "google": {
       "rating": 4.5,
       "reviewCount": 57,
-      "description": "Wings Gymnastics Academy. specializing in Gymnastics. in the Fitness & Movement Studios category. located at 5825 S Bahnson Ave, Sioux Falls, SD 57108. Phone: (605) 318-5361. 57 reviews"
+      "description": "Wings Gymnastics Academy specializes in gymnastics instruction in Sioux Falls, SD, with a 4.5-star rating from 57 reviews."
     },
     "practice": {
-      "description": "Wings Gymnastics Academy. specializing in Gymnastics. in the Fitness & Movement Studios category. located at 5825 S Bahnson Ave, Sioux Falls, SD 57108. Phone: (605) 318-5361. 57 reviews",
-      "newPatients": true
+      "description": "Wings Gymnastics Academy specializes in gymnastics instruction in Sioux Falls. Located at 5825 S Bahnson Ave, the facility serves the community with gymnastics programming. Rated 4.5 stars from 57 reviews.",
+      "newPatients": true,
+      "about": [
+        "Wings Gymnastics Academy is a gymnastics-focused fitness studio located in Sioux Falls, SD.",
+        "The academy is situated at 5825 S Bahnson Ave and can be reached at (605) 318-5361.",
+        "The facility has a 4.5-star rating based on 57 community reviews."
+      ]
     },
     "specialtyTags": [
-      "Gymnastics Coach",
       "Gymnastics",
+      "Gymnastics Instruction",
       "Fitness & Movement Studios",
-      "Fitness & Gyms",
-      "Sioux Falls",
-      "South Dakota"
+      "Youth Fitness",
+      "Athletic Training"
     ],
-    "services": [],
+    "services": [
+      "Gymnastics classes",
+      "Gymnastics training",
+      "Movement instruction"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -6600,11 +6994,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/fitness-studios/wings-gymnastics-academy",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "wings-gymnastics-academy",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "ymca-sioux-falls": {
@@ -6760,21 +7158,29 @@
     "google": {
       "rating": 0,
       "reviewCount": 0,
-      "description": "[solidcore]. specializing in Pilates-Inspired Strength (Franchise). in the Fitness & Movement Studios category. located at Liberty Squares, Sioux Falls. High-intensity reformer"
+      "description": "[solidcore] is a pilates-inspired strength fitness studio at Liberty Squares in Sioux Falls, SD."
     },
     "practice": {
-      "description": "[solidcore]. specializing in Pilates-Inspired Strength (Franchise). in the Fitness & Movement Studios category. located at Liberty Squares, Sioux Falls. High-intensity reformer",
-      "newPatients": true
+      "description": "[solidcore] specializes in pilates-inspired strength training using high-intensity reformer workouts. Located at Liberty Squares in Sioux Falls, it offers a franchise-based fitness studio experience.",
+      "newPatients": true,
+      "about": [
+        "[solidcore] is a pilates-inspired strength training studio located at Liberty Squares in Sioux Falls, SD.",
+        "The studio focuses on high-intensity reformer-based workouts designed to build strength and endurance.",
+        "As a franchise location, [solidcore] follows a standardized approach to pilates-inspired fitness programming."
+      ]
     },
     "specialtyTags": [
-      "Pilates Instructor",
       "Pilates",
-      "Reformer Pilates",
-      "Core Strength",
-      "Back Pain",
-      "Posture"
+      "Reformer Workouts",
+      "Strength Training",
+      "High-Intensity Fitness",
+      "Fitness & Movement Studios"
     ],
-    "services": [],
+    "services": [
+      "Reformer pilates classes",
+      "Strength training workouts",
+      "Group fitness sessions"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -6784,11 +7190,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/fitness-studios/solidcore",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "solidcore",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "barre3-sioux-falls": {
@@ -7645,21 +8055,29 @@
     "google": {
       "rating": 4.7,
       "reviewCount": 0,
-      "description": "Foot Surgical Center. specializing in Podiatry & Surgery. in the Functional, Integrative & Naturopathic Medicine category. located at 3217 S Carolyn Ave. Phone: (605) 362-7997. Board certified surgeon"
+      "description": "Foot Surgical Center, a podiatry and foot surgery practice in Sioux Falls, SD, rated 4.7 stars, located at 3217 S Carolyn Ave."
     },
     "practice": {
-      "description": "Foot Surgical Center. specializing in Podiatry & Surgery. in the Functional, Integrative & Naturopathic Medicine category. located at 3217 S Carolyn Ave. Phone: (605) 362-7997. Board certified surgeon",
-      "newPatients": true
+      "description": "Foot Surgical Center specializes in podiatry and foot surgery in Sioux Falls, SD. Board certified surgeon providing surgical and non-surgical foot care.",
+      "newPatients": true,
+      "about": [
+        "Foot Surgical Center is located at 3217 S Carolyn Ave in Sioux Falls, SD. The practice specializes in podiatry and surgical foot care.",
+        "The center is led by a board certified surgeon with expertise in foot and ankle conditions requiring both surgical and non-surgical treatment approaches.",
+        "The practice is categorized under ENT & Allergy services and focuses on podiatry and surgery as its primary specialty."
+      ]
     },
     "specialtyTags": [
       "Podiatrist",
       "Podiatry",
-      "Foot Pain",
-      "Heel Pain",
-      "Functional, Integrative & Naturopathic Medicine",
+      "Foot Surgery",
+      "Foot Care",
       "Podiatry & Surgery"
     ],
-    "services": [],
+    "services": [
+      "Foot surgery",
+      "Podiatric care",
+      "Surgical foot treatment"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -7669,11 +8087,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/ent-allergy/foot-surgical-center",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "foot-surgical-center",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "functional-health-clinic-sd": {
@@ -7889,21 +8311,30 @@
     "google": {
       "rating": 4.5,
       "reviewCount": 0,
-      "description": "Gameday Men's Health. specializing in Weight Loss & Medical. in the Functional, Integrative & Naturopathic Medicine category. located at Sioux Falls. Men's health focus"
+      "description": "Gameday Men's Health specializes in medical weight loss and nutrition in Sioux Falls, SD, with a 4.5-star rating."
     },
     "practice": {
-      "description": "Gameday Men's Health. specializing in Weight Loss & Medical. in the Functional, Integrative & Naturopathic Medicine category. located at Sioux Falls. Men's health focus",
-      "newPatients": true
+      "description": "Gameday Men's Health specializes in medical weight loss and nutrition services for men in Sioux Falls. The practice focuses on weight management through a functional and integrative approach.",
+      "newPatients": true,
+      "about": [
+        "Gameday Men's Health is located in Sioux Falls and serves men seeking weight loss and nutrition support.",
+        "The practice specializes in medical weight loss, combining nutrition expertise with a men's health focus.",
+        "Services are grounded in functional and integrative medicine principles."
+      ]
     },
     "specialtyTags": [
-      "Weight Loss Specialist",
       "Medical Weight Loss",
-      "Obesity",
+      "Weight Loss Specialist",
       "Weight Management",
-      "Functional, Integrative & Naturopathic Medicine",
-      "Weight Loss & Medical"
+      "Men's Health",
+      "Nutrition Counseling",
+      "Functional Medicine"
     ],
-    "services": [],
+    "services": [
+      "Medical weight loss programs",
+      "Weight management consultation",
+      "Nutrition counseling for men"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -7913,11 +8344,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/nutrition/gameday-mens-health",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "name",
       "sourceSlug": "gameday-men-s-health",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "integrative-wellness": {
@@ -8944,21 +9379,30 @@
     "google": {
       "rating": 4.6,
       "reviewCount": 0,
-      "description": "Pharmacy Specialties & Clinic Inc. specializing in Compounding Pharmacy. in the Functional, Integrative & Naturopathic Medicine category. located at 2333 W 57th St Ste 109. Phone: (605) 334-1672. PCAB accredited"
+      "description": "PCAB-accredited compounding pharmacy in Sioux Falls, SD with a 4.6 rating."
     },
     "practice": {
-      "description": "Pharmacy Specialties & Clinic Inc. specializing in Compounding Pharmacy. in the Functional, Integrative & Naturopathic Medicine category. located at 2333 W 57th St Ste 109. Phone: (605) 334-1672. PCAB accredited",
-      "newPatients": true
+      "description": "Pharmacy Specialties & Clinic Inc. is a PCAB-accredited compounding pharmacy located in Sioux Falls, SD. They specialize in customized pharmaceutical compounding for functional and integrative medicine.",
+      "newPatients": true,
+      "about": [
+        "Pharmacy Specialties & Clinic Inc. is a compounding pharmacy serving the Sioux Falls area. The pharmacy is PCAB accredited, indicating compliance with Pharmacy Compounding Accreditation Board standards.",
+        "The practice focuses on compounding pharmacy services, which involve preparing customized medications tailored to individual patient needs.",
+        "Located at 2333 W 57th St Ste 109 in Sioux Falls, SD, the pharmacy can be reached at (605) 334-1672."
+      ]
     },
     "specialtyTags": [
-      "Pharmacist",
       "Compounding Pharmacy",
-      "Functional, Integrative & Naturopathic Medicine",
+      "Pharmacist",
       "Functional Medicine",
+      "Integrative Medicine",
       "Sioux Falls",
       "South Dakota"
     ],
-    "services": [],
+    "services": [
+      "Pharmaceutical compounding",
+      "Customized medications",
+      "Compounding pharmacy services"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -8968,11 +9412,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/pharmacy/pharmacy-specialties-clinic-inc",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "pharmacy-specialties-clinic-inc",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "prime-iv-hydration-wellness": {
@@ -9399,25 +9847,31 @@
     "google": {
       "rating": 4.7,
       "reviewCount": 0,
-      "description": "Transitions Doula Services. specializing in Doula & Birth Services. in the Functional, Integrative & Naturopathic Medicine category. located at 2908 E 26th St Ste A. Phone: (605) 305-3654. Birth and postpartum doula"
+      "description": "Transitions Doula Services in Sioux Falls, SD provides birth, postpartum, and end-of-life doula support with a 4.7 rating."
     },
     "practice": {
-      "description": "Transitions Doula Services provides birth doula, postpartum doula, and end-of-life doula support in Sioux Falls, SD. Founded on the belief that people deserve compassionate support during life's most significant transitions.",
-      "newPatients": true
+      "description": "Transitions Doula Services provides birth doula, postpartum doula, and end-of-life doula support in Sioux Falls, SD. The practice is founded on the belief that people deserve compassionate support during life's most significant transitions.",
+      "newPatients": true,
+      "about": [
+        "Transitions Doula Services offers doula support across three key life transitions: birth, postpartum recovery, and end-of-life care.",
+        "Birth doula services provide continuous support and advocacy during labor and delivery.",
+        "Postpartum doula care assists families during the early weeks and months after birth.",
+        "End-of-life doula services offer compassionate presence and support during the dying process and grief."
+      ]
     },
     "specialtyTags": [
       "Birth Doula",
       "Postpartum Doula",
-      "End of Life Doula",
-      "Women's Health",
-      "Family Support",
-      "Grief Support"
+      "End-of-Life Doula",
+      "Doula Services",
+      "Birth Support",
+      "Family Support"
     ],
     "services": [
       "Birth Doula Support",
       "Postpartum Doula Care",
       "End-of-Life Doula Services",
-      "Grief & Bereavement Support"
+      "Labor & Delivery Support"
     ],
     "provider": {
       "name": "Kelsie Thomas & Renee Forred",
@@ -9436,11 +9890,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/pediatric-wellness/transitions-doula-services",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "transitions-doula-services",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "true-health-chiropractic-wellness": {
@@ -9689,21 +10147,31 @@
     "google": {
       "rating": 5,
       "reviewCount": 65,
-      "description": "ivclub – iv&co.. specializing in IV + Ozone + BrainTap. in the Functional, Integrative & Naturopathic Medicine category. located at 345 S Reid St Ste 123, Sioux Falls, SD 57103. Phone: (605) 271-0715. IV + ozone + BrainTap; biohacking; 65 reviews"
+      "description": "ivclub – iv&co. is a 5-star rated IV therapy provider in Sioux Falls, SD, specializing in IV infusions, ozone, and BrainTap."
     },
     "practice": {
-      "description": "ivclub – iv&co.. specializing in IV + Ozone + BrainTap. in the Functional, Integrative & Naturopathic Medicine category. located at 345 S Reid St Ste 123, Sioux Falls, SD 57103. Phone: (605) 271-0715. IV + ozone + BrainTap; biohacking; 65 reviews",
-      "newPatients": true
+      "description": "ivclub – iv&co. specializes in IV therapy, ozone, and BrainTap services in Sioux Falls. Located at 345 S Reid St Ste 123, the practice offers functional and integrative wellness options.",
+      "newPatients": true,
+      "about": [
+        "ivclub – iv&co. is an IV therapy provider located in Sioux Falls, SD, offering IV infusions, ozone therapy, and BrainTap services.",
+        "The practice operates within the functional, integrative, and naturopathic medicine category, serving clients seeking alternative wellness approaches.",
+        "With a 5-star rating based on 65 reviews, the provider has established a track record with its client base in the Sioux Falls market."
+      ]
     },
     "specialtyTags": [
-      "IV Therapy Provider",
       "IV Therapy",
+      "IV Therapy Provider",
       "Ozone Therapy",
-      "Fatigue",
-      "Dehydration",
-      "Immune Support"
+      "BrainTap",
+      "Functional Medicine",
+      "Integrative Medicine",
+      "Naturopathic Medicine"
     ],
-    "services": [],
+    "services": [
+      "IV therapy",
+      "Ozone therapy",
+      "BrainTap"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -9713,11 +10181,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/iv-therapy/ivclub-ivco",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "name",
       "sourceSlug": "ivclub-iv-co",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "aseracare-hospice-amedisys": {
@@ -9873,21 +10345,31 @@
     "google": {
       "rating": 3.7,
       "reviewCount": 91,
-      "description": "Falls Community Health. specializing in Community Health / Sliding Scale. in the Home & Community Health category. located at 521 N Main Ave, Sioux Falls, SD 57104. Phone: (605) 367-8793. Primary care + dental + wellness; 91 reviews"
+      "description": "Falls Community Health is a community health provider in Sioux Falls, SD offering primary care, dental, and wellness services on a sliding scale basis."
     },
     "practice": {
-      "description": "Falls Community Health. specializing in Community Health / Sliding Scale. in the Home & Community Health category. located at 521 N Main Ave, Sioux Falls, SD 57104. Phone: (605) 367-8793. Primary care + dental + wellness; 91 reviews",
-      "newPatients": true
+      "description": "Falls Community Health provides community health services in Sioux Falls with a sliding scale fee structure to support access. Located at 521 N Main Ave, the practice offers primary care, dental, and wellness services.",
+      "newPatients": true,
+      "about": [
+        "Falls Community Health is a community health provider serving Sioux Falls, South Dakota. The practice is located at 521 N Main Ave and can be reached at (605) 367-8793.",
+        "The practice operates on a sliding scale fee model, designed to make healthcare services more accessible to the community.",
+        "Falls Community Health offers primary care, dental care, and wellness services. More information is available at livewellsiouxfalls.org."
+      ]
     },
     "specialtyTags": [
-      "Community Health Provider",
-      "Community Health Services",
-      "Sliding Scale Fees",
-      "Accepts Medicaid",
-      "Home & Community Health",
-      "Community Health / Sliding Scale"
+      "Community Health",
+      "Sliding Scale",
+      "Primary Care",
+      "Dental Care",
+      "Wellness",
+      "Sioux Falls"
     ],
-    "services": [],
+    "services": [
+      "Primary Care",
+      "Dental Services",
+      "Wellness Services",
+      "Sliding Scale Fees"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -9897,11 +10379,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/home-health-caregiving/falls-community-health",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "falls-community-health",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "good-samaritan-society-sioux-falls": {
@@ -9919,21 +10405,29 @@
     "google": {
       "rating": 4.5,
       "reviewCount": 0,
-      "description": "Good Samaritan Society Sioux Falls. specializing in Assisted Living. in the Home & Community Health category. located at 3901 S Marion Rd. Phone: (605) 361-3311. Senior living with wellness programs"
+      "description": "Good Samaritan Society Sioux Falls is an assisted living community in Sioux Falls, SD with a 4.5 rating."
     },
     "practice": {
-      "description": "Good Samaritan Society Sioux Falls. specializing in Assisted Living. in the Home & Community Health category. located at 3901 S Marion Rd. Phone: (605) 361-3311. Senior living with wellness programs",
-      "newPatients": true
+      "description": "Good Samaritan Society Sioux Falls provides assisted living services in Sioux Falls, SD. The community offers senior living with wellness programs.",
+      "newPatients": true,
+      "about": [
+        "Good Samaritan Society Sioux Falls is located at 3901 S Marion Rd in Sioux Falls, SD. The facility specializes in assisted living for seniors.",
+        "The community includes wellness programs as part of its senior living services.",
+        "For more information or to schedule a visit, contact Good Samaritan Society Sioux Falls at (605) 361-3311 or visit their website."
+      ]
     },
     "specialtyTags": [
-      "Assisted Living Facility",
       "Assisted Living",
+      "Senior Living",
       "Home & Community Health",
-      "Other",
       "Sioux Falls",
-      "South Dakota"
+      "Wellness Programs"
     ],
-    "services": [],
+    "services": [
+      "Assisted Living",
+      "Senior Housing",
+      "Wellness Programs"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -9943,11 +10437,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/home-health-caregiving/good-samaritan-society-sioux-falls",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "good-samaritan-society-sioux-falls",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "legends-on-lake-lorraine": {
@@ -10011,21 +10509,29 @@
     "google": {
       "rating": 4.7,
       "reviewCount": 3,
-      "description": "Sanford Hospice Foundation Cottage. specializing in Inpatient Hospice. in the Home & Community Health category. located at 6309 W 43rd St, Sioux Falls, SD 57106. Phone: (605) 361-0340. 3 reviews"
+      "description": "Sanford Hospice Foundation Cottage is an inpatient hospice provider in Sioux Falls, SD, with a 4.7 rating."
     },
     "practice": {
-      "description": "Sanford Hospice Foundation Cottage. specializing in Inpatient Hospice. in the Home & Community Health category. located at 6309 W 43rd St, Sioux Falls, SD 57106. Phone: (605) 361-0340. 3 reviews",
-      "newPatients": true
+      "description": "Sanford Hospice Foundation Cottage provides inpatient hospice care in Sioux Falls, SD. The facility specializes in end-of-life comfort care and support services for patients and families.",
+      "newPatients": true,
+      "about": [
+        "Sanford Hospice Foundation Cottage is an inpatient hospice facility located in Sioux Falls, South Dakota. The cottage provides a dedicated care setting for patients requiring hospice services.",
+        "The facility is part of Sanford Health, a regional healthcare system. Contact the cottage directly at (605) 361-0340 for information about services and admission.",
+        "Located at 6309 W 43rd St, Sioux Falls, SD 57106, the facility serves patients in the Sioux Falls area and surrounding communities."
+      ]
     },
     "specialtyTags": [
-      "Hospice Provider",
-      "Hospice Care",
-      "Palliative Care",
-      "Home & Community Health",
       "Inpatient Hospice",
-      "Other"
+      "Hospice Care",
+      "End-of-Life Care",
+      "Home Health & Caregiving",
+      "Sioux Falls"
     ],
-    "services": [],
+    "services": [
+      "Inpatient Hospice Care",
+      "Hospice Services",
+      "Comfort Care"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -10035,11 +10541,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/home-health-caregiving/sanford-hospice-foundation-cottage",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "sanford-hospice-foundation-cottage",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "sioux-falls-primary-home-care": {
@@ -10103,21 +10613,29 @@
     "google": {
       "rating": 5,
       "reviewCount": 2,
-      "description": "St. Croix Hospice. specializing in Home Hospice. in the Home & Community Health category. located at 6330 S Western Ave Ste 100, Sioux Falls, SD 57108. Phone: (605) 800-4050. 2 reviews"
+      "description": "St. Croix Hospice is a home hospice provider in Sioux Falls, SD with a 5-star rating based on 2 reviews."
     },
     "practice": {
-      "description": "St. Croix Hospice. specializing in Home Hospice. in the Home & Community Health category. located at 6330 S Western Ave Ste 100, Sioux Falls, SD 57108. Phone: (605) 800-4050. 2 reviews",
-      "newPatients": true
+      "description": "St. Croix Hospice provides home hospice care in Sioux Falls, SD. Located at 6330 S Western Ave Ste 100, the practice specializes in end-of-life and comfort-focused care delivered in patients' homes.",
+      "newPatients": true,
+      "about": [
+        "St. Croix Hospice is a home hospice provider serving the Sioux Falls area. The practice is located at 6330 S Western Ave Ste 100, Sioux Falls, SD 57108.",
+        "The practice specializes in home hospice care, focusing on comfort and quality of life for patients and their families during end-of-life care.",
+        "St. Croix Hospice can be reached at (605) 800-4050 for inquiries about services and care options."
+      ]
     },
     "specialtyTags": [
-      "Hospice Provider",
-      "Hospice Care",
-      "Palliative Care",
-      "Home & Community Health",
       "Home Hospice",
-      "Other"
+      "Hospice Care",
+      "End-of-Life Care",
+      "Home Health",
+      "Sioux Falls"
     ],
-    "services": [],
+    "services": [
+      "Home Hospice Care",
+      "Comfort-Focused Care",
+      "End-of-Life Support"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -10127,11 +10645,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/home-health-caregiving/st-croix-hospice",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "st-croix-hospice",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "trail-ridge-senior-living": {
@@ -10195,21 +10717,29 @@
     "google": {
       "rating": 4.5,
       "reviewCount": 0,
-      "description": "Washington Crossing Senior Living. specializing in Assisted Living. in the Home & Community Health category. located at 4709 E 6th St. Phone: (605) 271-9273. Independent living with wellness"
+      "description": "Washington Crossing Senior Living is a 4.5-star assisted living community in Sioux Falls, SD."
     },
     "practice": {
-      "description": "Washington Crossing Senior Living. specializing in Assisted Living. in the Home & Community Health category. located at 4709 E 6th St. Phone: (605) 271-9273. Independent living with wellness",
-      "newPatients": true
+      "description": "Washington Crossing Senior Living provides assisted living services in Sioux Falls, SD. The community offers independent living with wellness support for seniors.",
+      "newPatients": true,
+      "about": [
+        "Washington Crossing Senior Living is an assisted living community located at 4709 E 6th St in Sioux Falls, South Dakota.",
+        "The community is rated 4.5 stars and specializes in assisted living services for seniors.",
+        "Washington Crossing focuses on independent living arrangements with integrated wellness support."
+      ]
     },
     "specialtyTags": [
-      "Assisted Living Facility",
       "Assisted Living",
-      "Home & Community Health",
-      "Other",
-      "Sioux Falls",
-      "South Dakota"
+      "Senior Living",
+      "Independent Living",
+      "Wellness Support",
+      "Sioux Falls"
     ],
-    "services": [],
+    "services": [
+      "Assisted Living",
+      "Independent Living",
+      "Senior Care"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -10219,11 +10749,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/home-health-caregiving/washington-crossing-senior-living",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "washington-crossing-senior-living",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "wellness-at-home-llc": {
@@ -10379,21 +10913,30 @@
     "google": {
       "rating": 5,
       "reviewCount": 107,
-      "description": "Muse Massage. specializing in Specialty / Buccal + TMJ. in the Massage & Bodywork category. located at 4309 S Louise Ave Ste 201, Sioux Falls, SD 57106. Phone: (605) 709-0975. Buccal massage / TMJ specialty; 107 reviews"
+      "description": "Muse Massage specializes in buccal and TMJ massage in Sioux Falls, SD with a 5-star rating from 107 reviews."
     },
     "practice": {
-      "description": "Muse Massage. specializing in Specialty / Buccal + TMJ. in the Massage & Bodywork category. located at 4309 S Louise Ave Ste 201, Sioux Falls, SD 57106. Phone: (605) 709-0975. Buccal massage / TMJ specialty; 107 reviews",
-      "newPatients": true
+      "description": "Muse Massage specializes in buccal and TMJ massage in Sioux Falls. Located at 4309 S Louise Ave Ste 201, the practice has a 5-star rating across 107 reviews.",
+      "newPatients": true,
+      "about": [
+        "Muse Massage is located in Sioux Falls, SD and focuses on specialty massage techniques including buccal and TMJ work.",
+        "The practice has received a 5-star rating based on 107 customer reviews.",
+        "Contact Muse Massage at (605) 709-0975 for appointments or inquiries."
+      ]
     },
     "specialtyTags": [
-      "Dentist",
-      "TMJ Treatment",
       "Massage Therapy",
-      "TMJ",
+      "TMJ Massage",
+      "Buccal Massage",
       "Jaw Pain",
+      "TMJ Specialist",
       "Massage & Bodywork"
     ],
-    "services": [],
+    "services": [
+      "Buccal massage",
+      "TMJ massage",
+      "Specialty massage"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -10403,11 +10946,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/massage/muse-massage",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "muse-massage",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "new-asian-massage": {
@@ -10563,21 +11110,33 @@
     "google": {
       "rating": 4.9,
       "reviewCount": 465,
-      "description": "Tranquility Therapeutic Massage & Spa. specializing in Multi-Therapist Massage Clinic. in the Massage & Bodywork category. located at 801 E 41st St, Sioux Falls, SD 57105. Phone: (605) 553-7206. 465 reviews; cupping + hot stone + prenatal"
+      "description": "Tranquility Therapeutic Massage & Spa is a multi-therapist massage clinic in Sioux Falls, SD with a 4.9-star rating from 465 reviews."
     },
     "practice": {
-      "description": "Tranquility Therapeutic Massage & Spa. specializing in Multi-Therapist Massage Clinic. in the Massage & Bodywork category. located at 801 E 41st St, Sioux Falls, SD 57105. Phone: (605) 553-7206. 465 reviews; cupping + hot stone + prenatal",
-      "newPatients": true
+      "description": "Tranquility Therapeutic Massage & Spa is a multi-therapist massage clinic in Sioux Falls offering therapeutic massage services. The practice is highly rated with 4.9 stars across 465 reviews.",
+      "newPatients": true,
+      "about": [
+        "Tranquility Therapeutic Massage & Spa is located at 801 E 41st St, Sioux Falls, SD 57105. The clinic operates as a multi-therapist practice, allowing clients to access massage services from multiple licensed practitioners.",
+        "The clinic offers several massage modalities and techniques including cupping, hot stone massage, and prenatal massage services.",
+        "With a 4.9-star rating based on 465 customer reviews, the practice has established a strong reputation in the Sioux Falls area for therapeutic massage and bodywork."
+      ]
     },
     "specialtyTags": [
       "Massage Therapist",
       "Massage Therapy",
+      "Therapeutic Massage",
+      "Hot Stone Massage",
       "Cupping",
-      "Muscle Pain",
-      "Stress",
-      "Back Pain"
+      "Prenatal Massage",
+      "Stress Relief",
+      "Muscle Tension"
     ],
-    "services": [],
+    "services": [
+      "Therapeutic massage",
+      "Hot stone massage",
+      "Cupping therapy",
+      "Prenatal massage"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -10587,11 +11146,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/massage/tranquility-therapeutic-massage-spa",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "tranquility-therapeutic-massage-spa",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "tru-massage-therapy": {
@@ -10655,21 +11218,29 @@
     "google": {
       "rating": 4.9,
       "reviewCount": 135,
-      "description": "Artisan Skin and Laser. specializing in MedSpa + Cosmetic Derm. in the Medical Aesthetics & Skin category. located at 2101 W 69th St Ste 204A, Sioux Falls, SD 57108. Phone: (605) 306-2020. Ophthalmologist-led; Moxi/BBL; 135 reviews"
+      "description": "Artisan Skin and Laser is a medical aesthetics and cosmetic dermatology practice in Sioux Falls, SD with a 4.9-star rating."
     },
     "practice": {
-      "description": "Artisan Skin and Laser. specializing in MedSpa + Cosmetic Derm. in the Medical Aesthetics & Skin category. located at 2101 W 69th St Ste 204A, Sioux Falls, SD 57108. Phone: (605) 306-2020. Ophthalmologist-led; Moxi/BBL; 135 reviews",
-      "newPatients": true
+      "description": "Artisan Skin and Laser is a medical aesthetics practice specializing in cosmetic dermatology and medspa services in Sioux Falls, SD. The practice offers laser and light-based treatments with a 4.9-star rating across 135 reviews.",
+      "newPatients": true,
+      "about": [
+        "Artisan Skin and Laser is located at 2101 W 69th St Ste 204A in Sioux Falls, SD. The practice focuses on medical aesthetics and cosmetic dermatology services.",
+        "The practice is ophthalmologist-led and utilizes laser and light-based technology for skin treatments.",
+        "Artisan Skin and Laser has received 135 patient reviews with a 4.9-star rating on Google."
+      ]
     },
     "specialtyTags": [
-      "Medical Aesthetician",
       "Medical Aesthetics",
-      "Laser Skin Resurfacing",
-      "Skin Aging",
-      "Acne Scars",
-      "Skin Conditions"
+      "Cosmetic Dermatology",
+      "Laser Skin Treatment",
+      "Medspa",
+      "Skin Rejuvenation"
     ],
-    "services": [],
+    "services": [
+      "Laser skin treatments",
+      "Light-based therapies",
+      "Cosmetic skin procedures"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -10679,11 +11250,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/medical-aesthetics/artisan-skin-and-laser",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "artisan-skin-and-laser",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "avera-dermatology": {
@@ -10807,21 +11382,29 @@
     "google": {
       "rating": 4.6,
       "reviewCount": 34,
-      "description": "Christoffels Hair Restoration. specializing in Hair Restoration. in the Medical Aesthetics & Skin category. located at 3300 E 26th St, Sioux Falls, SD 57103. Phone: (605) 334-7026. Hair systems + extensions; since 1976; 34 reviews"
+      "description": "Christoffels Hair Restoration in Sioux Falls specializes in hair systems and extensions, rated 4.6 stars from 34 reviews."
     },
     "practice": {
-      "description": "Christoffels Hair Restoration. specializing in Hair Restoration. in the Medical Aesthetics & Skin category. located at 3300 E 26th St, Sioux Falls, SD 57103. Phone: (605) 334-7026. Hair systems + extensions; since 1976; 34 reviews",
-      "newPatients": true
+      "description": "Christoffels Hair Restoration specializes in hair restoration services in Sioux Falls. Established in 1976, the practice offers hair systems and extensions with a 4.6-star rating from 34 reviews.",
+      "newPatients": true,
+      "about": [
+        "Christoffels Hair Restoration is located at 3300 E 26th St, Sioux Falls, SD 57103. Contact them at (605) 334-7026 for appointments or inquiries.",
+        "The practice has been serving the Sioux Falls area since 1976, bringing decades of experience in hair restoration.",
+        "Services include hair systems and hair extensions for clients seeking hair restoration solutions."
+      ]
     },
     "specialtyTags": [
-      "Medical Aesthetician",
       "Hair Restoration",
-      "PRP Therapy",
-      "Hair Loss",
-      "Medical Aesthetics & Skin",
-      "Med Spa & Aesthetics"
+      "Hair Systems",
+      "Hair Extensions",
+      "Medical Aesthetics",
+      "Hair Loss Solutions"
     ],
-    "services": [],
+    "services": [
+      "Hair systems",
+      "Hair extensions",
+      "Hair restoration consultation"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -10831,11 +11414,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/hair-restoration-pmu/christoffels-hair-restoration",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "christoffels-hair-restoration",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "dakota-dermatology": {
@@ -10959,19 +11546,27 @@
     "google": {
       "rating": 5,
       "reviewCount": 331,
-      "description": "Encompass Wellness & Aesthetics. specializing in Primary Care + Aesthetics + Hormones. in the Medical Aesthetics & Skin category. located at 4301 W 57th St Ste 160, Sioux Falls, SD 57108. Phone: (605) 740-0414. Hormones + IV + primary care + aesthetics; 331 reviews"
+      "description": "Encompass Wellness & Aesthetics in Sioux Falls, SD specializes in bioidentical hormone replacement therapy, testosterone optimization, and thyroid support with a 5-star rating from 331 reviews."
     },
     "practice": {
-      "description": "Encompass Wellness and Esthetics offers bioidentical hormone replacement therapy, testosterone optimization, thyroid support, and peptide therapy. Mary Jordan, FNP-C, brings a root-cause approach to hormone health for women and men.",
-      "newPatients": true
+      "description": "Encompass Wellness & Aesthetics offers bioidentical hormone replacement therapy, testosterone optimization, thyroid support, and peptide therapy. Mary Jordan, FNP-C, brings a root-cause approach to hormone health for women and men.",
+      "newPatients": true,
+      "about": [
+        "Encompass Wellness & Aesthetics is located at 4301 W 57th St Ste 160, Sioux Falls, SD 57108. The practice specializes in hormone optimization and wellness services for both women and men.",
+        "Mary Jordan, FNP-C, leads the practice with a focus on identifying and addressing root causes of hormonal imbalance rather than treating symptoms alone.",
+        "The practice offers bioidentical hormone replacement therapy (BHRT), testosterone optimization, thyroid support, and peptide therapy as core services.",
+        "Patients can reach the practice at (605) 740-0414 or visit encompass-wellness.com for more information."
+      ]
     },
     "specialtyTags": [
       "Bioidentical HRT",
-      "Testosterone Therapy",
-      "Thyroid Optimization",
+      "Hormone Replacement Therapy",
+      "Testosterone Optimization",
+      "Thyroid Support",
       "Peptide Therapy",
-      "Hormone Therapy",
-      "Women's Health"
+      "Hormone Health",
+      "Women's Health",
+      "Men's Health"
     ],
     "services": [
       "Bioidentical Hormone Replacement Therapy",
@@ -10998,11 +11593,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/medical-aesthetics/encompass-wellness-aesthetics",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "encompass-wellness-aesthetics",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "glow-aesthetics-med-spa": {
@@ -11020,21 +11619,30 @@
     "google": {
       "rating": 5,
       "reviewCount": 0,
-      "description": "Glow Aesthetics Med Spa. specializing in MedSpa – BioTE / Injectables. in the Medical Aesthetics & Skin category. located at Hartford, SD (near Sioux Falls). Phone: (605) 595-4423. BioTE hormones + injectables; glow parties"
+      "description": "Glow Aesthetics Med Spa is a medical aesthetics provider specializing in BioTE and injectables, located in Hartford, SD near Sioux Falls, with a 5-star rating."
     },
     "practice": {
-      "description": "Glow Aesthetics Med Spa. specializing in MedSpa – BioTE / Injectables. in the Medical Aesthetics & Skin category. located at Hartford, SD (near Sioux Falls). Phone: (605) 595-4423. BioTE hormones + injectables; glow parties",
-      "newPatients": true
+      "description": "Glow Aesthetics Med Spa specializes in medical aesthetics with a focus on BioTE bioidentical hormone therapy and injectable treatments. Located in Hartford, SD near Sioux Falls.",
+      "newPatients": true,
+      "about": [
+        "Glow Aesthetics Med Spa offers medical aesthetic services including BioTE bioidentical hormone therapy and injectable treatments.",
+        "The practice is located in Hartford, SD, serving the Sioux Falls area.",
+        "Contact Glow Aesthetics Med Spa at (605) 595-4423 or visit theglowsd.com for more information."
+      ]
     },
     "specialtyTags": [
-      "Medical Aesthetician",
       "Medical Aesthetics",
-      "Botox",
-      "Dermal Fillers",
+      "BioTE",
       "Bioidentical Hormone Therapy",
+      "Injectables",
+      "Medical Aesthetician",
       "Skin Aging"
     ],
-    "services": [],
+    "services": [
+      "BioTE bioidentical hormone therapy",
+      "Injectable treatments",
+      "Medical aesthetics"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -11044,11 +11652,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/medical-aesthetics/glow-aesthetics-med-spa",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "glow-aesthetics-med-spa",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "infinity-medical-aesthetics": {
@@ -11066,21 +11678,30 @@
     "google": {
       "rating": 5,
       "reviewCount": 167,
-      "description": "Infinity Medical Aesthetics. specializing in MedSpa – Sciton Lasers (BBL/Halo/Moxi). in the Medical Aesthetics & Skin category. located at 2001 W Trevi Pl, Sioux Falls, SD 57108. Phone: (605) 777-1495. 167 reviews"
+      "description": "Infinity Medical Aesthetics is a medical aesthetics practice in Sioux Falls specializing in Sciton laser treatments (BBL, Halo, Moxi), rated 5 stars with 167 reviews."
     },
     "practice": {
-      "description": "Infinity Medical Aesthetics. specializing in MedSpa – Sciton Lasers (BBL/Halo/Moxi). in the Medical Aesthetics & Skin category. located at 2001 W Trevi Pl, Sioux Falls, SD 57108. Phone: (605) 777-1495. 167 reviews",
-      "newPatients": true
+      "description": "Infinity Medical Aesthetics specializes in medical aesthetic laser treatments using Sciton technology, including BBL, Halo, and Moxi systems. Located in Sioux Falls with a 5-star rating across 167 reviews.",
+      "newPatients": true,
+      "about": [
+        "Infinity Medical Aesthetics is a medical aesthetics practice located at 2001 W Trevi Pl in Sioux Falls, SD. The practice focuses on laser-based aesthetic treatments using Sciton laser platforms.",
+        "The practice offers services using BBL (BroadBand Light), Halo, and Moxi laser systems. These are commonly used for skin rejuvenation, texture improvement, and pigmentation concerns.",
+        "The practice maintains a 5-star Google rating based on 167 reviews."
+      ]
     },
     "specialtyTags": [
-      "Medical Aesthetician",
       "Medical Aesthetics",
       "Laser Treatment",
-      "Skin Aging",
-      "Acne Scars",
+      "Sciton Lasers",
+      "Skin Rejuvenation",
       "Medical Aesthetics & Skin"
     ],
-    "services": [],
+    "services": [
+      "BBL (BroadBand Light) laser treatment",
+      "Halo laser treatment",
+      "Moxi laser treatment",
+      "Laser skin rejuvenation"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -11090,11 +11711,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/medical-aesthetics/infinity-medical-aesthetics",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "infinity-medical-aesthetics",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "jmisko-surgical-design-md": {
@@ -11112,21 +11737,30 @@
     "google": {
       "rating": 4.9,
       "reviewCount": 457,
-      "description": "JMISKO Surgical Design MD. specializing in Plastic Surgery + MedSpa. in the Medical Aesthetics & Skin category. located at 6300 S Old Village Pl Ste 203, Sioux Falls, SD 57108. Phone: (402) 484-5144. Surgical + injectables; 457 reviews"
+      "description": "JMISKO Surgical Design MD is a plastic surgery and medical aesthetics practice in Sioux Falls, SD with a 4.9 rating from 457 reviews."
     },
     "practice": {
-      "description": "JMISKO Surgical Design MD. specializing in Plastic Surgery + MedSpa. in the Medical Aesthetics & Skin category. located at 6300 S Old Village Pl Ste 203, Sioux Falls, SD 57108. Phone: (402) 484-5144. Surgical + injectables; 457 reviews",
-      "newPatients": true
+      "description": "JMISKO Surgical Design MD specializes in plastic surgery and medical aesthetics in Sioux Falls. The practice offers surgical procedures and injectable treatments, with 457 patient reviews and a 4.9 rating.",
+      "newPatients": true,
+      "about": [
+        "JMISKO Surgical Design MD is located at 6300 S Old Village Pl Ste 203, Sioux Falls, SD 57108.",
+        "The practice combines surgical plastic surgery with medical spa services and injectables.",
+        "Contact the office at (402) 484-5144 for appointments and consultations."
+      ]
     },
     "specialtyTags": [
       "Plastic Surgeon",
-      "Medical Aesthetician",
       "Plastic Surgery",
       "Medical Aesthetics",
-      "Botox",
-      "Cosmetic Surgery"
+      "Cosmetic Surgery",
+      "Injectables",
+      "Surgical Design"
     ],
-    "services": [],
+    "services": [
+      "Plastic surgery consultation",
+      "Injectable treatments",
+      "Medical aesthetics"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -11136,11 +11770,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/plastic-surgery/jmisko-surgical-design-md",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "jmisko-surgical-design-md",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:07:44.985Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:07:44.985Z"
     }
   },
   "kj-relaxin-medical-spa": {
