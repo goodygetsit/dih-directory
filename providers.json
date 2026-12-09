@@ -6,7 +6,7 @@
       {
         "name": "Chiropractic Care",
         "slug": "chiropractic-care",
-        "count": 33,
+        "count": 47,
         "group": "Body & Movement"
       },
       {
@@ -36,19 +36,19 @@
       {
         "name": "Neurofeedback & Brain Health",
         "slug": "neurofeedback",
-        "count": 3,
+        "count": 4,
         "group": "Mind & Behavior"
       },
       {
         "name": "Functional Medicine",
         "slug": "functional-medicine",
-        "count": 8,
+        "count": 11,
         "group": "Medicine & Primary Care"
       },
       {
         "name": "Integrative & Naturopathic Medicine",
         "slug": "integrative-naturopathic",
-        "count": 8,
+        "count": 14,
         "group": "Medicine & Primary Care"
       },
       {
@@ -72,7 +72,7 @@
       {
         "name": "Dermatology",
         "slug": "dermatology",
-        "count": 26,
+        "count": 27,
         "group": "Specialty & Surgical"
       },
       {
@@ -90,7 +90,7 @@
       {
         "name": "ENT & Allergy",
         "slug": "ent-allergy",
-        "count": 16,
+        "count": 20,
         "group": "Specialty & Surgical"
       },
       {
@@ -102,7 +102,7 @@
       {
         "name": "Women's Health",
         "slug": "womens-health",
-        "count": 1,
+        "count": 2,
         "group": "Specialty & Surgical"
       },
       {
@@ -114,13 +114,13 @@
       {
         "name": "IV Therapy",
         "slug": "iv-therapy",
-        "count": 4,
+        "count": 10,
         "group": "Recovery & Regenerative"
       },
       {
         "name": "Hormone Therapy",
         "slug": "hormone-therapy",
-        "count": 8,
+        "count": 15,
         "group": "Recovery & Regenerative"
       },
       {
@@ -150,13 +150,13 @@
       {
         "name": "Massage & Bodywork",
         "slug": "massage",
-        "count": 8,
+        "count": 10,
         "group": "Other"
       },
       {
         "name": "Home Health & Caregiving",
         "slug": "home-health-caregiving",
-        "count": 13,
+        "count": 36,
         "group": "Other"
       },
       {
@@ -225,7 +225,7 @@
       {
         "name": "Hearing & Audiology",
         "slug": "hearing",
-        "count": 10,
+        "count": 15,
         "group": "Specialty & Surgical"
       }
     ],
@@ -11886,6 +11886,2489 @@
       "markets": [
         "twin-cities"
       ]
+    },
+    {
+      "name": "Hydrate IV Therapy",
+      "slug": "hydrate-iv-therapy",
+      "master_category": "IV Therapy",
+      "category_slug": "iv-therapy",
+      "blog_category": "IV Therapy",
+      "subcategory": "IV Hydration + NAD+",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "5047 France Ave S, Minneapolis, MN 55410",
+      "phone": "(612) 615-3338",
+      "website": "https://www.hydrateivtherapy.com",
+      "profile_url": "https://www.dialedin.health/directory/iv-therapy/hydrate-iv-therapy",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "IV therapy",
+        "IV hydration",
+        "NAD+",
+        "vitamin drips",
+        "Minneapolis",
+        "Edina"
+      ],
+      "markets": [
+        "twin-cities"
+      ]
+    },
+    {
+      "name": "Livly Wellness",
+      "slug": "livly-wellness",
+      "master_category": "IV Therapy",
+      "category_slug": "iv-therapy",
+      "blog_category": "IV Therapy",
+      "subcategory": "IV Therapy + Wellness",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "790 Cleveland Ave S, Suite 224 South, Saint Paul, MN 55116",
+      "phone": "(612) 662-5531",
+      "website": "https://livlywellness.com",
+      "profile_url": "https://www.dialedin.health/directory/iv-therapy/livly-wellness",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "IV therapy",
+        "IV hydration",
+        "vitamin drips",
+        "Saint Paul",
+        "Highland Park"
+      ],
+      "markets": [
+        "twin-cities"
+      ]
+    },
+    {
+      "name": "Restore Yourself to Health",
+      "slug": "restore-yourself-to-health",
+      "master_category": "IV Therapy",
+      "category_slug": "iv-therapy",
+      "blog_category": "IV Therapy",
+      "subcategory": "IV Therapy + Ozone",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "1604 W Lake St, Minneapolis, MN 55408",
+      "phone": "(952) 836-6814",
+      "website": "https://restoreyourselftohealth.com",
+      "profile_url": "https://www.dialedin.health/directory/iv-therapy/restore-yourself-to-health",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "IV therapy",
+        "ozone IV therapy",
+        "gut health IV",
+        "immunity IV",
+        "Uptown",
+        "Minneapolis"
+      ],
+      "markets": [
+        "twin-cities"
+      ]
+    },
+    {
+      "name": "Hayat Wellness Center",
+      "slug": "hayat-wellness-center",
+      "master_category": "IV Therapy",
+      "category_slug": "iv-therapy",
+      "blog_category": "IV Therapy",
+      "subcategory": "IV Therapy",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "505 E Grant St, Suite 3D, Minneapolis, MN 55404",
+      "phone": "(763) 358-9855",
+      "website": "https://hayatwellnesscenter.com",
+      "profile_url": "https://www.dialedin.health/directory/iv-therapy/hayat-wellness-center",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "IV therapy",
+        "Myers Cocktail",
+        "immunity drip",
+        "migraine relief IV",
+        "Minneapolis"
+      ],
+      "markets": [
+        "twin-cities"
+      ]
+    },
+    {
+      "name": "Twin Cities IV",
+      "slug": "twin-cities-iv",
+      "master_category": "IV Therapy",
+      "category_slug": "iv-therapy",
+      "blog_category": "IV Therapy",
+      "subcategory": "Mobile IV Therapy",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": "Mobile service to homes, hotels and offices across Minneapolis, Saint Paul and Saint Cloud.",
+      "address": null,
+      "phone": "(612) 492-1967",
+      "website": null,
+      "profile_url": "https://www.dialedin.health/directory/iv-therapy/twin-cities-iv",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "mobile IV therapy",
+        "IV hydration",
+        "NAD+",
+        "Myers Cocktail",
+        "at-home IV",
+        "Minneapolis",
+        "Saint Paul"
+      ],
+      "markets": [
+        "twin-cities"
+      ]
+    },
+    {
+      "name": "The DRIPBaR Edina",
+      "slug": "the-dripbar-edina",
+      "master_category": "IV Therapy",
+      "category_slug": "iv-therapy",
+      "blog_category": "IV Therapy",
+      "subcategory": "IV Therapy",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "3515 W 70th St, Edina, MN 55435",
+      "phone": "(612) 429-6822",
+      "website": null,
+      "profile_url": "https://www.dialedin.health/directory/iv-therapy/the-dripbar-edina",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "IV therapy",
+        "IV hydration",
+        "vitamin drips",
+        "Edina"
+      ],
+      "markets": [
+        "twin-cities"
+      ]
+    },
+    {
+      "name": "Be Well Natural Medicine",
+      "slug": "be-well-natural-medicine",
+      "master_category": "Integrative & Naturopathic Medicine",
+      "category_slug": "integrative-naturopathic",
+      "blog_category": "Integrative & Naturopathic Medicine",
+      "subcategory": "Naturopathic Medicine + Women's Health",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": "Twin Cities metro, greater Minnesota and Wisconsin.",
+      "address": "1025 Selby Ave, Suite 101, Saint Paul, MN 55104",
+      "phone": "(612) 440-7710",
+      "website": null,
+      "profile_url": "https://www.dialedin.health/directory/integrative-naturopathic/be-well-natural-medicine",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "naturopathic doctor",
+        "women's health",
+        "functional medicine",
+        "functional lab testing",
+        "DUTCH test",
+        "GI-MAP",
+        "Saint Paul"
+      ],
+      "markets": [
+        "twin-cities"
+      ]
+    },
+    {
+      "name": "Neighborhood Naturopathic",
+      "slug": "neighborhood-naturopathic",
+      "master_category": "Integrative & Naturopathic Medicine",
+      "category_slug": "integrative-naturopathic",
+      "blog_category": "Integrative & Naturopathic Medicine",
+      "subcategory": "Naturopathic Medicine",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "1516 W Lake St, Suite 220, Minneapolis, MN 55408",
+      "phone": null,
+      "website": null,
+      "profile_url": "https://www.dialedin.health/directory/integrative-naturopathic/neighborhood-naturopathic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "naturopathic doctor",
+        "naturopathic medicine",
+        "Uptown",
+        "Minneapolis"
+      ],
+      "markets": [
+        "twin-cities"
+      ]
+    },
+    {
+      "name": "Yggdrasil Naturopathic Medicine",
+      "slug": "yggdrasil-naturopathic-medicine",
+      "master_category": "Integrative & Naturopathic Medicine",
+      "category_slug": "integrative-naturopathic",
+      "blog_category": "Integrative & Naturopathic Medicine",
+      "subcategory": "Naturopathic + Functional Medicine",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "14525 Highway 7, Suite 375, Minnetonka, MN 55345",
+      "phone": null,
+      "website": "https://www.yggdrasilnaturopathic.com",
+      "profile_url": "https://www.dialedin.health/directory/integrative-naturopathic/yggdrasil-naturopathic-medicine",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "naturopathic doctor",
+        "functional medicine",
+        "integrative medicine",
+        "Minnetonka",
+        "Edina"
+      ],
+      "markets": [
+        "twin-cities"
+      ]
+    },
+    {
+      "name": "Warner Chiropractic Clinic",
+      "slug": "warner-chiropractic-clinic",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "2726 Johnson St NE, Minneapolis, MN 55418",
+      "phone": "(612) 789-1010",
+      "website": null,
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/warner-chiropractic-clinic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "chiropractic",
+        "Northeast Minneapolis"
+      ],
+      "markets": [
+        "twin-cities"
+      ]
+    },
+    {
+      "name": "Caron Chiropractic Clinic",
+      "slug": "caron-chiropractic-clinic",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic + Dry Needling",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "482 Snelling Ave S, Saint Paul, MN 55116",
+      "phone": "(651) 255-9999",
+      "website": null,
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/caron-chiropractic-clinic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "chiropractic",
+        "dry needling",
+        "Saint Paul"
+      ],
+      "markets": [
+        "twin-cities"
+      ]
+    },
+    {
+      "name": "Experience Wellness Chiropractic",
+      "slug": "experience-wellness-chiropractic",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Plymouth, MN",
+      "phone": "(763) 383-5109",
+      "website": "https://experiencewellnessmn.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/experience-wellness-chiropractic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Plymouth",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Experience Wellness Chiropractic is based in Plymouth, MN. Light Force Tonal chiropractic for fussy infants, colicky babies and sensory challenges. Serving Plymouth since 2014."
+    },
+    {
+      "name": "Floro Chiropractic",
+      "slug": "floro-chiropractic",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Eden Prairie, MN",
+      "phone": "(952) 934-7582",
+      "website": "https://florochiropractic.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/floro-chiropractic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Eden Prairie",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Floro Chiropractic is based in Eden Prairie, MN. Applied Kinesiology manual muscle strength testing paired with food sensitivity testing and microcurrent spinal rehab."
+    },
+    {
+      "name": "Wellhouse Chiropractic",
+      "slug": "wellhouse-chiropractic",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Maple Grove, MN",
+      "phone": null,
+      "website": "https://wellhousechiro.org",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/wellhouse-chiropractic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Maple Grove",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Wellhouse Chiropractic is based in Maple Grove, MN. All-female chiropractor team. Webster Technique prenatal care with diagnostic scans that quantify nervous system stress."
+    },
+    {
+      "name": "Hearing Health Clinic",
+      "slug": "hearing-health-clinic",
+      "master_category": "Hearing & Audiology",
+      "category_slug": "hearing",
+      "blog_category": "Hearing & Audiology",
+      "subcategory": "Hearing & Audiology",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Osseo, MN",
+      "phone": "(763) 657-0675",
+      "website": "https://hearinghealthmn.com",
+      "profile_url": "https://www.dialedin.health/directory/hearing/hearing-health-clinic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Osseo",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Hearing Health Clinic is based in Osseo, MN. Dr. Heidi Hill runs CogniHear, testing the entire auditory system from ear to brain."
+    },
+    {
+      "name": "Legacy Home Care",
+      "slug": "legacy-home-care",
+      "master_category": "Home Health & Caregiving",
+      "category_slug": "home-health-caregiving",
+      "blog_category": "Home Health & Caregiving",
+      "subcategory": "Home Health & Caregiving",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Golden Valley, MN",
+      "phone": "(763) 593-1000",
+      "website": "https://legacyhc.net",
+      "profile_url": "https://www.dialedin.health/directory/home-health-caregiving/legacy-home-care",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Golden Valley",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Legacy Home Care is based in Golden Valley, MN. Over 26 years of private-pay home care across 21 Minnesota counties. In-house RN Director of Nursing and Director of Operations. Known for quick response time and flexible scheduling."
+    },
+    {
+      "name": "Seniors Helping Seniors - Minneapolis West",
+      "slug": "seniors-helping-seniors-minneapolis-west",
+      "master_category": "Home Health & Caregiving",
+      "category_slug": "home-health-caregiving",
+      "blog_category": "Home Health & Caregiving",
+      "subcategory": "Home Health & Caregiving",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Plymouth, MN",
+      "phone": "(763) 694-0165",
+      "website": "https://seniorshelpingseniors.com",
+      "profile_url": "https://www.dialedin.health/directory/home-health-caregiving/seniors-helping-seniors-minneapolis-west",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Plymouth",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Seniors Helping Seniors - Minneapolis West is based in Plymouth, MN. Owner Kim Nermyr hires only senior citizens as caregivers, matching seniors with seniors. Serves Bloomington, Minnetonka, Edina, Hopkins, Wayzata, Plymouth, Maple Grove, Eden Prairie and Chanhassen."
+    },
+    {
+      "name": "Dragonfly Menopause Care",
+      "slug": "dragonfly-menopause-care",
+      "master_category": "Hormone Therapy",
+      "category_slug": "hormone-therapy",
+      "blog_category": "Hormone Therapy",
+      "subcategory": "Hormone Therapy",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Chanhassen, MN",
+      "phone": "(952) 900-3436",
+      "website": "https://dragonflymenopausecare.com",
+      "profile_url": "https://www.dialedin.health/directory/hormone-therapy/dragonfly-menopause-care",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Chanhassen",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Dragonfly Menopause Care is based in Chanhassen, MN. Menopause Society certified. Bioidentical estrogen, progesterone and testosterone plus a menopause-in-cancer-care track. Second physician joined 2026."
+    },
+    {
+      "name": "Function Health and Wellness",
+      "slug": "function-health-and-wellness",
+      "master_category": "Acupuncture & TCM",
+      "category_slug": "acupuncture-tcm",
+      "blog_category": "Acupuncture & TCM",
+      "subcategory": "Acupuncture & TCM",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "St. Louis Park, MN",
+      "phone": "(952) 417-6433",
+      "website": "https://functionmn.com",
+      "profile_url": "https://www.dialedin.health/directory/acupuncture-tcm/function-health-and-wellness",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "St. Louis Park",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Function Health and Wellness is based in St. Louis Park, MN. Acupuncture-led practice treating hormone balance and fertility. Second acupuncturist handles fertility cases."
+    },
+    {
+      "name": "Advanced Wellness and Sports Rehab",
+      "slug": "advanced-wellness-and-sports-rehab",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Champlin, MN",
+      "phone": "(763) 291-0202",
+      "website": "https://advancedwellnessandsports.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/advanced-wellness-and-sports-rehab",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Champlin",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Advanced Wellness and Sports Rehab is based in Champlin, MN. Graston Technique soft tissue plus acupuncture and cold laser. Owner was on-course chiropractor for the PGA Tour Champions 3M Tournament."
+    },
+    {
+      "name": "Andrashko Chiropractic Plus",
+      "slug": "andrashko-chiropractic-plus",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Golden Valley, MN",
+      "phone": "(952) 253-3880",
+      "website": "https://andrashko.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/andrashko-chiropractic-plus",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Golden Valley",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Andrashko Chiropractic Plus is based in Golden Valley, MN. Applied Kinesiology alongside BioSET sessions, ear candling and herbal protocols."
+    },
+    {
+      "name": "Center of Balance",
+      "slug": "center-of-balance",
+      "master_category": "Acupuncture & TCM",
+      "category_slug": "acupuncture-tcm",
+      "blog_category": "Acupuncture & TCM",
+      "subcategory": "Acupuncture & TCM",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Minnetonka, MN",
+      "phone": "(612) 389-1513",
+      "website": "https://centerofbalanceacu.com",
+      "profile_url": "https://www.dialedin.health/directory/acupuncture-tcm/center-of-balance",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Minnetonka",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Center of Balance is based in Minnetonka, MN. Blends acupuncture with cupping, gua sha, auricular therapy, reiki and kinesiology taping."
+    },
+    {
+      "name": "Lymph Lounge",
+      "slug": "lymph-lounge",
+      "master_category": "Massage & Bodywork",
+      "category_slug": "massage",
+      "blog_category": "Massage & Bodywork",
+      "subcategory": "Massage & Bodywork",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Edina, MN",
+      "phone": "(612) 817-8644",
+      "website": "https://lymphlounge.co",
+      "profile_url": "https://www.dialedin.health/directory/massage/lymph-lounge",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Edina",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Lymph Lounge is based in Edina, MN. Owner is 3x nationally certified in lymphatic drainage massage. Pairs manual lymphatic work with red light therapy and sauna."
+    },
+    {
+      "name": "Park East Chiropractic",
+      "slug": "park-east-chiropractic",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Brooklyn Park, MN",
+      "phone": "(763) 494-4900",
+      "website": "https://parkeastchiro.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/park-east-chiropractic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Brooklyn Park",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Park East Chiropractic is based in Brooklyn Park, MN. Gentle painless adjusting for newborns through elderly. 2017 Sun Newspaper Readers Choice Best Chiropractor."
+    },
+    {
+      "name": "Resonant Wellness",
+      "slug": "resonant-wellness",
+      "master_category": "Energy Medicine & Alternative Healing",
+      "category_slug": "energy-medicine-alternative-healing",
+      "blog_category": "Energy Medicine & Alternative Healing",
+      "subcategory": "Energy Medicine & Alternative Healing",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Minnetonka, MN",
+      "phone": "(612) 590-2231",
+      "website": "https://resonantwellness.us",
+      "profile_url": "https://www.dialedin.health/directory/energy-medicine-alternative-healing/resonant-wellness",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Minnetonka",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Resonant Wellness is based in Minnetonka, MN. Offers Star Magic Healing metaphysical modality alongside reiki in-person and distance, and somatic breathwork."
+    },
+    {
+      "name": "Rising Sun Reiki Studio",
+      "slug": "rising-sun-reiki-studio",
+      "master_category": "Energy Medicine & Alternative Healing",
+      "category_slug": "energy-medicine-alternative-healing",
+      "blog_category": "Energy Medicine & Alternative Healing",
+      "subcategory": "Energy Medicine & Alternative Healing",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Excelsior, MN",
+      "phone": "(612) 940-5851",
+      "website": "https://risingsunreikistudio.com",
+      "profile_url": "https://www.dialedin.health/directory/energy-medicine-alternative-healing/rising-sun-reiki-studio",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Excelsior",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Rising Sun Reiki Studio is based in Excelsior, MN. Reiki certification through Master Teacher level, plus hypnosis and past life review sessions."
+    },
+    {
+      "name": "Sun Acupuncture",
+      "slug": "sun-acupuncture",
+      "master_category": "Acupuncture & TCM",
+      "category_slug": "acupuncture-tcm",
+      "blog_category": "Acupuncture & TCM",
+      "subcategory": "Acupuncture & TCM",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Minnetonka, MN",
+      "phone": "(952) 935-0600",
+      "website": "https://sunacupuncturemn.com",
+      "profile_url": "https://www.dialedin.health/directory/acupuncture-tcm/sun-acupuncture",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Minnetonka",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Sun Acupuncture is based in Minnetonka, MN. Sports Medicine Acupuncture, AcuLift micro and nanoneedling, and Emotional Energy Release classes."
+    },
+    {
+      "name": "Y Wellness",
+      "slug": "y-wellness",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Plymouth, MN",
+      "phone": "(763) 543-9080",
+      "website": "https://ywellnessmn.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/y-wellness",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Plymouth",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Y Wellness is based in Plymouth, MN. Strict Gonstead System using five-criteria analysis including Nervoscope heat instrumentation. Adds pelvic floor therapy."
+    },
+    {
+      "name": "Yinergy Acupuncture",
+      "slug": "yinergy-acupuncture",
+      "master_category": "Acupuncture & TCM",
+      "category_slug": "acupuncture-tcm",
+      "blog_category": "Acupuncture & TCM",
+      "subcategory": "Acupuncture & TCM",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Golden Valley, MN",
+      "phone": null,
+      "website": "https://yinergyacupuncture.com",
+      "profile_url": "https://www.dialedin.health/directory/acupuncture-tcm/yinergy-acupuncture",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Golden Valley",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Yinergy Acupuncture is based in Golden Valley, MN. Women's health and fertility focus supporting IVF and IUI cycles and labor prep, with an online herbal dispensary."
+    },
+    {
+      "name": "Remedy Medical Aesthetics and Wellness",
+      "slug": "remedy-medical-aesthetics-and-wellness",
+      "master_category": "Medical Aesthetics",
+      "category_slug": "medical-aesthetics",
+      "blog_category": "Medical Aesthetics",
+      "subcategory": "Medical Aesthetics",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Maple Grove, MN",
+      "phone": "(612) 568-5845",
+      "website": "https://remedywellnessclinic.com",
+      "profile_url": "https://www.dialedin.health/directory/medical-aesthetics/remedy-medical-aesthetics-and-wellness",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Maple Grove",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Remedy Medical Aesthetics and Wellness is based in Maple Grove, MN. Led by Kristina Thissen PA-C. Injectables and laser skin treatments plus BHRT pellets and medical weight loss."
+    },
+    {
+      "name": "CareMN Home Care",
+      "slug": "caremn-home-care",
+      "master_category": "Home Health & Caregiving",
+      "category_slug": "home-health-caregiving",
+      "blog_category": "Home Health & Caregiving",
+      "subcategory": "Home Health & Caregiving",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Minnetonka, MN",
+      "phone": "(612) 888-1168",
+      "website": "https://caremn.org",
+      "profile_url": "https://www.dialedin.health/directory/home-health-caregiving/caremn-home-care",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Minnetonka",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "CareMN Home Care is based in Minnetonka, MN. Locally owned independent (not a franchise) established 2021. Bills LTC insurance directly with Genworth, Mutual of Omaha, John Hancock and Transamerica. Specializes in dementia and Parkinson's care with same-caregiver-every-visit model."
+    },
+    {
+      "name": "Cornerstone Caregiving - Maple Grove",
+      "slug": "cornerstone-caregiving-maple-grove",
+      "master_category": "Home Health & Caregiving",
+      "category_slug": "home-health-caregiving",
+      "blog_category": "Home Health & Caregiving",
+      "subcategory": "Home Health & Caregiving",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Maple Grove, MN",
+      "phone": "(763) 373-3058",
+      "website": "https://cornerstonecaregiving.com",
+      "profile_url": "https://www.dialedin.health/directory/home-health-caregiving/cornerstone-caregiving-maple-grove",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Maple Grove",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Cornerstone Caregiving - Maple Grove is based in Maple Grove, MN. Operating Director Mike Vezies covers 30+ cities across Anoka, Hennepin, Sherburne and Wright counties. Veteran/HHA care, hospice and palliative support, 24-hour care."
+    },
+    {
+      "name": "Champion Naturopathic Health",
+      "slug": "champion-naturopathic-health",
+      "master_category": "Integrative & Naturopathic Medicine",
+      "category_slug": "integrative-naturopathic",
+      "blog_category": "Integrative & Naturopathic Medicine",
+      "subcategory": "Integrative & Naturopathic Medicine",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Minnetonka, MN",
+      "phone": "(952) 417-1912",
+      "website": "https://championnh.com",
+      "profile_url": "https://www.dialedin.health/directory/integrative-naturopathic/champion-naturopathic-health",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Minnetonka",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Champion Naturopathic Health is based in Minnetonka, MN. ND solo practice with a dedicated functional medicine testing page. Digestive disorders and thyroid disease."
+    },
+    {
+      "name": "Integrative Health and Wellness Clinic",
+      "slug": "integrative-health-and-wellness-clinic",
+      "master_category": "Functional Medicine",
+      "category_slug": "functional-medicine",
+      "blog_category": "Functional Medicine",
+      "subcategory": "Functional Medicine",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Brooklyn Park, MN",
+      "phone": "(763) 264-5402",
+      "website": "https://integrativehealthandwellnessclinic.com",
+      "profile_url": "https://www.dialedin.health/directory/functional-medicine/integrative-health-and-wellness-clinic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Brooklyn Park",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Integrative Health and Wellness Clinic is based in Brooklyn Park, MN. Two FNP-BC owners running hormone therapy, IV therapy and functional medicine alongside a medspa arm. Open Mon-Sat until 8pm."
+    },
+    {
+      "name": "Journey to Wellness Within",
+      "slug": "journey-to-wellness-within",
+      "master_category": "Hormone Therapy",
+      "category_slug": "hormone-therapy",
+      "blog_category": "Hormone Therapy",
+      "subcategory": "Hormone Therapy",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "St. Louis Park, MN",
+      "phone": "(612) 405-5904",
+      "website": "https://journeytowellnesswithin.com",
+      "profile_url": "https://www.dialedin.health/directory/hormone-therapy/journey-to-wellness-within",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "St. Louis Park",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Journey to Wellness Within is based in St. Louis Park, MN. FNP-owned. Workups cover estrogen, progesterone, testosterone, cortisol, insulin and thyroid with a perimenopause focus."
+    },
+    {
+      "name": "Panka Natural Health",
+      "slug": "panka-natural-health",
+      "master_category": "Integrative & Naturopathic Medicine",
+      "category_slug": "integrative-naturopathic",
+      "blog_category": "Integrative & Naturopathic Medicine",
+      "subcategory": "Integrative & Naturopathic Medicine",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Hopkins, MN",
+      "phone": "(612) 568-8382",
+      "website": "https://pankanaturalhealth.com",
+      "profile_url": "https://www.dialedin.health/directory/integrative-naturopathic/panka-natural-health",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Hopkins",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Panka Natural Health is based in Hopkins, MN. Husband-and-wife ND team. Functional lab testing, gut health and women's hormone care, licensed MN and WI telehealth."
+    },
+    {
+      "name": "Revolution Chiropractic Wellness Center",
+      "slug": "revolution-chiropractic-wellness-center",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Plymouth, MN",
+      "phone": "(763) 425-4577",
+      "website": "https://revolution-chiropractic.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/revolution-chiropractic-wellness-center",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Plymouth",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Revolution Chiropractic Wellness Center is based in Plymouth, MN. Offers Zing Cerebellum Support and thermography, and runs FreeHouse, a sliding-scale community clinic."
+    },
+    {
+      "name": "Sanctuary Float Spa",
+      "slug": "sanctuary-float-spa",
+      "master_category": "Massage & Bodywork",
+      "category_slug": "massage",
+      "blog_category": "Massage & Bodywork",
+      "subcategory": "Massage & Bodywork",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Minnetonka, MN",
+      "phone": "(952) 405-6619",
+      "website": "https://sanctuaryfloatspa.com",
+      "profile_url": "https://www.dialedin.health/directory/massage/sanctuary-float-spa",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Minnetonka",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Sanctuary Float Spa is based in Minnetonka, MN. Private float suites with Epsom-salt water, now paired with peptide therapy consultations."
+    },
+    {
+      "name": "The Brost Clinic",
+      "slug": "the-brost-clinic",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Wayzata, MN",
+      "phone": "(952) 473-9637",
+      "website": "https://thebrostclinic.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/the-brost-clinic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Wayzata",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "The Brost Clinic is based in Wayzata, MN. Founded 1986 by a Swedish chiropractor and her husband. First clinic in Minnesota to offer DRX9000 disc decompression. All staff chiropractors board certified in acupuncture."
+    },
+    {
+      "name": "Anew Medspa Clinic",
+      "slug": "anew-medspa-clinic",
+      "master_category": "Medical Aesthetics",
+      "category_slug": "medical-aesthetics",
+      "blog_category": "Medical Aesthetics",
+      "subcategory": "Medical Aesthetics",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Minnetonka, MN",
+      "phone": "(612) 208-0741",
+      "website": "https://medspa.clinic",
+      "profile_url": "https://www.dialedin.health/directory/medical-aesthetics/anew-medspa-clinic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Minnetonka",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Anew Medspa Clinic is based in Minnetonka, MN. Advanced training facility for Galderma, Suneva and Sciton lasers. Bella Diamond top 1 percent Bellafill provider in the country."
+    },
+    {
+      "name": "Dignity Adult Services",
+      "slug": "dignity-adult-services",
+      "master_category": "Home Health & Caregiving",
+      "category_slug": "home-health-caregiving",
+      "blog_category": "Home Health & Caregiving",
+      "subcategory": "Home Health & Caregiving",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Minnetonka, MN",
+      "phone": "(952) 229-4861",
+      "website": "https://dignitymn.com",
+      "profile_url": "https://www.dialedin.health/directory/home-health-caregiving/dignity-adult-services",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Minnetonka",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Dignity Adult Services is based in Minnetonka, MN. Licensed adult day center on Wayzata Blvd specializing in memory support and dementia care with nursing support and caregiver respite. Named 2025 Best Adult Daycare in Minnesota."
+    },
+    {
+      "name": "Joyful Companions Home Care",
+      "slug": "joyful-companions-home-care",
+      "master_category": "Home Health & Caregiving",
+      "category_slug": "home-health-caregiving",
+      "blog_category": "Home Health & Caregiving",
+      "subcategory": "Home Health & Caregiving",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Plymouth, MN",
+      "phone": "(763) 544-0401",
+      "website": "https://joyfulcompanions.com",
+      "profile_url": "https://www.dialedin.health/directory/home-health-caregiving/joyful-companions-home-care",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Plymouth",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Joyful Companions Home Care is based in Plymouth, MN. Christian-based, family-owned and locally operated since 2007. Mission to glorify God by bringing joy to others. Member of the Parkinson's Foundation community partners program."
+    },
+    {
+      "name": "Bhakti Wellness Center",
+      "slug": "bhakti-wellness-center",
+      "master_category": "Functional Medicine",
+      "category_slug": "functional-medicine",
+      "blog_category": "Functional Medicine",
+      "subcategory": "Functional Medicine",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Edina, MN",
+      "phone": "(612) 859-7709",
+      "website": "https://bhakticlinic.com",
+      "profile_url": "https://www.dialedin.health/directory/functional-medicine/bhakti-wellness-center",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Edina",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Bhakti Wellness Center is based in Edina, MN. Multi-practitioner integrative center co-located with Bhakti Brain Health. Bioelectric medicine and neurofeedback."
+    },
+    {
+      "name": "Clinic Sofia OBGYN",
+      "slug": "clinic-sofia-obgyn",
+      "master_category": "Women's Health",
+      "category_slug": "womens-health",
+      "blog_category": "Women's Health",
+      "subcategory": "Women's Health",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Edina, MN",
+      "phone": "(952) 922-7600",
+      "website": "https://clinicsofia.com",
+      "profile_url": "https://www.dialedin.health/directory/womens-health/clinic-sofia-obgyn",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Edina",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Clinic Sofia OBGYN is based in Edina, MN. Independent physician-owned OBGYN that added functional medicine consulting. Separate perimenopause and menopause service line. Edina and Maple Grove."
+    },
+    {
+      "name": "LAK MedSpa",
+      "slug": "lak-medspa",
+      "master_category": "Hormone Therapy",
+      "category_slug": "hormone-therapy",
+      "blog_category": "Hormone Therapy",
+      "subcategory": "Hormone Therapy",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Wayzata, MN",
+      "phone": null,
+      "website": "https://lakmedspa.com",
+      "profile_url": "https://www.dialedin.health/directory/hormone-therapy/lak-medspa",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Wayzata",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "LAK MedSpa is based in Wayzata, MN. Bioidentical hormone pellet therapy for women and men plus semaglutide medical weight loss under physician supervision."
+    },
+    {
+      "name": "Bhakti Brain Health Clinic",
+      "slug": "bhakti-brain-health-clinic",
+      "master_category": "Neurofeedback & Brain Health",
+      "category_slug": "neurofeedback",
+      "blog_category": "Neurofeedback & Brain Health",
+      "subcategory": "Neurofeedback & Brain Health",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Edina, MN",
+      "phone": "(888) 783-2242",
+      "website": "https://bhaktibrainhealthclinic.com",
+      "profile_url": "https://www.dialedin.health/directory/neurofeedback/bhakti-brain-health-clinic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Edina",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Bhakti Brain Health Clinic is based in Edina, MN. QEEG brain mapping with neurofeedback, cranial electrical stimulation, photobiomodulation, audio-visual entrainment and HRV training."
+    },
+    {
+      "name": "Robin Wellness Center",
+      "slug": "robin-wellness-center",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "New Hope, MN",
+      "phone": "(763) 746-1244",
+      "website": "https://robinwellnesscenter.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/robin-wellness-center",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "New Hope",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Robin Wellness Center is based in New Hope, MN. Pediatric and pregnancy chiropractic plus spinal decompression. Voted Top Chiropractor by Minnesota Monthly nine consecutive years."
+    },
+    {
+      "name": "The Wellery Chiropractic",
+      "slug": "the-wellery-chiropractic",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Maple Grove, MN",
+      "phone": "(763) 333-7441",
+      "website": "https://thewellerymn.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/the-wellery-chiropractic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Maple Grove",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "The Wellery Chiropractic is based in Maple Grove, MN. Neurologically-focused adjustments guided by INSiGHT nervous system scans. ICPA Webster certified for prenatal and pediatric."
+    },
+    {
+      "name": "Zen Chiropractic",
+      "slug": "zen-chiropractic",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Eden Prairie, MN",
+      "phone": "(952) 500-8733",
+      "website": "https://zenchiropracticinc.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/zen-chiropractic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Eden Prairie",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Zen Chiropractic is based in Eden Prairie, MN. Gonstead technique plus red light therapy, Power Plate and dry needling. Reports 75,000 plus adjustments over 16 years."
+    },
+    {
+      "name": "ADVENT",
+      "slug": "advent",
+      "master_category": "ENT & Allergy",
+      "category_slug": "ent-allergy",
+      "blog_category": "ENT & Allergy",
+      "subcategory": "ENT & Allergy",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Maple Grove, MN",
+      "phone": "(763) 250-1026",
+      "website": "https://adventknows.com",
+      "profile_url": "https://www.dialedin.health/directory/ent-allergy/advent",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Maple Grove",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "ADVENT is based in Maple Grove, MN. Privately owned breathing and sleep clinic where 99 percent of procedures including balloon sinuplasty are done in-office in 20 to 30 minutes."
+    },
+    {
+      "name": "Americas Best Hearing",
+      "slug": "americas-best-hearing",
+      "master_category": "Hearing & Audiology",
+      "category_slug": "hearing",
+      "blog_category": "Hearing & Audiology",
+      "subcategory": "Hearing & Audiology",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Maple Grove, MN",
+      "phone": "(763) 325-1426",
+      "website": "https://americasbesthearing.com",
+      "profile_url": "https://www.dialedin.health/directory/hearing/americas-best-hearing",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Maple Grove",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Americas Best Hearing is based in Maple Grove, MN. Hearing Instrument Specialist Joel Shanahan. On-site soundproof hearing test booth."
+    },
+    {
+      "name": "Audiology Concepts",
+      "slug": "audiology-concepts",
+      "master_category": "Hearing & Audiology",
+      "category_slug": "hearing",
+      "blog_category": "Hearing & Audiology",
+      "subcategory": "Hearing & Audiology",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Edina, MN",
+      "phone": "(952) 592-7590",
+      "website": "https://audiologyconcepts.com",
+      "profile_url": "https://www.dialedin.health/directory/hearing/audiology-concepts",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Edina",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Audiology Concepts is based in Edina, MN. Owner and CEO Jason Leyendecker AuD. Edina office staffed by two additional audiologists."
+    },
+    {
+      "name": "Beautifeye",
+      "slug": "beautifeye",
+      "master_category": "Medical Aesthetics",
+      "category_slug": "medical-aesthetics",
+      "blog_category": "Medical Aesthetics",
+      "subcategory": "Medical Aesthetics",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Edina, MN",
+      "phone": null,
+      "website": "https://beautifeye.org",
+      "profile_url": "https://www.dialedin.health/directory/medical-aesthetics/beautifeye",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Edina",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Beautifeye is based in Edina, MN. Owner-run cosmetic clinic with Edina and Excelsior locations offering fillers, chemical peels, medical facials, laser and microneedling."
+    },
+    {
+      "name": "Belladerm MedSpa",
+      "slug": "belladerm-medspa",
+      "master_category": "Medical Aesthetics",
+      "category_slug": "medical-aesthetics",
+      "blog_category": "Medical Aesthetics",
+      "subcategory": "Medical Aesthetics",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Maple Grove, MN",
+      "phone": "(763) 494-9905",
+      "website": "https://belladermmedspa.com",
+      "profile_url": "https://www.dialedin.health/directory/medical-aesthetics/belladerm-medspa",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Maple Grove",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Belladerm MedSpa is based in Maple Grove, MN. Local Maple Grove med spa on Main Street promoting CoolSculpting."
+    },
+    {
+      "name": "Holly Hanson MD",
+      "slug": "holly-hanson-md",
+      "master_category": "Dermatology",
+      "category_slug": "dermatology",
+      "blog_category": "Dermatology",
+      "subcategory": "Dermatology",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Eden Prairie, MN",
+      "phone": "(952) 934-7336",
+      "website": "https://drhollyhanson.com",
+      "profile_url": "https://www.dialedin.health/directory/dermatology/holly-hanson-md",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Eden Prairie",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Holly Hanson MD is based in Eden Prairie, MN. Board-certified dermatologist owner with Eden Prairie and Maple Grove offices. Pairs skin cancer surgery with injectables and CoolSculpting."
+    },
+    {
+      "name": "LivSkin MedSpa",
+      "slug": "livskin-medspa",
+      "master_category": "Medical Aesthetics",
+      "category_slug": "medical-aesthetics",
+      "blog_category": "Medical Aesthetics",
+      "subcategory": "Medical Aesthetics",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Excelsior, MN",
+      "phone": "(952) 679-6538",
+      "website": "https://livskinmedspa.com",
+      "profile_url": "https://www.dialedin.health/directory/medical-aesthetics/livskin-medspa",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Excelsior",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "LivSkin MedSpa is based in Excelsior, MN. Two owner-run locations in Excelsior and Minnetonka. SkinPen microneedling and pharmaceutical-grade skincare."
+    },
+    {
+      "name": "Minnesota Allergy and Asthma",
+      "slug": "minnesota-allergy-and-asthma",
+      "master_category": "ENT & Allergy",
+      "category_slug": "ent-allergy",
+      "blog_category": "ENT & Allergy",
+      "subcategory": "ENT & Allergy",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Edina, MN",
+      "phone": "(952) 746-1854",
+      "website": "https://minnesotaaa.com",
+      "profile_url": "https://www.dialedin.health/directory/ent-allergy/minnesota-allergy-and-asthma",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Edina",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Minnesota Allergy and Asthma is based in Edina, MN. Independent allergy and asthma clinic on York Ave S."
+    },
+    {
+      "name": "Minnesota ENT",
+      "slug": "minnesota-ent",
+      "master_category": "ENT & Allergy",
+      "category_slug": "ent-allergy",
+      "blog_category": "ENT & Allergy",
+      "subcategory": "ENT & Allergy",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Golden Valley, MN",
+      "phone": "(763) 233-5755",
+      "website": "https://minnesotaent.com",
+      "profile_url": "https://www.dialedin.health/directory/ent-allergy/minnesota-ent",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Golden Valley",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Minnesota ENT is based in Golden Valley, MN. Independent ENT group with Golden Valley, Maple Grove and Robbinsdale offices. Promotes balloon sinuplasty for chronic sinusitis."
+    },
+    {
+      "name": "Minnesota Hearing Aid Professionals",
+      "slug": "minnesota-hearing-aid-professionals",
+      "master_category": "Hearing & Audiology",
+      "category_slug": "hearing",
+      "blog_category": "Hearing & Audiology",
+      "subcategory": "Hearing & Audiology",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "St. Louis Park, MN",
+      "phone": "(612) 871-2445",
+      "website": "https://mhapi.com",
+      "profile_url": "https://www.dialedin.health/directory/hearing/minnesota-hearing-aid-professionals",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "St. Louis Park",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Minnesota Hearing Aid Professionals is based in St. Louis Park, MN. Independent hearing aid practice with five metro offices including St. Louis Park, Edina and Maple Grove."
+    },
+    {
+      "name": "Pure Lux Medspa",
+      "slug": "pure-lux-medspa",
+      "master_category": "Medical Aesthetics",
+      "category_slug": "medical-aesthetics",
+      "blog_category": "Medical Aesthetics",
+      "subcategory": "Medical Aesthetics",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Edina, MN",
+      "phone": "(952) 460-0160",
+      "website": "https://mypurelux.com",
+      "profile_url": "https://www.dialedin.health/directory/medical-aesthetics/pure-lux-medspa",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Edina",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Pure Lux Medspa is based in Edina, MN. Independent med spa on France Ave offering SculpSure body contouring alongside injectables and microneedling."
+    },
+    {
+      "name": "Renew ENT and Hearing Center",
+      "slug": "renew-ent-and-hearing-center",
+      "master_category": "ENT & Allergy",
+      "category_slug": "ent-allergy",
+      "blog_category": "ENT & Allergy",
+      "subcategory": "ENT & Allergy",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Edina, MN",
+      "phone": "(952) 832-5252",
+      "website": "https://renewent.com",
+      "profile_url": "https://www.dialedin.health/directory/ent-allergy/renew-ent-and-hearing-center",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Edina",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Renew ENT and Hearing Center is based in Edina, MN. Four-physician private ENT group on France Ave that also runs Renew Plastic Surgery in-house."
+    },
+    {
+      "name": "Skin Artisans",
+      "slug": "skin-artisans",
+      "master_category": "Medical Aesthetics",
+      "category_slug": "medical-aesthetics",
+      "blog_category": "Medical Aesthetics",
+      "subcategory": "Medical Aesthetics",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Minnetonka, MN",
+      "phone": "(612) 930-1111",
+      "website": "https://skinartisans.com",
+      "profile_url": "https://www.dialedin.health/directory/medical-aesthetics/skin-artisans",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Minnetonka",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Skin Artisans is based in Minnetonka, MN. Medical director Dr. Allison Heimer. ClearSilk, MOXI and ProFractional lasers run by Advanced Practice Estheticians who are certified laser safety officers."
+    },
+    {
+      "name": "Skin Rejuvenation Clinic",
+      "slug": "skin-rejuvenation-clinic",
+      "master_category": "Medical Aesthetics",
+      "category_slug": "medical-aesthetics",
+      "blog_category": "Medical Aesthetics",
+      "subcategory": "Medical Aesthetics",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Edina, MN",
+      "phone": "(952) 920-6545",
+      "website": "https://skinrejuvenationclinic.net",
+      "profile_url": "https://www.dialedin.health/directory/medical-aesthetics/skin-rejuvenation-clinic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Edina",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Skin Rejuvenation Clinic is based in Edina, MN. Physician-owned cosmetic skin and body clinic on Minnesota Dr featuring Halo laser resurfacing."
+    },
+    {
+      "name": "Snoring and Sleep Apnea Dental Treatment Center",
+      "slug": "snoring-and-sleep-apnea-dental-treatment-center",
+      "master_category": "Sleep Medicine",
+      "category_slug": "sleep-medicine",
+      "blog_category": "Sleep Medicine",
+      "subcategory": "Sleep Medicine",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Edina, MN",
+      "phone": "(952) 345-0290",
+      "website": "https://snoringandsleepapneamn.com",
+      "profile_url": "https://www.dialedin.health/directory/sleep-medicine/snoring-and-sleep-apnea-dental-treatment-center",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Edina",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Snoring and Sleep Apnea Dental Treatment Center is based in Edina, MN. Dr. Jonathan Parker uses custom oral appliance therapy with experience across ten different appliances."
+    },
+    {
+      "name": "Tinnitus and Hyperacusis Clinic",
+      "slug": "tinnitus-and-hyperacusis-clinic",
+      "master_category": "Hearing & Audiology",
+      "category_slug": "hearing",
+      "blog_category": "Hearing & Audiology",
+      "subcategory": "Hearing & Audiology",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Edina, MN",
+      "phone": "(952) 295-7447",
+      "website": "https://tinnitusclinicminnesota.com",
+      "profile_url": "https://www.dialedin.health/directory/hearing/tinnitus-and-hyperacusis-clinic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Edina",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Tinnitus and Hyperacusis Clinic is based in Edina, MN. Jason Leyendecker AuD treats tinnitus, misophonia and hyperacusis with individualized programs."
+    },
+    {
+      "name": "Assisted Living Locators - W. Minneapolis & Lake Minnetonka",
+      "slug": "assisted-living-locators-w-minneapolis-and-lake-minnetonka",
+      "master_category": "Home Health & Caregiving",
+      "category_slug": "home-health-caregiving",
+      "blog_category": "Home Health & Caregiving",
+      "subcategory": "Home Health & Caregiving",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Minnetonka, MN",
+      "phone": "(952) 377-8676",
+      "website": "https://assistedlivinglocators.com",
+      "profile_url": "https://www.dialedin.health/directory/home-health-caregiving/assisted-living-locators-w-minneapolis-and-lake-minnetonka",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Minnetonka",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Assisted Living Locators - W. Minneapolis & Lake Minnetonka is based in Minnetonka, MN. Run by husband-and-wife advisors Steve and Angie Johnson. Free pre-vetted senior placement across 25+ west metro communities including Minnetonka, Hopkins, Maple Grove and Wayzata."
+    },
+    {
+      "name": "BrightStar Care of Maple Grove & Andover",
+      "slug": "brightstar-care-of-maple-grove-and-andover",
+      "master_category": "Home Health & Caregiving",
+      "category_slug": "home-health-caregiving",
+      "blog_category": "Home Health & Caregiving",
+      "subcategory": "Home Health & Caregiving",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Maple Grove, MN",
+      "phone": "(952) 600-7352",
+      "website": "https://brightstarcare.com",
+      "profile_url": "https://www.dialedin.health/directory/home-health-caregiving/brightstar-care-of-maple-grove-and-andover",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Maple Grove",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "BrightStar Care of Maple Grove & Andover is based in Maple Grove, MN. Joint Commission accredited and winner of the Enterprise Champion for Quality award. Nurse-led care including skilled nursing and medical staffing. Home Care Pulse Best of Home Care Employer of Choice."
+    },
+    {
+      "name": "ComForCare Home Care - Minnetonka",
+      "slug": "comforcare-home-care-minnetonka",
+      "master_category": "Home Health & Caregiving",
+      "category_slug": "home-health-caregiving",
+      "blog_category": "Home Health & Caregiving",
+      "subcategory": "Home Health & Caregiving",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Excelsior, MN",
+      "phone": "(952) 698-7760",
+      "website": "https://comforcare.com",
+      "profile_url": "https://www.dialedin.health/directory/home-health-caregiving/comforcare-home-care-minnetonka",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Excelsior",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "ComForCare Home Care - Minnetonka is based in Excelsior, MN. Owner Julie Flower started the agency after struggling to find reliable Alzheimer's care for her own mother. 25+ years in corporate marketing. DementiaWise certified, Parkinson's Pathway certified, ISO 9001 certified."
+    },
+    {
+      "name": "Comfort Keepers - Edina & Minnetonka",
+      "slug": "comfort-keepers-edina-and-minnetonka",
+      "master_category": "Home Health & Caregiving",
+      "category_slug": "home-health-caregiving",
+      "blog_category": "Home Health & Caregiving",
+      "subcategory": "Home Health & Caregiving",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Edina, MN",
+      "phone": "(763) 273-4207",
+      "website": "https://comfortkeepers.com",
+      "profile_url": "https://www.dialedin.health/directory/home-health-caregiving/comfort-keepers-edina-and-minnetonka",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Edina",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Comfort Keepers - Edina & Minnetonka is based in Edina, MN. Owner Jennifer Bauernfeind holds a Psychology degree from UMD and had 18+ years of business ownership before buying in. Drawn to the interactive caregiving philosophy. Runs Edina, Minnetonka and Osseo offices."
+    },
+    {
+      "name": "FirstLight Home Care of Plymouth",
+      "slug": "firstlight-home-care-of-plymouth",
+      "master_category": "Home Health & Caregiving",
+      "category_slug": "home-health-caregiving",
+      "blog_category": "Home Health & Caregiving",
+      "subcategory": "Home Health & Caregiving",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Plymouth, MN",
+      "phone": "(763) 301-5253",
+      "website": "https://firstlighthomecare.com",
+      "profile_url": "https://www.dialedin.health/directory/home-health-caregiving/firstlight-home-care-of-plymouth",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Plymouth",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "FirstLight Home Care of Plymouth is based in Plymouth, MN. Culture of Care philosophy covering senior, personal, companion, dementia, respite and veteran care. Recognized in Newsweek America's Best Customer Service 2026."
+    },
+    {
+      "name": "Home Health Care, Inc.",
+      "slug": "home-health-care-inc",
+      "master_category": "Home Health & Caregiving",
+      "category_slug": "home-health-caregiving",
+      "blog_category": "Home Health & Caregiving",
+      "subcategory": "Home Health & Caregiving",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Golden Valley, MN",
+      "phone": "(763) 417-8888",
+      "website": "https://hhcare.net",
+      "profile_url": "https://www.dialedin.health/directory/home-health-caregiving/home-health-care-inc",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Golden Valley",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Home Health Care, Inc. Is based in Golden Valley, MN. Locally owned and Medicare/Medicaid-certified since 1994. 21-county service area. Operates its own pharmacy with free courier and medication delivery alongside nursing, therapy, PCA and social work."
+    },
+    {
+      "name": "Home Helpers Home Care of Eden Prairie",
+      "slug": "home-helpers-home-care-of-eden-prairie",
+      "master_category": "Home Health & Caregiving",
+      "category_slug": "home-health-caregiving",
+      "blog_category": "Home Health & Caregiving",
+      "subcategory": "Home Health & Caregiving",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Eden Prairie, MN",
+      "phone": "(952) 209-0259",
+      "website": "https://homehelpershomecare.com",
+      "profile_url": "https://www.dialedin.health/directory/home-health-caregiving/home-helpers-home-care-of-eden-prairie",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Eden Prairie",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Home Helpers Home Care of Eden Prairie is based in Eden Prairie, MN. Over 25 years delivering the Cared-4 program combining daily living help, personal care, nutrition, wellness check-ins and 24/7 emergency monitoring setup."
+    },
+    {
+      "name": "Home Instead - Edina",
+      "slug": "home-instead-edina",
+      "master_category": "Home Health & Caregiving",
+      "category_slug": "home-health-caregiving",
+      "blog_category": "Home Health & Caregiving",
+      "subcategory": "Home Health & Caregiving",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Edina, MN",
+      "phone": "(952) 929-5695",
+      "website": "https://homeinstead.com",
+      "profile_url": "https://www.dialedin.health/directory/home-health-caregiving/home-instead-edina",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Edina",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Home Instead - Edina is based in Edina, MN. Owner Nick Weber spent 19 years in hearing healthcare owning multiple Beltone centers before founding Weber Home Care LLC. Emphasis on Alzheimer's and dementia families across Edina, Bloomington, Eden Prairie and Richfield."
+    },
+    {
+      "name": "Home Instead - Maple Grove (Minneapolis West Suburbs)",
+      "slug": "home-instead-maple-grove-minneapolis-west-suburbs",
+      "master_category": "Home Health & Caregiving",
+      "category_slug": "home-health-caregiving",
+      "blog_category": "Home Health & Caregiving",
+      "subcategory": "Home Health & Caregiving",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Maple Grove, MN",
+      "phone": "(952) 345-6640",
+      "website": "https://homeinstead.com",
+      "profile_url": "https://www.dialedin.health/directory/home-health-caregiving/home-instead-maple-grove-minneapolis-west-suburbs",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Maple Grove",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Home Instead - Maple Grove (Minneapolis West Suburbs) is based in Maple Grove, MN. Owned by John and Kathleen Stuck since April 2008. John came from 25+ years in marketing/management at the University of Minnesota, Kathleen serves as CFO. Runs Alzheimer's walks and Be a Santa to a Senior."
+    },
+    {
+      "name": "HomeWell Care Services - Edina",
+      "slug": "homewell-care-services-edina",
+      "master_category": "Home Health & Caregiving",
+      "category_slug": "home-health-caregiving",
+      "blog_category": "Home Health & Caregiving",
+      "subcategory": "Home Health & Caregiving",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Edina, MN",
+      "phone": "(612) 489-6257",
+      "website": "https://homewellcares.com",
+      "profile_url": "https://www.dialedin.health/directory/home-health-caregiving/homewell-care-services-edina",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Edina",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "HomeWell Care Services - Edina is based in Edina, MN. MN license 412441. Every client gets a dedicated Care Manager at no extra cost. Three tiers of Companion, Personal and Specialty Care with signature condition-specific programs."
+    },
+    {
+      "name": "Homewatch CareGivers of Eden Prairie",
+      "slug": "homewatch-caregivers-of-eden-prairie",
+      "master_category": "Home Health & Caregiving",
+      "category_slug": "home-health-caregiving",
+      "blog_category": "Home Health & Caregiving",
+      "subcategory": "Home Health & Caregiving",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Eden Prairie, MN",
+      "phone": "(612) 548-1901",
+      "website": "https://homewatchcaregivers.com",
+      "profile_url": "https://www.dialedin.health/directory/home-health-caregiving/homewatch-caregivers-of-eden-prairie",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Eden Prairie",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Homewatch CareGivers of Eden Prairie is based in Eden Prairie, MN. President/owner Abel Sessofia has 10+ years in healthcare plus a technology background. Office specializes in memory care, Alzheimer's and dementia support with customized care plans."
+    },
+    {
+      "name": "MN Senior Care Partners",
+      "slug": "mn-senior-care-partners",
+      "master_category": "Home Health & Caregiving",
+      "category_slug": "home-health-caregiving",
+      "blog_category": "Home Health & Caregiving",
+      "subcategory": "Home Health & Caregiving",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Hamel, MN",
+      "phone": null,
+      "website": "https://mnseniorcarepartners.com",
+      "profile_url": "https://www.dialedin.health/directory/home-health-caregiving/mn-senior-care-partners",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Hamel",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "MN Senior Care Partners is based in Hamel, MN. Geriatric care management firm. Founder Kristin Kopp Smith has 20+ years in nonprofit and social services and previously founded and ran her own home care agency for seven years. Takes no referral fees."
+    },
+    {
+      "name": "Right at Home - Twin Cities",
+      "slug": "right-at-home-twin-cities",
+      "master_category": "Home Health & Caregiving",
+      "category_slug": "home-health-caregiving",
+      "blog_category": "Home Health & Caregiving",
+      "subcategory": "Home Health & Caregiving",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Bloomington, MN",
+      "phone": "(952) 854-6122",
+      "website": "https://rightathome.net",
+      "profile_url": "https://www.dialedin.health/directory/home-health-caregiving/right-at-home-twin-cities",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Bloomington",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Right at Home - Twin Cities is based in Bloomington, MN. Founded 2001 by Paul and Bob as the third Right at Home franchise in the country. Star Tribune Top Workplaces small-business Top 10 every year since 2010. Home Care Pulse Leader in Excellence, #26 of Top 100 agencies."
+    },
+    {
+      "name": "SYNERGY HomeCare of Golden Valley",
+      "slug": "synergy-homecare-of-golden-valley",
+      "master_category": "Home Health & Caregiving",
+      "category_slug": "home-health-caregiving",
+      "blog_category": "Home Health & Caregiving",
+      "subcategory": "Home Health & Caregiving",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Golden Valley, MN",
+      "phone": "(763) 746-2899",
+      "website": "https://synergyhomecare.com",
+      "profile_url": "https://www.dialedin.health/directory/home-health-caregiving/synergy-homecare-of-golden-valley",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Golden Valley",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "SYNERGY HomeCare of Golden Valley is based in Golden Valley, MN. Non-medical in-home care delivered in homes, assisted living, hospitals and nursing homes, from one hour a day up to 24-hour live-in care."
+    },
+    {
+      "name": "Touching Hearts at Home - Plymouth & Northwest Metro",
+      "slug": "touching-hearts-at-home-plymouth-and-northwest-metro",
+      "master_category": "Home Health & Caregiving",
+      "category_slug": "home-health-caregiving",
+      "blog_category": "Home Health & Caregiving",
+      "subcategory": "Home Health & Caregiving",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Edina, MN",
+      "phone": "(952) 888-0321",
+      "website": "https://touchinghearts.com",
+      "profile_url": "https://www.dialedin.health/directory/home-health-caregiving/touching-hearts-at-home-plymouth-and-northwest-metro",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Edina",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Touching Hearts at Home - Plymouth & Northwest Metro is based in Edina, MN. Founded 2006 on person-centered care always keeping dignity of life at the forefront. Serves Plymouth, Maple Grove and New Hope from an Edina office."
+    },
+    {
+      "name": "Visiting Angels - Edina",
+      "slug": "visiting-angels-edina",
+      "master_category": "Home Health & Caregiving",
+      "category_slug": "home-health-caregiving",
+      "blog_category": "Home Health & Caregiving",
+      "subcategory": "Home Health & Caregiving",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Edina, MN",
+      "phone": "(952) 891-8000",
+      "website": "https://visitingangels.com",
+      "profile_url": "https://www.dialedin.health/directory/home-health-caregiving/visiting-angels-edina",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Edina",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Visiting Angels - Edina is based in Edina, MN. Co-owned by Justin Baratz and Jessica Miska. Runs a Safe and Steady fall prevention program and is a partner of the Alzheimer's Foundation of America."
+    },
+    {
+      "name": "Visiting Angels - Wayzata & St. Louis Park",
+      "slug": "visiting-angels-wayzata-and-st-louis-park",
+      "master_category": "Home Health & Caregiving",
+      "category_slug": "home-health-caregiving",
+      "blog_category": "Home Health & Caregiving",
+      "subcategory": "Home Health & Caregiving",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Wayzata, MN",
+      "phone": "(952) 935-0789",
+      "website": "https://visitingangels.com",
+      "profile_url": "https://www.dialedin.health/directory/home-health-caregiving/visiting-angels-wayzata-and-st-louis-park",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Wayzata",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Visiting Angels - Wayzata & St. Louis Park is based in Wayzata, MN. Owned by Jessica Epple. Serving west and southwest Twin Cities seniors for roughly 20 years from Wayzata plus a St. Louis Park office. Alzheimer's, Parkinson's, transitional and end-of-life care."
+    },
+    {
+      "name": "Life Medical",
+      "slug": "life-medical",
+      "master_category": "Hormone Therapy",
+      "category_slug": "hormone-therapy",
+      "blog_category": "Hormone Therapy",
+      "subcategory": "Hormone Therapy",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "St. Louis Park, MN",
+      "phone": "(952) 933-8900",
+      "website": "https://lifemedical.us",
+      "profile_url": "https://www.dialedin.health/directory/hormone-therapy/life-medical",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "St. Louis Park",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ]
+    },
+    {
+      "name": "MedStudio",
+      "slug": "medstudio",
+      "master_category": "Hormone Therapy",
+      "category_slug": "hormone-therapy",
+      "blog_category": "Hormone Therapy",
+      "subcategory": "Hormone Therapy",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Minnetonka, MN",
+      "phone": "(952) 807-0415",
+      "website": "https://medstudio.com",
+      "profile_url": "https://www.dialedin.health/directory/hormone-therapy/medstudio",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Minnetonka",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ]
+    },
+    {
+      "name": "Omni Cosmetic",
+      "slug": "omni-cosmetic",
+      "master_category": "Hormone Therapy",
+      "category_slug": "hormone-therapy",
+      "blog_category": "Hormone Therapy",
+      "subcategory": "Hormone Therapy",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Wayzata, MN",
+      "phone": "(763) 220-8030",
+      "website": "https://omnicosmetic.com",
+      "profile_url": "https://www.dialedin.health/directory/hormone-therapy/omni-cosmetic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Wayzata",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Omni Cosmetic is based in Wayzata, MN. Biote bioidentical pellet HRT delivered by Abby Roth DNP inside an independent plastic surgery practice."
+    },
+    {
+      "name": "Prairie Naturopathic Doctors",
+      "slug": "prairie-naturopathic-doctors",
+      "master_category": "Integrative & Naturopathic Medicine",
+      "category_slug": "integrative-naturopathic",
+      "blog_category": "Integrative & Naturopathic Medicine",
+      "subcategory": "Integrative & Naturopathic Medicine",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Plymouth, MN",
+      "phone": "(612) 236-0002",
+      "website": "https://prairiend.com",
+      "profile_url": "https://www.dialedin.health/directory/integrative-naturopathic/prairie-naturopathic-doctors",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Plymouth",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Prairie Naturopathic Doctors is based in Plymouth, MN. Four-ND group treating hormonal imbalance, autoimmune, cardiometabolic health and cancer support. Plymouth and Moorhead."
+    },
+    {
+      "name": "The Clinic for Medical Aesthetics",
+      "slug": "the-clinic-for-medical-aesthetics",
+      "master_category": "Hormone Therapy",
+      "category_slug": "hormone-therapy",
+      "blog_category": "Hormone Therapy",
+      "subcategory": "Hormone Therapy",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Golden Valley, MN",
+      "phone": "(763) 205-4718",
+      "website": "https://theclinicmn.com",
+      "profile_url": "https://www.dialedin.health/directory/hormone-therapy/the-clinic-for-medical-aesthetics",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Golden Valley",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "The Clinic for Medical Aesthetics is based in Golden Valley, MN. Biote bioidentical HRT for men and women plus a weight management program on Wayzata Blvd."
+    },
+    {
+      "name": "The Doctors House",
+      "slug": "the-doctors-house",
+      "master_category": "Functional Medicine",
+      "category_slug": "functional-medicine",
+      "blog_category": "Functional Medicine",
+      "subcategory": "Functional Medicine",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Edina, MN",
+      "phone": "(612) 333-4834",
+      "website": "https://thedrshouse.com",
+      "profile_url": "https://www.dialedin.health/directory/functional-medicine/the-doctors-house",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Edina",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "The Doctors House is based in Edina, MN. Solo-MD integrative and functional medicine practice on France Ave."
     },
     {
       "name": "Let's Reach New Heights Nutrition",
