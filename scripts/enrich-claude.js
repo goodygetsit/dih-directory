@@ -153,7 +153,7 @@ Accuracy is more important than coverage. If the provided facts are too thin to 
 Return ONLY valid JSON with exactly these keys:
 {
   "practiceDescription": "1-2 sentences, 45-90 words total",
-  "about": ["4-7 short paragraphs for the provider page About section"],
+  "about": ["2-6 short paragraphs for the provider page About section. Use only as many as the facts support."],
   "googleDescription": "1 sentence using factual listing/rating/category/address info only",
   "specialtyTags": ["4-8 short searchable tags"],
   "services": ["4-8 short service/search phrases"]
@@ -168,6 +168,8 @@ Rules:
 - Keep tags and services as strings, no objects.
 - Keep about paragraphs factual, useful, and grounded in the provided listing details. Do not mention Vitality Growth Labs.
 - Avoid medical advice.
+- Never use the word "patient" or "patients". Say "clients" or "people" instead.
+- Never use em dashes or en dashes. Use commas or periods.
 - Prefer terms a user might search for.
 
 Provider facts:
@@ -216,7 +218,7 @@ function normalizeGenerated(value, provider) {
   if (!practiceDescription || practiceDescription.length < 40) {
     throw new Error(`Claude returned weak practiceDescription for ${provider.slug}`);
   }
-  if (about.length < 3) {
+  if (about.length < 2) {
     throw new Error(`Claude returned too few about paragraphs for ${provider.slug}`);
   }
   if (specialtyTags.length < 3 || services.length < 3) {
