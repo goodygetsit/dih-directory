@@ -6,13 +6,13 @@
       {
         "name": "Chiropractic Care",
         "slug": "chiropractic-care",
-        "count": 47,
+        "count": 80,
         "group": "Body & Movement"
       },
       {
         "name": "Physical Therapy & Rehabilitation",
         "slug": "physical-therapy",
-        "count": 23,
+        "count": 25,
         "group": "Body & Movement"
       },
       {
@@ -24,7 +24,7 @@
       {
         "name": "Mental Health & Counseling",
         "slug": "mental-health",
-        "count": 25,
+        "count": 26,
         "group": "Mind & Behavior"
       },
       {
@@ -36,13 +36,13 @@
       {
         "name": "Neurofeedback & Brain Health",
         "slug": "neurofeedback",
-        "count": 4,
+        "count": 5,
         "group": "Mind & Behavior"
       },
       {
         "name": "Functional Medicine",
         "slug": "functional-medicine",
-        "count": 11,
+        "count": 16,
         "group": "Medicine & Primary Care"
       },
       {
@@ -114,13 +114,13 @@
       {
         "name": "IV Therapy",
         "slug": "iv-therapy",
-        "count": 10,
+        "count": 12,
         "group": "Recovery & Regenerative"
       },
       {
         "name": "Hormone Therapy",
         "slug": "hormone-therapy",
-        "count": 15,
+        "count": 29,
         "group": "Recovery & Regenerative"
       },
       {
@@ -132,13 +132,13 @@
       {
         "name": "Nutrition",
         "slug": "nutrition",
-        "count": 8,
+        "count": 17,
         "group": "Nutrition & Lifestyle"
       },
       {
         "name": "Wellness Coaching",
         "slug": "wellness-coaching",
-        "count": 34,
+        "count": 35,
         "group": "Nutrition & Lifestyle"
       },
       {
@@ -163,7 +163,7 @@
         "name": "Fitness Studios",
         "slug": "fitness-studios",
         "group": "Body & Movement",
-        "count": 58
+        "count": 80
       },
       {
         "name": "Beauty & Grooming",
@@ -171,7 +171,8 @@
       },
       {
         "name": "Medical Aesthetics",
-        "slug": "medical-aesthetics"
+        "slug": "medical-aesthetics",
+        "count": 6
       },
       {
         "name": "Plastic Surgery",
@@ -14369,6 +14370,2684 @@
         "twin-cities"
       ],
       "description": "The Doctors House is based in Edina, MN. Solo-MD integrative and functional medicine practice on France Ave."
+    },
+    {
+      "name": "EveresT Men's Health",
+      "slug": "everest-men-s-health",
+      "master_category": "Hormone Therapy",
+      "category_slug": "hormone-therapy",
+      "blog_category": "Hormone Therapy",
+      "subcategory": "Hormone Therapy",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "611 Bielenberg Drive Suite #2 Woodbury, MN 55125",
+      "phone": "(763) 296-4218",
+      "website": "https://everestmenshealth.com",
+      "profile_url": "https://www.dialedin.health/directory/hormone-therapy/everest-men-s-health",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Woodbury",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Men's health clinic for low T, weight loss and ED in Woodbury, Plymouth and Eagan, MN. Find your nearest men's health clinic and request an appointment."
+    },
+    {
+      "name": "HyperCharge Health & Aesthetics",
+      "slug": "hypercharge-health-and-aesthetics",
+      "master_category": "Hormone Therapy",
+      "category_slug": "hormone-therapy",
+      "blog_category": "Hormone Therapy",
+      "subcategory": "Hormone Therapy",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "7450 France Ave. S. Suite 240 Edina, MN 55435",
+      "phone": "(952) 247-4785",
+      "website": "https://hyperchargehealth.com",
+      "profile_url": "https://www.dialedin.health/directory/hormone-therapy/hypercharge-health-and-aesthetics",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Edina",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "HyperCharge Health Edina: Integrative clinic specializing in Concussion, Lyme, Mold Illness, & Regenerative Medicine. Restore your vitality, Book a consult today."
+    },
+    {
+      "name": "Peak Potential Family Chiropractic",
+      "slug": "peak-potential-family-chiropractic",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "16190 MN-7 Minnetonka, MN 55345",
+      "phone": "(952) 582-1172",
+      "website": "https://peakpotentialfamilychiro.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/peak-potential-family-chiropractic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Minnetonka",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Our chiropractic team at Peak Potential Family Chiropractic provides care for many symptoms. Give us a call today to learn more or schedule!"
+    },
+    {
+      "name": "Delano Chiropractic",
+      "slug": "delano-chiropractic",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "1005 Crossings Drive, Suite 120 Delano, MN 55328",
+      "phone": "(763) 972-2215",
+      "website": "https://delanochiropractic.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/delano-chiropractic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Delano",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Delano Chiropractic provides chiropractic care in Delano MN for back pain, neck pain, and other conditions."
+    },
+    {
+      "name": "Prior Lake Spine Center",
+      "slug": "prior-lake-spine-center",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "15815 Franklin Trail Southeast, #100 Prior Lake, MN 55372",
+      "phone": "(952) 226-5100",
+      "website": "https://priorlakespine.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/prior-lake-spine-center",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Prior Lake",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Prior Lake Spine Health & Injury Center provides chiropractic care in MN for back pain and other conditions."
+    },
+    {
+      "name": "Olson Bros Chiropractic",
+      "slug": "olson-bros-chiropractic",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "2400 County Rd D West #101 New Brighton, MN 55112",
+      "phone": "(651) 633-0155",
+      "website": "https://olsonbroschiro.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/olson-bros-chiropractic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "New Brighton",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Our chiropractic team at Olson Bros Chiropractic provides care for many symptoms. Give us a call today to learn more or schedule!"
+    },
+    {
+      "name": "Relive Health Minnetonka",
+      "slug": "relive-health-minnetonka",
+      "master_category": "Hormone Therapy",
+      "category_slug": "hormone-therapy",
+      "blog_category": "Hormone Therapy",
+      "subcategory": "Hormone Therapy",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "13135 Ridgedale Drive, Minnetonka, MN 55305",
+      "phone": "(952) 260-4336",
+      "website": "https://relivehealth.com/minnetonka-mn",
+      "profile_url": "https://www.dialedin.health/directory/hormone-therapy/relive-health-minnetonka",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Minnetonka",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Look and feel your best with personalized wellness, anti-aging, and hormone therapy services at Relive Health in Minnetonka, MN."
+    },
+    {
+      "name": "The Med Spa Woodbury",
+      "slug": "the-med-spa-woodbury",
+      "master_category": "Medical Aesthetics",
+      "category_slug": "medical-aesthetics",
+      "blog_category": "Medical Aesthetics",
+      "subcategory": "Medical Aesthetics",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Woodbury, MN",
+      "phone": "(651) 294-6796",
+      "website": "https://themedspawoodbury.com",
+      "profile_url": "https://www.dialedin.health/directory/medical-aesthetics/the-med-spa-woodbury",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Woodbury",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Feel beautiful and confident in your skin at The Med Spa in Woodbury, MN. We offer a wide range of filler, injectables and laser services!"
+    },
+    {
+      "name": "One Agora Integrative Health",
+      "slug": "one-agora-integrative-health",
+      "master_category": "Functional Medicine",
+      "category_slug": "functional-medicine",
+      "blog_category": "Functional Medicine",
+      "subcategory": "Functional Medicine",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "9220 James Ave S., Bloomington, MN 55431",
+      "phone": "(952) 234-5898",
+      "website": "https://oneagorahealth.com",
+      "profile_url": "https://www.dialedin.health/directory/functional-medicine/one-agora-integrative-health",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Bloomington",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "One Agora Integrative Health Clinic in Bloomington, MN.  Caring atmosphere to treat all members of your family.  ☎ (952) 234-5898."
+    },
+    {
+      "name": "Valeo Health and Wellness",
+      "slug": "valeo-health-and-wellness",
+      "master_category": "Functional Medicine",
+      "category_slug": "functional-medicine",
+      "blog_category": "Functional Medicine",
+      "subcategory": "Functional Medicine",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "11010 Prairie Lakes Dr, Suite 165 Eden Prairie, MN 55344",
+      "phone": "(952) 949-0676",
+      "website": "https://valeowc.com",
+      "profile_url": "https://www.dialedin.health/directory/functional-medicine/valeo-health-and-wellness",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Eden Prairie",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Valeo's chiropractic, functional medicine, and functional neurology practicioners bring hope and healing by listening to and caring for the whole person."
+    },
+    {
+      "name": "Absolute Health MN",
+      "slug": "absolute-health-mn",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "3348 Sherman Ct STE 103 Eagan, MN 55121",
+      "phone": "(952) 985-5444",
+      "website": "https://absolutehealthmn.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/absolute-health-mn",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Eagan",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Alpha Spine Health & Injury Center provides chiropractic care in Lakeville MN for various conditions."
+    },
+    {
+      "name": "Enlighten Chiropractic Lakeville",
+      "slug": "enlighten-chiropractic-lakeville",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "20772 Holyoke Ave Lakeville, MN 55044",
+      "phone": "(952) 232-1935",
+      "website": "https://enlightenlakeville.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/enlighten-chiropractic-lakeville",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Lakeville",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Enlighten Chiropractic provides chiropractic care in Lakeville for back pain and other conditions."
+    },
+    {
+      "name": "Marty Chiropractic",
+      "slug": "marty-chiropractic",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "2424 E 117th St Burnsville, MN 55337",
+      "phone": "(952) 894-5108",
+      "website": "https://martychiroclinic.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/marty-chiropractic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Burnsville",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Marty Chiropractic has treated back pain, neck pain, and auto and work injuries in Burnsville since 1981. Chiropractic, rehab & spinal decompression. Book today."
+    },
+    {
+      "name": "Beautox Bar",
+      "slug": "beautox-bar",
+      "master_category": "Medical Aesthetics",
+      "category_slug": "medical-aesthetics",
+      "blog_category": "Medical Aesthetics",
+      "subcategory": "Medical Aesthetics",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "7372 Kirkwood Ct N, Maple Grove, MN 55369",
+      "phone": "(763) 205-6952",
+      "website": "https://beautoxbar.com",
+      "profile_url": "https://www.dialedin.health/directory/medical-aesthetics/beautox-bar",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Maple Grove",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Beautox Bar is the premier Medispa serving the Maple Grove, White Bear Lake, and Minneapolis areas. Come see why our Medspa stands out. Call today for an appointment."
+    },
+    {
+      "name": "Dynamic Family Chiropractic",
+      "slug": "dynamic-family-chiropractic",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "4739 County Rd 101 Minnetonka, MN 55345",
+      "phone": "(952) 933-2695",
+      "website": "https://dfchiro.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/dynamic-family-chiropractic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Minnetonka",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Our chiropractic team in Minnetonka MN is here to help you find relief and wellness. Call Dynamic Family Chiropractic today."
+    },
+    {
+      "name": "Uptown Natural Care Center",
+      "slug": "uptown-natural-care-center",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "2201 Hennepin Ave Minneapolis, MN 55405",
+      "phone": "(612) 377-7760",
+      "website": "https://uptownnaturalcarecenter.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/uptown-natural-care-center",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Minneapolis",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Our chiropractic team at Uptown Natural Care Center provides care for many symptoms. Give us a call today to learn more or schedule!"
+    },
+    {
+      "name": "Belle Wellness",
+      "slug": "belle-wellness",
+      "master_category": "Hormone Therapy",
+      "category_slug": "hormone-therapy",
+      "blog_category": "Hormone Therapy",
+      "subcategory": "Hormone Therapy",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "801 Twelve Oaks Center Drive Suite 814 Wayzata, MN 55391",
+      "phone": null,
+      "website": "https://bellewellness.org",
+      "profile_url": "https://www.dialedin.health/directory/hormone-therapy/belle-wellness",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Wayzata",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Belle Wellness offers personalized hormone therapy, medical weight loss, and peptide treatments in Minnesota with telemedicine and ongoing support for better health."
+    },
+    {
+      "name": "Minnesota Weight Loss (Arne Clinic)",
+      "slug": "minnesota-weight-loss-arne-clinic",
+      "master_category": "Nutrition",
+      "category_slug": "nutrition",
+      "blog_category": "Nutrition",
+      "subcategory": "Nutrition",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "12991 Ridgedale Drive, Minnetonka, MN 55305",
+      "phone": "(952) 541-0200",
+      "website": "https://minnetonkaweightloss.com",
+      "profile_url": "https://www.dialedin.health/directory/nutrition/minnesota-weight-loss-arne-clinic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Minnetonka",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Top MN weight loss clinic for fat loss, wellness & ozone sauna therapy. Serving Minnetonka, Minneapolis & all of Minnesota. Lose weight the healthy way!"
+    },
+    {
+      "name": "Minnesota IV Hydration and Wellness",
+      "slug": "minnesota-iv-hydration-and-wellness",
+      "master_category": "IV Therapy",
+      "category_slug": "iv-therapy",
+      "blog_category": "IV Therapy",
+      "subcategory": "IV Therapy",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "1573 154th Ave NW, Suite 106 Andover, MN 55304",
+      "phone": "(612) 868-4683",
+      "website": "https://minnesotaivhydration.com",
+      "profile_url": "https://www.dialedin.health/directory/iv-therapy/minnesota-iv-hydration-and-wellness",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Andover",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Get personalized IV hydration & wellness services in Minnesota. Experience effective nutrient absorption. Schedule your appointment today!"
+    },
+    {
+      "name": "Medical Specialists MN",
+      "slug": "medical-specialists-mn",
+      "master_category": "Hormone Therapy",
+      "category_slug": "hormone-therapy",
+      "blog_category": "Hormone Therapy",
+      "subcategory": "Hormone Therapy",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "6550 York Ave S # 211 Edina, MN 55435",
+      "phone": "(952) 225-5400",
+      "website": "https://medicalspecialistsmn.com",
+      "profile_url": "https://www.dialedin.health/directory/hormone-therapy/medical-specialists-mn",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Edina",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Medical Specialists of Minnesota is the premier hormone clinic in Minneapolis, offering TRT, BHRT & wellness therapies. Visit our Edina location to optimize your health."
+    },
+    {
+      "name": "Viva Vitality",
+      "slug": "viva-vitality",
+      "master_category": "Hormone Therapy",
+      "category_slug": "hormone-therapy",
+      "blog_category": "Hormone Therapy",
+      "subcategory": "Hormone Therapy",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "20765 Holyoke Ave, Lakeville, MN 55044",
+      "phone": "(952) 688-6388",
+      "website": "https://vivavitalitymn.com",
+      "profile_url": "https://www.dialedin.health/directory/hormone-therapy/viva-vitality",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Lakeville",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Viva Vitality MN offers integrative medicine, hormone therapy Minnesota, and wellness care for adults searching for an anti aging clinic near me today."
+    },
+    {
+      "name": "Revive Health Weight Loss",
+      "slug": "revive-health-weight-loss",
+      "master_category": "Nutrition",
+      "category_slug": "nutrition",
+      "blog_category": "Nutrition",
+      "subcategory": "Nutrition",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "10627 165th St. W Lakeville, MN 55044",
+      "phone": "(952) 243-5628",
+      "website": "https://revivehealthweightloss.com",
+      "profile_url": "https://www.dialedin.health/directory/nutrition/revive-health-weight-loss",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Lakeville",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Achieve lasting weight loss with Dr. Kaisa Schmitz at Revive Health in Lakeville, MN. Our clinic specializes in GLP-1 therapy, nutrition counseling, and medically supervised wellness programs."
+    },
+    {
+      "name": "MedShape Weight Loss",
+      "slug": "medshape-weight-loss",
+      "master_category": "Nutrition",
+      "category_slug": "nutrition",
+      "blog_category": "Nutrition",
+      "subcategory": "Nutrition",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "7368 Kirkwood Ct Maple Grove, MN 55369",
+      "phone": null,
+      "website": "https://medshapeweightloss.com",
+      "profile_url": "https://www.dialedin.health/directory/nutrition/medshape-weight-loss",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Maple Grove",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Physician-prescribed semaglutide and tirzepatide from $99/month. Medical weight loss clinics in Phoenix and Minneapolis, telehealth in all 50 states. Free consultation."
+    },
+    {
+      "name": "Fitness Formula",
+      "slug": "fitness-formula",
+      "master_category": "Fitness Studios",
+      "category_slug": "fitness-studios",
+      "blog_category": "Fitness Studios",
+      "subcategory": "Fitness Studios",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "8401 73rd Ave N, Suite 42, Brooklyn Park, MN 55428",
+      "phone": "(763) 200-6118",
+      "website": "https://fitnessformulamn.com",
+      "profile_url": "https://www.dialedin.health/directory/fitness-studios/fitness-formula",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Brooklyn Park",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Personal training, group classes, and nutrition coaching in Brooklyn Park, MN. Build your fitness formula with our expert coaches."
+    },
+    {
+      "name": "NE Wellness",
+      "slug": "ne-wellness",
+      "master_category": "Wellness Coaching",
+      "category_slug": "wellness-coaching",
+      "blog_category": "Wellness Coaching",
+      "subcategory": "Wellness Coaching",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "1717 2nd St NE, Minneapolis, MN 55413",
+      "phone": "(612) 399-6322",
+      "website": "https://newellnessmpls.com",
+      "profile_url": "https://www.dialedin.health/directory/wellness-coaching/ne-wellness",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Minneapolis",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Big breath in, Northeast Wellness is calling you to be your best self. A Community Acupuncture, Massage Therapy & Wellness Clinic in NE Minneapolis, offering affordable and accessible healthcare to all."
+    },
+    {
+      "name": "Lifeline Chiropractic",
+      "slug": "lifeline-chiropractic",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Oakdale, MN",
+      "phone": "(651) 401-6855",
+      "website": "https://lifelinechiropracticpa.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/lifeline-chiropractic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Oakdale",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Our chiropractor office in Woodbury, MN provides exceptional chiropractic care. Contact Lifeline Chiropractic PA to get started!"
+    },
+    {
+      "name": "Chaska Lakes Chiropractic",
+      "slug": "chaska-lakes-chiropractic",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "564 Bavaria Ln Suite 100 Chaska, MN 55318",
+      "phone": "(952) 479-7297",
+      "website": "https://chaskalakeschiro.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/chaska-lakes-chiropractic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Chaska",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Chaska MN Chiropractors focused on results. Contact the team at Chaska Lakes Chiropractic today for experienced chiropractic care."
+    },
+    {
+      "name": "Eagan Chiropractic",
+      "slug": "eagan-chiropractic",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "3440 Federal Drive Suite 120 Eagan, MN 55122",
+      "phone": "(651) 405-3990",
+      "website": "https://eaganchiro.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/eagan-chiropractic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Eagan",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Eagan Family Chiropractic & Massage provides chiropractic care in Eagan for pain and other conditions."
+    },
+    {
+      "name": "Uptown Chiropractor",
+      "slug": "uptown-chiropractor",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "1221 West Lake Street #102 Minneapolis, MN 55408",
+      "phone": "(612) 874-0705",
+      "website": "https://uptownchiropractor.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/uptown-chiropractor",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Minneapolis",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Uptown Chiropractic provides chiropractic care in Minneapolis for back pain and other conditions."
+    },
+    {
+      "name": "Anchor Chiropractic",
+      "slug": "anchor-chiropractic",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "20965 S Diamond Lake Rd #108 Rogers, MN 55374",
+      "phone": "(763) 424-5511",
+      "website": "https://anchorchiromn.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/anchor-chiropractic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Rogers",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Anchor Chiropractic provides chiropractic care in Rogers MN for back pain, neck pain, and other conditions."
+    },
+    {
+      "name": "Pure Health Chiropractic St. Paul",
+      "slug": "pure-health-chiropractic-st-paul",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "2059 Randolph Ave St Paul, MN 55105",
+      "phone": "(612) 421-2128",
+      "website": "https://purehealthchirostpaul.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/pure-health-chiropractic-st-paul",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "St Paul",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Pure Health Chiropractic provides chiropractic care in St Paul MN for back pain and other conditions."
+    },
+    {
+      "name": "Wildwood Chiropractic Center",
+      "slug": "wildwood-chiropractic-center",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "3580 Linden Ave White Bear Lake MN 55110",
+      "phone": "(651) 779-4263",
+      "website": "https://wildwoodchiropractic.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/wildwood-chiropractic-center",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "White Bear Lake",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Our chiropractic team at Wildwood Chiropractic Center provides care for many symptoms. Give us a call today to learn more or schedule!"
+    },
+    {
+      "name": "Pure Health Chiropractic Minneapolis",
+      "slug": "pure-health-chiropractic-minneapolis",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "945 Broadway St NE #220 Minneapolis, MN 55413",
+      "phone": "(612) 345-8004",
+      "website": "https://purehealthchiropractic.net",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/pure-health-chiropractic-minneapolis",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Minneapolis",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Minneapolis MN Chiropractors focused on results. Contact the team at Pure Health Chiropractic today for experienced chiropractic care."
+    },
+    {
+      "name": "Discover Chiropractic",
+      "slug": "discover-chiropractic",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "1107 Hazeltine Blvd, Chaska, MN 55318",
+      "phone": "(952) 368-4700",
+      "website": "https://discoverchiropracticmn.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/discover-chiropractic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Chaska",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Affordable chiropractic care for all ages located in Chaska, MN and the western suburbs. Utilizing advanced, research-backed techniques as well as spinal decompression and shockwave therapy near Minneapolis, MN."
+    },
+    {
+      "name": "Back To Wellness Chiropractic & Nutrition",
+      "slug": "back-to-wellness-chiropractic-and-nutrition",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "1173 7th St W St Paul, MN 55102",
+      "phone": "(952) 693-1565",
+      "website": "https://back2wellnesschiro.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/back-to-wellness-chiropractic-and-nutrition",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "St Paul",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Our team at Back To Wellness Chiropractic & Nutrition provides care for many symptoms. Give us a call today to learn more or schedule!"
+    },
+    {
+      "name": "Live Well Adjusted",
+      "slug": "live-well-adjusted",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "7803 Afton Road #2 Woodbury, MN 55125",
+      "phone": "(651) 261-5020",
+      "website": "https://livewelladjustedchiro.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/live-well-adjusted",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Woodbury",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Our chiropractic team at Live Well Adjusted provides care for many symptoms. Give us a call today to learn more or schedule!"
+    },
+    {
+      "name": "Parno Family Chiropractic",
+      "slug": "parno-family-chiropractic",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Woodbury, MN",
+      "phone": "(651) 788-9019",
+      "website": "https://parnofamilychiropractic.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/parno-family-chiropractic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Woodbury",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Woodbury chiropractor Dr. Amy Parno offers gentle family care for pregnancy, kids, and auto accidents. Same-day visits, online scheduling, insurance accepted."
+    },
+    {
+      "name": "Kary Chiropractic",
+      "slug": "kary-chiropractic",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "8519 Eagle Point Boulevard #110 Lake Elmo, MN 55042",
+      "phone": "(651) 731-1880",
+      "website": "https://karychiro.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/kary-chiropractic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Lake Elmo",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Kary Chiropractic provides chiropractic care in Lake Elmo for back pain, neck pain, and other conditions."
+    },
+    {
+      "name": "ChiroCenter Bloomington",
+      "slug": "chirocenter-bloomington",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "8120 Penn Ave S #525 Bloomington MN 55431",
+      "phone": "(952) 884-1850",
+      "website": "https://chirocenterbloomington.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/chirocenter-bloomington",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Bloomington",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "ChiroCenter-Bloomington provides chiropractic care in Bloomington MN for back pain and other conditions."
+    },
+    {
+      "name": "Eden Prairie Spine",
+      "slug": "eden-prairie-spine",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "7525 Mitchell Rd STE 300 Eden Prairie, MN 55344",
+      "phone": "(952) 974-2091",
+      "website": "https://edenprairiespine.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/eden-prairie-spine",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Eden Prairie",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Prairie Spine provides chiropractic care in Eden Prairie for back pain, neck pain, & other conditions."
+    },
+    {
+      "name": "Restoration Chiropractic Co.",
+      "slug": "restoration-chiropractic-co",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "2675 W 78th St Chanhassen, MN 55317",
+      "phone": "(952) 474-1544",
+      "website": "https://restorationchiropracticco.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/restoration-chiropractic-co",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Chanhassen",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Restoration Chiropractic Co. provides chiropractic care in Chanhassen MN for back pain and other conditions."
+    },
+    {
+      "name": "Spring Lake Park Chiropractic",
+      "slug": "spring-lake-park-chiropractic",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "1611 County Highway 10 Spring Lake Park, MN 55432",
+      "phone": "(763) 784-1540",
+      "website": "https://springlakeparkchiro.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/spring-lake-park-chiropractic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Spring Lake Park",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Spring Lake Park Chiropractic provides care in Spring Lake Park for back pain and other conditions."
+    },
+    {
+      "name": "Advanced Chiropractic",
+      "slug": "advanced-chiropractic",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "2485 Maplewood Drive #215 Maplewood, MN 55109",
+      "phone": "(651) 770-7938",
+      "website": "https://advancedchiromn.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/advanced-chiropractic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Maplewood",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Advanced Chiropractic provides chiropractic care in Maplewood for back pain, neck pain, and other conditions."
+    },
+    {
+      "name": "Shift Chiropractic",
+      "slug": "shift-chiropractic",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "15322 Galaxie Avenue Suite 110 Apple Valley, MN 55124",
+      "phone": "(952) 953-0990",
+      "website": "https://shiftspine.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/shift-chiropractic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Apple Valley",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Shift Chiropractic provides chiropractic in Apple Valley for back pain, neck pain, and other conditions."
+    },
+    {
+      "name": "Fam Chiropractic Cottage Grove",
+      "slug": "fam-chiropractic-cottage-grove",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "7501 80th St S #100 Cottage Grove, MN 55016",
+      "phone": "(651) 459-2225",
+      "website": "https://famchiropractic.com/cottage-grove-mn",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/fam-chiropractic-cottage-grove",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Cottage Grove",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "The New Art Of Chiropractic, Cottage Grove provides chiropractic care for pain and other conditions."
+    },
+    {
+      "name": "CrossFit Templar",
+      "slug": "crossfit-templar",
+      "master_category": "Fitness Studios",
+      "category_slug": "fitness-studios",
+      "blog_category": "Fitness Studios",
+      "subcategory": "Fitness Studios",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "14608 Felton Ct, Apple Valley, MN 55124",
+      "phone": null,
+      "website": "https://crossfittemplar.com",
+      "profile_url": "https://www.dialedin.health/directory/fitness-studios/crossfit-templar",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Apple Valley",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "CrossFit Templar is a CrossFit and HYROX gym in Apple Valley, MN serving Lakeville, Rosemount, Eagan, and Burnsville, with all-levels coaching. Book a free trial."
+    },
+    {
+      "name": "CrossFit 5885",
+      "slug": "crossfit-5885",
+      "master_category": "Fitness Studios",
+      "category_slug": "fitness-studios",
+      "blog_category": "Fitness Studios",
+      "subcategory": "Fitness Studios",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "6950 146th Street West #106 Apple Valley MN 55124",
+      "phone": "(612) 964-8629",
+      "website": "https://crossfit5885.com",
+      "profile_url": "https://www.dialedin.health/directory/fitness-studios/crossfit-5885",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Apple Valley",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "CrossFit 5885 provides CrossFit classes in Apple Valley, MN and the entire south metro including Lakeville, Rosemount, Burnsville, Eagan, Farmington and beyond. All levels of fitness are welcome at 5885! We provide group fitness classes, weightlifting, personal training, nutrition coaching, and other fitness related services."
+    },
+    {
+      "name": "SISU Fitness",
+      "slug": "sisu-fitness",
+      "master_category": "Fitness Studios",
+      "category_slug": "fitness-studios",
+      "blog_category": "Fitness Studios",
+      "subcategory": "Fitness Studios",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "2072 E. Center Cir. Plymouth, MN 55441",
+      "phone": "(763) 267-2238",
+      "website": "https://sisufitness.com",
+      "profile_url": "https://www.dialedin.health/directory/fitness-studios/sisu-fitness",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Plymouth",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Join the leading CrossFit gyms in Minneapolis, MN. Achieve your fitness goals with expert coaching, personalized training, and a supportive community!"
+    },
+    {
+      "name": "Flex Fitness",
+      "slug": "flex-fitness",
+      "master_category": "Fitness Studios",
+      "category_slug": "fitness-studios",
+      "blog_category": "Fitness Studios",
+      "subcategory": "Fitness Studios",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "7491 France Avenue Edina, MN 55435",
+      "phone": "(612) 326-1946",
+      "website": "https://flex-fitnessmn.com",
+      "profile_url": "https://www.dialedin.health/directory/fitness-studios/flex-fitness",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Edina",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "The top group fitness classes in Edina including Circuit Training, Strength Training and High Intensity Interval Training (HIIT)."
+    },
+    {
+      "name": "North Loop Fitness",
+      "slug": "north-loop-fitness",
+      "master_category": "Fitness Studios",
+      "category_slug": "fitness-studios",
+      "blog_category": "Fitness Studios",
+      "subcategory": "Fitness Studios",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "800 Washington Ave N Suite 50 Minneapolis MN 55401",
+      "phone": null,
+      "website": "https://northloopfitness.com",
+      "profile_url": "https://www.dialedin.health/directory/fitness-studios/north-loop-fitness",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Minneapolis",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "North Loop Fitness is a 13,000-square-foot, fully equipped cardio and strength training gym located in the Tractor Works building in Minneapolis."
+    },
+    {
+      "name": "Studio ME Fitness",
+      "slug": "studio-me-fitness",
+      "master_category": "Fitness Studios",
+      "category_slug": "fitness-studios",
+      "blog_category": "Fitness Studios",
+      "subcategory": "Fitness Studios",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "305 1st Ave NE Minneapolis, MN 55413",
+      "phone": "(952) 234-7464",
+      "website": "https://studiomefitness.com",
+      "profile_url": "https://www.dialedin.health/directory/fitness-studios/studio-me-fitness",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Minneapolis",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Private, semi-private, and small group strength coaching in Northeast Minneapolis. Train with a dedicated coach on a program built around you."
+    },
+    {
+      "name": "Defining You Pilates and Fitness",
+      "slug": "defining-you-pilates-and-fitness",
+      "master_category": "Fitness Studios",
+      "category_slug": "fitness-studios",
+      "blog_category": "Fitness Studios",
+      "subcategory": "Fitness Studios",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "550 Vandalia Street, Ste 310, Saint Paul, MN 55114",
+      "phone": "(651) 769-5712",
+      "website": "https://definingyoufitness.com",
+      "profile_url": "https://www.dialedin.health/directory/fitness-studios/defining-you-pilates-and-fitness",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Saint Paul",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Transform your body and mind with pilates, personal training and pilates instructor training at Defining You Pilates & Fitness in St. Paul, MN."
+    },
+    {
+      "name": "Fitspace",
+      "slug": "fitspace",
+      "master_category": "Fitness Studios",
+      "category_slug": "fitness-studios",
+      "blog_category": "Fitness Studios",
+      "subcategory": "Fitness Studios",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "St. Louis Park, MN",
+      "phone": "(952) 204-3749",
+      "website": "https://thefitspace.com",
+      "profile_url": "https://www.dialedin.health/directory/fitness-studios/fitspace",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "St. Louis Park",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Fitspace | Saint Louis Park, MN | Wayzata, MN."
+    },
+    {
+      "name": "UpLift Fitness",
+      "slug": "uplift-fitness",
+      "master_category": "Fitness Studios",
+      "category_slug": "fitness-studios",
+      "blog_category": "Fitness Studios",
+      "subcategory": "Fitness Studios",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "257 Rivertown Dr, Woodbury, MN 55125",
+      "phone": "(651) 661-5131",
+      "website": "https://upliftfitness.com",
+      "profile_url": "https://www.dialedin.health/directory/fitness-studios/uplift-fitness",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Woodbury",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Build strength, confidence, and healthier habits at UpLift Guided Fitness, a women-focused gym in Woodbury, MN offering personal training, group fitness, nutrition guidance, and individualized support."
+    },
+    {
+      "name": "CrossFit Woodbury",
+      "slug": "crossfit-woodbury",
+      "master_category": "Fitness Studios",
+      "category_slug": "fitness-studios",
+      "blog_category": "Fitness Studios",
+      "subcategory": "Fitness Studios",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "380 Rivertown Dr. #100 Woodbury, MN 55125",
+      "phone": null,
+      "website": "https://crossfitwoodbury.com",
+      "profile_url": "https://www.dialedin.health/directory/fitness-studios/crossfit-woodbury",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Woodbury",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ]
+    },
+    {
+      "name": "Regner Health Solutions",
+      "slug": "regner-health-solutions",
+      "master_category": "Nutrition",
+      "category_slug": "nutrition",
+      "blog_category": "Nutrition",
+      "subcategory": "Nutrition",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "5270 W 84th St Ste 420 Bloomington, MN 55437",
+      "phone": "(651) 333-5649",
+      "website": "https://regnerhealthsolutions.com",
+      "profile_url": "https://www.dialedin.health/directory/nutrition/regner-health-solutions",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Bloomington",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Doctor-supervised medical weight loss in Bloomington, MN. GLP-1 therapy including semaglutide and tirzepatide. 23 five-star reviews. Book your free consultation today."
+    },
+    {
+      "name": "Arijai Aesthetic and Wellness Center",
+      "slug": "arijai-aesthetic-and-wellness-center",
+      "master_category": "Medical Aesthetics",
+      "category_slug": "medical-aesthetics",
+      "blog_category": "Medical Aesthetics",
+      "subcategory": "Medical Aesthetics",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "200 E Travelers Trail, Ste 210 Burnsville, MN 55337",
+      "phone": "(952) 243-2100",
+      "website": "https://arijai.com",
+      "profile_url": "https://www.dialedin.health/directory/medical-aesthetics/arijai-aesthetic-and-wellness-center",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Burnsville",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Our Burnsville, MN cosmetic team works to offer top-quality care for all of our clients to help them have beautiful, youthful results."
+    },
+    {
+      "name": "evoyouthful",
+      "slug": "evoyouthful",
+      "master_category": "Hormone Therapy",
+      "category_slug": "hormone-therapy",
+      "blog_category": "Hormone Therapy",
+      "subcategory": "Hormone Therapy",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "109 Bushaway Road, Suite #100, Wayzata, MN 55391",
+      "phone": "(612) 308-4300",
+      "website": "https://evoyouthful.com",
+      "profile_url": "https://www.dialedin.health/directory/hormone-therapy/evoyouthful",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Wayzata",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Aesthetic and wellness care by Elizabeth Vogstrom, PA-C: injectables, hormone therapy, weight loss, Emsculpt NEO and more in Wayzata, MN."
+    },
+    {
+      "name": "Spa MD",
+      "slug": "spa-md",
+      "master_category": "Medical Aesthetics",
+      "category_slug": "medical-aesthetics",
+      "blog_category": "Medical Aesthetics",
+      "subcategory": "Medical Aesthetics",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "400 Selby Ave Suite T, St Paul, MN 55102",
+      "phone": null,
+      "website": "https://spamd.net",
+      "profile_url": "https://www.dialedin.health/directory/medical-aesthetics/spa-md",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "St Paul",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Spa MD is a medical spa located in St. Paul, Minnesota. We offer the cheapest prices in Minneapolis on Botox, Kybella, Photofacials, and more!"
+    },
+    {
+      "name": "JLS Consulting Associates",
+      "slug": "jls-consulting-associates",
+      "master_category": "Mental Health & Counseling",
+      "category_slug": "mental-health",
+      "blog_category": "Mental Health & Counseling",
+      "subcategory": "Mental Health & Counseling",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "2324 University Ave W #101 St Paul, MN 55114",
+      "phone": "(651) 769-5029",
+      "website": "https://jlsconsultingassociates.com",
+      "profile_url": "https://www.dialedin.health/directory/mental-health/jls-consulting-associates",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "St Paul",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "#taglineMental health therapy services based in Saint Paul and MInneapolis offering therapy for anxiety disorders, addiction counseling, depression, sexual health, nutrition and wellness."
+    },
+    {
+      "name": "Renew Health and Wellness",
+      "slug": "renew-health-and-wellness",
+      "master_category": "Hormone Therapy",
+      "category_slug": "hormone-therapy",
+      "blog_category": "Hormone Therapy",
+      "subcategory": "Hormone Therapy",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "20855 Kensington Blvd Suite 114 Lakeville, MN 55044",
+      "phone": "(612) 453-0576",
+      "website": "https://myrenewhealth.com",
+      "profile_url": "https://www.dialedin.health/directory/hormone-therapy/renew-health-and-wellness",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Lakeville",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Every treatment begins with listening, understanding and creating a personalized plan designed to help you look and feel your absolute best."
+    },
+    {
+      "name": "Euverita Wellness & Weight Loss",
+      "slug": "euverita-wellness-and-weight-loss",
+      "master_category": "Nutrition",
+      "category_slug": "nutrition",
+      "blog_category": "Nutrition",
+      "subcategory": "Nutrition",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "700 Twelve Oaks Center Dr, Suite # 734 Wayzata, MN 55391",
+      "phone": "(612) 448-2690",
+      "website": "https://euverita.com",
+      "profile_url": "https://www.dialedin.health/directory/nutrition/euverita-wellness-and-weight-loss",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Wayzata",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Physician-supervised weight loss program to help you shed excess weight safely and effectively. 700 Twelve Oaks Center Dr, Wayzata, MN."
+    },
+    {
+      "name": "EverYouth Wellness Clinic",
+      "slug": "everyouth-wellness-clinic",
+      "master_category": "Hormone Therapy",
+      "category_slug": "hormone-therapy",
+      "blog_category": "Hormone Therapy",
+      "subcategory": "Hormone Therapy",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "4444 W 76th St, Suite 100, Edina, MN 55435",
+      "phone": "(952) 960-8999",
+      "website": "https://everyouthmn.com",
+      "profile_url": "https://www.dialedin.health/directory/hormone-therapy/everyouth-wellness-clinic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Edina",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ]
+    },
+    {
+      "name": "GatherWell",
+      "slug": "gatherwell",
+      "master_category": "Nutrition",
+      "category_slug": "nutrition",
+      "blog_category": "Nutrition",
+      "subcategory": "Nutrition",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "6550 York Ave S, Suite 305 Edina, MN 55435",
+      "phone": "(612) 806-1546",
+      "website": "https://gatherwellmn.com",
+      "profile_url": "https://www.dialedin.health/directory/nutrition/gatherwell",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Edina",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Skip the bureaucracy. GatherWell offers weight loss, quick care, lab testing, and health support, direct, affordable, and built around you."
+    },
+    {
+      "name": "BioAge Health",
+      "slug": "bioage-health",
+      "master_category": "Hormone Therapy",
+      "category_slug": "hormone-therapy",
+      "blog_category": "Hormone Therapy",
+      "subcategory": "Hormone Therapy",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "3464 Washington Drive Suite 110 Eagan, MN 55122",
+      "phone": "(651) 405-6716",
+      "website": "https://bioagehealth.com",
+      "profile_url": "https://www.dialedin.health/directory/hormone-therapy/bioage-health",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Eagan",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Certified bioidentical HRT specialist, offering a broad range of age managment, aesthetic, and sexual wellness treatments in the Twin Cities. Schedule a consultation with BioAge Health today."
+    },
+    {
+      "name": "IDIN Health",
+      "slug": "idin-health",
+      "master_category": "Hormone Therapy",
+      "category_slug": "hormone-therapy",
+      "blog_category": "Hormone Therapy",
+      "subcategory": "Hormone Therapy",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "7550 France Ave S. Suite 215, Edina, MN 55435",
+      "phone": "(952) 922-2345",
+      "website": "https://idinhealth.com",
+      "profile_url": "https://www.dialedin.health/directory/hormone-therapy/idin-health",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Edina",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ]
+    },
+    {
+      "name": "Quality 1st Regenerative Health Solutions",
+      "slug": "quality-1st-regenerative-health-solutions",
+      "master_category": "IV Therapy",
+      "category_slug": "iv-therapy",
+      "blog_category": "IV Therapy",
+      "subcategory": "IV Therapy",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "7104 Chicago Ave, Richfield, MN 55423",
+      "phone": "(612) 450-4746",
+      "website": "https://quality1stregenerativehealthsolutions.com",
+      "profile_url": "https://www.dialedin.health/directory/iv-therapy/quality-1st-regenerative-health-solutions",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Richfield",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Quality 1st Regenerative Health Solutions in Richfield, MN offers IV hydration, medical weight loss, and regenerative wellness treatments to restore energy and vitality."
+    },
+    {
+      "name": "Minnesota Weight Loss Clinic",
+      "slug": "minnesota-weight-loss-clinic",
+      "master_category": "Nutrition",
+      "category_slug": "nutrition",
+      "blog_category": "Nutrition",
+      "subcategory": "Nutrition",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "1907 Wayzata Blvd E Suite 300 Wayzata, MN 55391",
+      "phone": "(763) 710-7499",
+      "website": "https://mnfatloss.com",
+      "profile_url": "https://www.dialedin.health/directory/nutrition/minnesota-weight-loss-clinic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Wayzata",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Our doctor-developed program helps adults 35+ lose 20-40+ pounds in 60 days and learn how to keep it off ,  without ongoing medication or long-term costs."
+    },
+    {
+      "name": "Minneapolis Anti-Aging & Skin Clinic",
+      "slug": "minneapolis-anti-aging-and-skin-clinic",
+      "master_category": "Medical Aesthetics",
+      "category_slug": "medical-aesthetics",
+      "blog_category": "Medical Aesthetics",
+      "subcategory": "Medical Aesthetics",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "4825 Olson Memorial Hwy #201 Golden Valley, MN 55422",
+      "phone": "(763) 540-1837",
+      "website": "https://mplsskin.com",
+      "profile_url": "https://www.dialedin.health/directory/medical-aesthetics/minneapolis-anti-aging-and-skin-clinic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Golden Valley",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Minneapolis Anti-Aging and Skin Clinic is a Medical Spa owned and operated by the board-certified plastic surgeons at Minneapolis Plastic Surgery, Ltd. Offering medical spa services in Golden Valley."
+    },
+    {
+      "name": "Advanced Health and Vitality Center",
+      "slug": "advanced-health-and-vitality-center",
+      "master_category": "Functional Medicine",
+      "category_slug": "functional-medicine",
+      "blog_category": "Functional Medicine",
+      "subcategory": "Functional Medicine",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "7201 West 78th Street, Suite 200 Bloomington, MN 55439",
+      "phone": "(952) 922-8005",
+      "website": "https://advancedhealthandvitality.com",
+      "profile_url": "https://www.dialedin.health/directory/functional-medicine/advanced-health-and-vitality-center",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Bloomington",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Explore BHRT, Peptide Therapy, IV Vitamin Infusions, and Integrative Medicine at Advanced Health & Vitality Center in Bloomington, MN.  Request your consultation today!"
+    },
+    {
+      "name": "Cedar South Chiropractic and Injury Center",
+      "slug": "cedar-south-chiropractic-and-injury-center",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "14135 Cedar Ave #400 Apple Valley MN 55124",
+      "phone": "(952) 432-5550",
+      "website": "https://chiropractorapplevalley.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/cedar-south-chiropractic-and-injury-center",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Apple Valley",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Apple Valley MN Chiropractors focused on results. Contact the team at Cedar South Chiropractic and Injury Center today."
+    },
+    {
+      "name": "OrthoRehab Specialists",
+      "slug": "orthorehab-specialists",
+      "master_category": "Physical Therapy & Rehabilitation",
+      "category_slug": "physical-therapy",
+      "blog_category": "Physical Therapy & Rehabilitation",
+      "subcategory": "Physical Therapy & Rehabilitation",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Edina, MN",
+      "phone": "(952) 922-0330",
+      "website": "https://orthorehabpt.com",
+      "profile_url": "https://www.dialedin.health/directory/physical-therapy/orthorehab-specialists",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Edina",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Physical therapy in Edina and Minneapolis, MN. PT-owned clinics, one-on-one care with a dedicated specialist every visit, and same-day appointments available."
+    },
+    {
+      "name": "Lubovich Chiropractic",
+      "slug": "lubovich-chiropractic",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Lakeville, MN",
+      "phone": "(952) 898-4900",
+      "website": "https://lubovichchiropractic.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/lubovich-chiropractic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Lakeville",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Visit Dr. Robert Lubovich for outstanding chiropractic care from one of the leading chiropractors in Lakeville, and Burnsville.  (952) 898-4900."
+    },
+    {
+      "name": "Wellspring Health Center",
+      "slug": "wellspring-health-center",
+      "master_category": "Physical Therapy & Rehabilitation",
+      "category_slug": "physical-therapy",
+      "blog_category": "Physical Therapy & Rehabilitation",
+      "subcategory": "Physical Therapy & Rehabilitation",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "6485 City West Pkwy Eden Prairie, MN 55344",
+      "phone": "(952) 933-1150",
+      "website": "https://wellspring-hc.com",
+      "profile_url": "https://www.dialedin.health/directory/physical-therapy/wellspring-health-center",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Eden Prairie",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Discover team-based care for lasting pain relief in Eden Prairie. Nurse practitioner, PT, and massage collaborate for real results, free consultation."
+    },
+    {
+      "name": "Bodies by Burgoon",
+      "slug": "bodies-by-burgoon",
+      "master_category": "Fitness Studios",
+      "category_slug": "fitness-studios",
+      "blog_category": "Fitness Studios",
+      "subcategory": "Fitness Studios",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "1620 Central Ave NE #134 Minneapolis, MN 55413",
+      "phone": "(612) 326-3933",
+      "website": "https://bodiesbyburgoon.com",
+      "profile_url": "https://www.dialedin.health/directory/fitness-studios/bodies-by-burgoon",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Minneapolis",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Personal training, semi-private training, and strength programs in Northeast Minneapolis. No mirrors, no judgment ,  just expert coaching and real results."
+    },
+    {
+      "name": "Element Gym",
+      "slug": "element-gym",
+      "master_category": "Fitness Studios",
+      "category_slug": "fitness-studios",
+      "blog_category": "Fitness Studios",
+      "subcategory": "Fitness Studios",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "928 West 7th Street, Saint Paul MN 55102",
+      "phone": null,
+      "website": "https://elementgym.org",
+      "profile_url": "https://www.dialedin.health/directory/fitness-studios/element-gym",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Saint Paul",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ]
+    },
+    {
+      "name": "The Power House",
+      "slug": "the-power-house",
+      "master_category": "Fitness Studios",
+      "category_slug": "fitness-studios",
+      "blog_category": "Fitness Studios",
+      "subcategory": "Fitness Studios",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "617 S Snelling Ave St. Paul, MN 55116",
+      "phone": "(952) 254-2983",
+      "website": "https://tphmn.com",
+      "profile_url": "https://www.dialedin.health/directory/fitness-studios/the-power-house",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "St. Paul",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "The Power House is a customized fitness & CrossFit training facility for individuals, athletes, and teams with locations in St. Louis Park & St. Paul, MN."
+    },
+    {
+      "name": "Surge Cycling",
+      "slug": "surge-cycling",
+      "master_category": "Fitness Studios",
+      "category_slug": "fitness-studios",
+      "blog_category": "Fitness Studios",
+      "subcategory": "Fitness Studios",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "6826 Hemlock Lane N. Maple Grove, MN 55369",
+      "phone": "(612) 470-8653",
+      "website": "https://surgecycling.com",
+      "profile_url": "https://www.dialedin.health/directory/fitness-studios/surge-cycling",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Maple Grove",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ]
+    },
+    {
+      "name": "Up Yoga",
+      "slug": "up-yoga",
+      "master_category": "Fitness Studios",
+      "category_slug": "fitness-studios",
+      "blog_category": "Fitness Studios",
+      "subcategory": "Fitness Studios",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "4325 Nicollet Ave Minneapolis, MN 55409",
+      "phone": "(612) 825-4609",
+      "website": "https://upyogamn.com",
+      "profile_url": "https://www.dialedin.health/directory/fitness-studios/up-yoga",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Minneapolis",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Up Yoga in Minneapolis, MN: Something for everyone, hot power yoga, slow flow, restorative yoga, plus workshops and trainings."
+    },
+    {
+      "name": "Fierce Play",
+      "slug": "fierce-play",
+      "master_category": "Fitness Studios",
+      "category_slug": "fitness-studios",
+      "blog_category": "Fitness Studios",
+      "subcategory": "Fitness Studios",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "11650 96th Ave N, Suite B, Maple Grove, MN, 55369",
+      "phone": "(763) 356-2135",
+      "website": "https://fierceplay.co",
+      "profile_url": "https://www.dialedin.health/directory/fitness-studios/fierce-play",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Maple Grove",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Fierce Play is a CrossFit gym in Maple Grove, MN, offering CrossFit, personal training, and nutrition coaching to build strength and achieve results."
+    },
+    {
+      "name": "Lite Medical",
+      "slug": "lite-medical",
+      "master_category": "Hormone Therapy",
+      "category_slug": "hormone-therapy",
+      "blog_category": "Hormone Therapy",
+      "subcategory": "Hormone Therapy",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Edina, MN",
+      "phone": "(952) 260-9520",
+      "website": "https://litemedicalclinic.com",
+      "profile_url": "https://www.dialedin.health/directory/hormone-therapy/lite-medical",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Edina",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Minnesota’s premier physician-led clinic for Hormone Therapy and Medical Weight Loss. Specializing in TRT, BHRT, and metabolic optimization across 7 MN locations. Start your journey toward longevity and vitality today."
+    },
+    {
+      "name": "Align Optimal Wellness",
+      "slug": "align-optimal-wellness",
+      "master_category": "Fitness Studios",
+      "category_slug": "fitness-studios",
+      "blog_category": "Fitness Studios",
+      "subcategory": "Fitness Studios",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Stillwater, MN",
+      "phone": "(651) 387-8487",
+      "website": "https://alignoptimalwellness.com",
+      "profile_url": "https://www.dialedin.health/directory/fitness-studios/align-optimal-wellness",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Stillwater",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Stillwater's Comprehensive Healthy Lifestyle Destination. Offering Pilates, Yoga, Physical Therapy, Massage Therapy, strength training, sound baths, wellness."
+    },
+    {
+      "name": "Scherping Chiropractic",
+      "slug": "scherping-chiropractic",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Maple Grove, MN",
+      "phone": "(763) 205-9624",
+      "website": "https://scherpingchiropractic.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/scherping-chiropractic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Maple Grove",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Dr. Scherping, Chiropractor Maple Grove, helps his clients with their health challenges, so life is more enjoyable!"
+    },
+    {
+      "name": "Elevate Chiropractic",
+      "slug": "elevate-chiropractic",
+      "master_category": "Chiropractic Care",
+      "category_slug": "chiropractic-care",
+      "blog_category": "Chiropractic Care",
+      "subcategory": "Chiropractic Care",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Minneapolis, MN",
+      "phone": "(952) 977-9944",
+      "website": "https://elevatechiromn.com",
+      "profile_url": "https://www.dialedin.health/directory/chiropractic-care/elevate-chiropractic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Minneapolis",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Our chiropractic team at Elevate Chiropractic provides care for many symptoms. Give us a call today to learn more or schedule!"
+    },
+    {
+      "name": "Minnesota Vitality and Anti-Aging Center",
+      "slug": "minnesota-vitality-and-anti-aging-center",
+      "master_category": "Hormone Therapy",
+      "category_slug": "hormone-therapy",
+      "blog_category": "Hormone Therapy",
+      "subcategory": "Hormone Therapy",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "25 Lake Street N, Suite 120 Forest Lake, MN 55025",
+      "phone": "(651) 374-4014",
+      "website": "https://mnvaac.com",
+      "profile_url": "https://www.dialedin.health/directory/hormone-therapy/minnesota-vitality-and-anti-aging-center",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Forest Lake",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ]
+    },
+    {
+      "name": "Genovations Regen",
+      "slug": "genovations-regen",
+      "master_category": "Hormone Therapy",
+      "category_slug": "hormone-therapy",
+      "blog_category": "Hormone Therapy",
+      "subcategory": "Hormone Therapy",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "4450 Erin Drive Ste 100B, Eagan, MN 55122",
+      "phone": "(952) 426-2194",
+      "website": "https://genovationsregen.com",
+      "profile_url": "https://www.dialedin.health/directory/hormone-therapy/genovations-regen",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Eagan",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ]
+    },
+    {
+      "name": "Twin Cities Integrative Medicine",
+      "slug": "twin-cities-integrative-medicine",
+      "master_category": "Functional Medicine",
+      "category_slug": "functional-medicine",
+      "blog_category": "Functional Medicine",
+      "subcategory": "Functional Medicine",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Eagan, MN",
+      "phone": "(612) 470-3020",
+      "website": "https://twincitiesintegrativemedicine.com",
+      "profile_url": "https://www.dialedin.health/directory/functional-medicine/twin-cities-integrative-medicine",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Eagan",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Welcome to By Design Integrative Medicine, your expert in women."
+    },
+    {
+      "name": "Mind Body Neurology",
+      "slug": "mind-body-neurology",
+      "master_category": "Neurofeedback & Brain Health",
+      "category_slug": "neurofeedback",
+      "blog_category": "Neurofeedback & Brain Health",
+      "subcategory": "Neurofeedback & Brain Health",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Minnetonka, MN",
+      "phone": "(952) 209-6209",
+      "website": "https://mindbodyneurology.com",
+      "profile_url": "https://www.dialedin.health/directory/neurofeedback/mind-body-neurology",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Minnetonka",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Integrative neurologist in Minnesota finds root causes behind brain fog, fatigue, and chronic symptoms. Telehealth in selected states, no referral needed."
+    },
+    {
+      "name": "RENEW Med Spa Plus",
+      "slug": "renew-med-spa-plus",
+      "master_category": "Medical Aesthetics",
+      "category_slug": "medical-aesthetics",
+      "blog_category": "Medical Aesthetics",
+      "subcategory": "Medical Aesthetics",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "3947 Excelsior Boulevard, Suite 112, St. Louis Park, MN 55416",
+      "phone": "(612) 930-8462",
+      "website": "https://renewmedspaplus.com",
+      "profile_url": "https://www.dialedin.health/directory/medical-aesthetics/renew-med-spa-plus",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "St. Louis Park",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Services offered at RENEW Med Spa Plus: Prescription weight loss, micro-needling, PRP hair restoration, anti-aging therapy, hormone replacement therapy, male and female fertility therapy."
+    },
+    {
+      "name": "Center for Collaborative Health",
+      "slug": "center-for-collaborative-health",
+      "master_category": "Functional Medicine",
+      "category_slug": "functional-medicine",
+      "blog_category": "Functional Medicine",
+      "subcategory": "Functional Medicine",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "7300 Metro Boulevard Suite 400 Edina, MN 55439",
+      "phone": "(612) 425-0090",
+      "website": "https://centerforcollaborativehealth.com",
+      "profile_url": "https://www.dialedin.health/directory/functional-medicine/center-for-collaborative-health",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Edina",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ]
+    },
+    {
+      "name": "Slim Weight Loss Clinic",
+      "slug": "slim-weight-loss-clinic",
+      "master_category": "Nutrition",
+      "category_slug": "nutrition",
+      "blog_category": "Nutrition",
+      "subcategory": "Nutrition",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "1687 Woodlane Drive, Ste 201a, Woodbury, MN 55125",
+      "phone": null,
+      "website": "https://slimweightlossclinic.com",
+      "profile_url": "https://www.dialedin.health/directory/nutrition/slim-weight-loss-clinic",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Woodbury",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ]
+    },
+    {
+      "name": "Thin Solutions Rx",
+      "slug": "thin-solutions-rx",
+      "master_category": "Nutrition",
+      "category_slug": "nutrition",
+      "blog_category": "Nutrition",
+      "subcategory": "Nutrition",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "902 Inwood Ave N Oakdale, MN 55128",
+      "phone": "(651) 321-2070",
+      "website": "https://thinsolutionsrx.com",
+      "profile_url": "https://www.dialedin.health/directory/nutrition/thin-solutions-rx",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Oakdale",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Transition your GLP-1 weight loss care with confidence. Already on semaglutide or tirzepatide? Our GLP-1 Continuity Visit keeps you on track with safe dosing, lab reviews, and personalized plans ,  no starting over. Get expert support, refills, and real results."
+    },
+    {
+      "name": "Carpe Diem Yoga Studio",
+      "slug": "carpe-diem-yoga-studio",
+      "master_category": "Fitness Studios",
+      "category_slug": "fitness-studios",
+      "blog_category": "Fitness Studios",
+      "subcategory": "Fitness Studios",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "Saint Paul, MN",
+      "phone": null,
+      "website": "https://carpediemstudiomn.com",
+      "profile_url": "https://www.dialedin.health/directory/fitness-studios/carpe-diem-yoga-studio",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Saint Paul",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Carpe Diem Studio provides yoga, Pilates, group fitness, rowing, massage, infrared sauna, cold plunge, and red light therapy in Minneapolis and St. Paul. Book online for expert-led classes and personalized wellness services."
+    },
+    {
+      "name": "ALTR",
+      "slug": "altr",
+      "master_category": "Fitness Studios",
+      "category_slug": "fitness-studios",
+      "blog_category": "Fitness Studios",
+      "subcategory": "Fitness Studios",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "3925 W 50th St. Edina MN 55424",
+      "phone": "(612) 314-7575",
+      "website": "https://altrfit.com",
+      "profile_url": "https://www.dialedin.health/directory/fitness-studios/altr",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Edina",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ]
+    },
+    {
+      "name": "Awaken Pilates",
+      "slug": "awaken-pilates",
+      "master_category": "Fitness Studios",
+      "category_slug": "fitness-studios",
+      "blog_category": "Fitness Studios",
+      "subcategory": "Fitness Studios",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "2909 Bryant Avenue South, Suite 203 Minneapolis, MN 55408",
+      "phone": "(612) 824-1722",
+      "website": "https://awakenpilates.com",
+      "profile_url": "https://www.dialedin.health/directory/fitness-studios/awaken-pilates",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "Minneapolis",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "We offer Pilates, Gyrotonic, and TRX training in Uptown and Minnetonka! We are the Balanced Body Pilates teacher training center for Minneapolis."
+    },
+    {
+      "name": "Onx and Amelia",
+      "slug": "onx-and-amelia",
+      "master_category": "Fitness Studios",
+      "category_slug": "fitness-studios",
+      "blog_category": "Fitness Studios",
+      "subcategory": "Fitness Studios",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": null,
+      "address": "400 Selby Avenue, Suite U, St. Paul, MN 55102",
+      "phone": "(651) 200-4256",
+      "website": "https://onxandamelia.com",
+      "profile_url": "https://www.dialedin.health/directory/fitness-studios/onx-and-amelia",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "service_tags": [
+        "St. Paul",
+        "Twin Cities"
+      ],
+      "markets": [
+        "twin-cities"
+      ],
+      "description": "Yoga + Fitness studio in Cathedral Hill, St. Paul."
     },
     {
       "name": "Let's Reach New Heights Nutrition",
