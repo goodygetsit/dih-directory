@@ -60,7 +60,7 @@
       {
         "name": "Pediatric & Family Wellness",
         "slug": "pediatric-wellness",
-        "count": 16,
+        "count": 17,
         "group": "Medicine & Primary Care"
       },
       {
@@ -11840,6 +11840,51 @@
       "description": "Lori Larson is a pediatric physical therapist and the owner of Tiny Tots Physical Therapy in Sioux Falls. She opened Tiny Tots in 2016 and was the first therapist trained in DMI in the Dakotas. She works one on one with babies, toddlers and kids, from torticollis and motor delays to cerebral palsy, spina bifida and genetic conditions, using DMI, TMR Tots, e-stim and dynamic flex casting. No diagnosis is needed to come in. She takes Medicaid and insurance and offers cash pay.",
       "markets": [
         "sioux-falls"
+      ]
+    },
+    {
+      "name": "Happy & Healthy Therapy",
+      "slug": "happy-and-healthy-therapy",
+      "master_category": "Pediatric & Family Wellness",
+      "category_slug": "pediatric-wellness",
+      "blog_category": "Pediatric & Family Wellness",
+      "subcategory": "Infant + Postpartum Occupational Therapy",
+      "market": "Twin Cities, MN",
+      "market_label": "Minneapolis",
+      "additional_market_labels": [],
+      "service_area": "Saint Paul, Minneapolis and surrounding Twin Cities communities (Maplewood, Roseville, Shoreview, Saint Louis Park, Stillwater, Saint Anthony, White Bear Lake, Mendota Heights, Woodbury, Maple Grove). At home and in the office.",
+      "address": "1360 Energy Park Dr., Suite 100, Saint Paul, MN 55108",
+      "phone": null,
+      "website": "https://happyandhealthytherapy.com",
+      "profile_url": "https://www.dialedin.health/directory/pediatric-wellness/happy-and-healthy-therapy",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "is_guest": true,
+      "service_tags": [
+        "pediatric occupational therapy",
+        "infant OT",
+        "feeding therapy",
+        "tongue tie",
+        "lip tie",
+        "tethered oral tissues",
+        "CranioSacral Therapy",
+        "tummy time",
+        "colic",
+        "torticollis",
+        "reflex integration",
+        "postpartum support",
+        "new moms",
+        "Birth of a Mother",
+        "groups and classes",
+        "Minneapolis",
+        "Saint Paul",
+        "Twin Cities"
+      ],
+      "description": "Maria Bossert is an occupational therapist and the owner of Happy & Healthy Therapy in Saint Paul. She has served children and families as an OT for 16 years and now focuses on babies and moms in the first year. She helps with feeding, tongue and lip ties, colic, tummy time, head turning preferences and development, using CranioSacral Therapy, movement and reflex integration. For moms she offers Birth of a Mother sessions, one on one, in groups and virtual. She sees families at home and in the office across the Twin Cities.",
+      "markets": [
+        "twin-cities"
       ]
     },
     {
