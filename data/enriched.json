@@ -3662,21 +3662,29 @@
     "google": {
       "rating": 4.8,
       "reviewCount": 154,
-      "description": "Club Pilates. specializing in Reformer Pilates (Franchise). in the Fitness & Movement Studios category. located at 5009 S Western Ave Ste 220, Sioux Falls, SD 57108. Phone: (605) 681-6556. 154 reviews"
+      "description": "Club Pilates specializes in reformer pilates classes in Sioux Falls, SD, with a 4.8 rating from 154 reviews."
     },
     "practice": {
-      "description": "Club Pilates. specializing in Reformer Pilates (Franchise). in the Fitness & Movement Studios category. located at 5009 S Western Ave Ste 220, Sioux Falls, SD 57108. Phone: (605) 681-6556. 154 reviews",
-      "newPatients": true
+      "description": "Club Pilates specializes in reformer pilates classes in Sioux Falls. Located at 5009 S Western Ave, the studio offers structured pilates instruction using reformer equipment for fitness and movement.",
+      "newPatients": true,
+      "about": [
+        "Club Pilates is a reformer pilates studio located in Sioux Falls, SD. The studio focuses on pilates-based fitness using reformer equipment as the primary training method.",
+        "With a 4.8 rating across 154 reviews, Club Pilates serves people looking for structured pilates classes in the Sioux Falls area."
+      ]
     },
     "specialtyTags": [
-      "Pilates Instructor",
-      "Pilates",
       "Reformer Pilates",
+      "Pilates Instruction",
+      "Fitness Classes",
       "Core Strength",
-      "Back Pain",
-      "Posture"
+      "Movement & Fitness",
+      "Fitness Studios"
     ],
-    "services": [],
+    "services": [
+      "Reformer pilates classes",
+      "Group fitness instruction",
+      "Pilates-based workouts"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -3686,11 +3694,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/fitness-studios/club-pilates",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "club-pilates",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:48:32.371Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:48:32.371Z"
     }
   },
   "core-soul-pilates-studio": {
@@ -14905,21 +14917,28 @@
     "google": {
       "rating": 0,
       "reviewCount": 0,
-      "description": "Sanford Sleep Disorders Center. specializing in Sleep Lab. in the Mind-Body, Wellness & Lifestyle category. located at 1305 W 18th St, Sioux Falls, SD 57105. Phone: (605) 333-6302. Health system sleep lab"
+      "description": "Sanford Sleep Disorders Center, a sleep lab in Sioux Falls, SD specializing in sleep medicine."
     },
     "practice": {
-      "description": "Sanford Sleep Disorders Center. specializing in Sleep Lab. in the Mind-Body, Wellness & Lifestyle category. located at 1305 W 18th St, Sioux Falls, SD 57105. Phone: (605) 333-6302. Health system sleep lab",
-      "newPatients": true
+      "description": "Sanford Sleep Disorders Center is a sleep lab specializing in the diagnosis and management of sleep disorders. Located in Sioux Falls, the center provides comprehensive sleep medicine services.",
+      "newPatients": true,
+      "about": [
+        "Sanford Sleep Disorders Center is a sleep lab operated by Sanford Health. The center is located at 1305 W 18th St in Sioux Falls, SD.",
+        "The center specializes in sleep medicine and sleep disorders evaluation through laboratory-based sleep studies."
+      ]
     },
     "specialtyTags": [
-      "Sleep Specialist",
+      "Sleep Lab",
+      "Sleep Medicine",
+      "Sleep Disorders",
       "Sleep Study",
-      "CPAP Therapy",
-      "Sleep Apnea",
-      "Insomnia",
-      "Mind-Body, Wellness & Lifestyle"
+      "Sleep Evaluation"
     ],
-    "services": [],
+    "services": [
+      "Sleep lab services",
+      "Sleep disorder diagnosis",
+      "Sleep studies"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -14929,11 +14948,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/sleep-medicine/sanford-sleep-disorders-center",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "sanford-sleep-disorders-center",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:48:32.371Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:48:32.371Z"
     }
   },
   "sioux-falls-counseling-services": {
@@ -16664,21 +16687,28 @@
     "google": {
       "rating": 5,
       "reviewCount": 0,
-      "description": "Divinity Wellness Center (HBOT). specializing in HBOT + Ozone. in the Performance, Optimization & Biohacking category. located at 6709 S Minnesota Ave Ste 203, Sioux Falls, SD 57108. Phone: (605) 906-3078. Hard-shell HBOT; also listed under Functional Med"
+      "description": "Divinity Wellness Center specializes in hyperbaric oxygen therapy and ozone therapy in Sioux Falls, SD."
     },
     "practice": {
-      "description": "Divinity Wellness Center (HBOT). specializing in HBOT + Ozone. in the Performance, Optimization & Biohacking category. located at 6709 S Minnesota Ave Ste 203, Sioux Falls, SD 57108. Phone: (605) 906-3078. Hard-shell HBOT; also listed under Functional Med",
-      "newPatients": true
+      "description": "Divinity Wellness Center specializes in hyperbaric oxygen therapy (HBOT) and ozone therapy. Located in Sioux Falls, the center offers hard-shell HBOT treatment.",
+      "newPatients": true,
+      "about": [
+        "Divinity Wellness Center provides hyperbaric oxygen therapy (HBOT) using hard-shell chambers. The center is located at 6709 S Minnesota Ave Ste 203 in Sioux Falls, SD.",
+        "The center also offers ozone therapy as part of its treatment options."
+      ]
     },
     "specialtyTags": [
-      "Hyperbaric Specialist",
       "Hyperbaric Oxygen Therapy",
+      "HBOT",
       "Ozone Therapy",
-      "Wound Healing",
-      "Concussion",
-      "Inflammation"
+      "Hard-Shell HBOT",
+      "Functional Medicine"
     ],
-    "services": [],
+    "services": [
+      "Hyperbaric oxygen therapy",
+      "Ozone therapy",
+      "Hard-shell HBOT chambers"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -16688,11 +16718,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/ent-allergy/divinity-wellness-center-hbot",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "divinity-wellness-center-hbot",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:48:32.371Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:48:32.371Z"
     }
   },
   "efs-recovery": {
@@ -17125,21 +17159,30 @@
     "google": {
       "rating": 4.8,
       "reviewCount": 4,
-      "description": "Renew Float Lounge. specializing in Float / Sensory Deprivation. in the Performance, Optimization & Biohacking category. located at 6209 S Pinnacle Pl #103, Sioux Falls, SD 57108. Phone: (605) 275-9535. Only dedicated float lounge in SF; 4 reviews"
+      "description": "Renew Float Lounge, float therapy and sensory deprivation specialist in Sioux Falls, SD, rated 4.8 out of 5."
     },
     "practice": {
-      "description": "Renew Float Lounge. specializing in Float / Sensory Deprivation. in the Performance, Optimization & Biohacking category. located at 6209 S Pinnacle Pl #103, Sioux Falls, SD 57108. Phone: (605) 275-9535. Only dedicated float lounge in SF; 4 reviews",
-      "newPatients": true
+      "description": "Renew Float Lounge specializes in float therapy and sensory deprivation in Sioux Falls. The facility offers dedicated float tank sessions for relaxation and recovery.",
+      "newPatients": true,
+      "about": [
+        "Renew Float Lounge is the only dedicated float lounge in Sioux Falls, located at 6209 S Pinnacle Pl #103. The facility is rated 4.8 out of 5 based on 4 reviews.",
+        "Float therapy, also known as sensory deprivation, involves floating in a tank of salt water in a quiet, dark environment. This practice is used by people seeking relaxation, recovery, and stress relief."
+      ]
     },
     "specialtyTags": [
-      "Float Therapy Provider",
       "Float Therapy",
       "Sensory Deprivation",
-      "Stress",
-      "Anxiety",
-      "Chronic Pain"
+      "Recovery",
+      "Relaxation",
+      "Sports Medicine",
+      "Performance Optimization",
+      "Sioux Falls"
     ],
-    "services": [],
+    "services": [
+      "Float tank sessions",
+      "Sensory deprivation therapy",
+      "Recovery and relaxation"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -17149,11 +17192,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/sports-medicine/renew-float-lounge",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "renew-float-lounge",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:48:32.371Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:48:32.371Z"
     }
   },
   "reset-sauna-cold-plunge-studio": {
@@ -17676,21 +17723,30 @@
     "google": {
       "rating": 5,
       "reviewCount": 5,
-      "description": "CareTrends Pharmacy. specializing in Independent Pharmacy + Infusion. in the Pharmacy & Compounding category. located at 6709 S Minnesota Ave Ste 105, Sioux Falls, SD 57108. Phone: (605) 338-9383. Infusion medication + specialty; 5 reviews"
+      "description": "CareTrends Pharmacy is an independent pharmacy and infusion center in Sioux Falls, SD with a 5-star rating."
     },
     "practice": {
-      "description": "CareTrends Pharmacy. specializing in Independent Pharmacy + Infusion. in the Pharmacy & Compounding category. located at 6709 S Minnesota Ave Ste 105, Sioux Falls, SD 57108. Phone: (605) 338-9383. Infusion medication + specialty; 5 reviews",
-      "newPatients": true
+      "description": "CareTrends Pharmacy is an independent pharmacy specializing in infusion therapy and specialty medications. Located in Sioux Falls, they provide pharmaceutical services including infusion medication management.",
+      "newPatients": true,
+      "about": [
+        "CareTrends Pharmacy operates as an independent pharmacy with a focus on infusion therapy and specialty pharmaceutical services. The pharmacy is located at 6709 S Minnesota Ave Ste 105 in Sioux Falls, SD.",
+        "The pharmacy serves clients seeking infusion medication and specialty pharmacy services. They can be reached at (605) 338-9383 for inquiries about services and prescriptions."
+      ]
     },
     "specialtyTags": [
       "Pharmacist",
-      "Pharmacy Services",
+      "Independent Pharmacy",
       "Infusion Therapy",
+      "Specialty Pharmacy",
       "Pharmacy & Compounding",
-      "Independent Pharmacy + Infusion",
-      "Other"
+      "Sioux Falls",
+      "South Dakota"
     ],
-    "services": [],
+    "services": [
+      "Infusion medication services",
+      "Specialty pharmacy",
+      "Prescription filling"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -17700,11 +17756,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/pharmacy/caretrends-pharmacy",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "caretrends-pharmacy",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:48:32.371Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:48:32.371Z"
     }
   },
   "lewis-pharmacy-37th-minnesota": {
@@ -17768,21 +17828,29 @@
     "google": {
       "rating": 4.1,
       "reviewCount": 34,
-      "description": "Pharmacy Specialties & Clinic. specializing in Compounding Pharmacy + Clinic. in the Pharmacy & Compounding category. located at 2333 W 57th St, Sioux Falls, SD 57108. Phone: (605) 334-1672. Compounding + nutraceuticals; 34 reviews"
+      "description": "Pharmacy Specialties & Clinic specializes in compounding pharmacy and clinic services in Sioux Falls, SD, with a 4.1 rating from 34 reviews."
     },
     "practice": {
-      "description": "Pharmacy Specialties & Clinic. specializing in Compounding Pharmacy + Clinic. in the Pharmacy & Compounding category. located at 2333 W 57th St, Sioux Falls, SD 57108. Phone: (605) 334-1672. Compounding + nutraceuticals; 34 reviews",
-      "newPatients": true
+      "description": "Pharmacy Specialties & Clinic specializes in compounding pharmacy services and nutraceuticals. Located in Sioux Falls, the clinic combines pharmaceutical compounding with clinical services.",
+      "newPatients": true,
+      "about": [
+        "Pharmacy Specialties & Clinic offers compounding pharmacy services tailored to individual needs. The practice is located at 2333 W 57th St in Sioux Falls, SD.",
+        "The clinic provides nutraceutical products alongside compounding pharmacy services. Contact them at (605) 334-1672 for more information."
+      ]
     },
     "specialtyTags": [
-      "Pharmacist",
       "Compounding Pharmacy",
+      "Pharmacist",
+      "Nutraceuticals",
       "Pharmacy & Compounding",
-      "Compounding Pharmacy + Clinic",
-      "Other",
-      "Sioux Falls"
+      "Sioux Falls",
+      "South Dakota"
     ],
-    "services": [],
+    "services": [
+      "Compounding pharmacy",
+      "Nutraceutical products",
+      "Clinic services"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -17792,11 +17860,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/pharmacy/pharmacy-specialties-clinic",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "slug",
       "sourceSlug": "pharmacy-specialties-clinic",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:48:32.371Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:48:32.371Z"
     }
   },
   "sd-medical-cards-and-wellness": {
@@ -23000,21 +23072,30 @@
     "google": {
       "rating": 5,
       "reviewCount": 21,
-      "description": "Ava's House. specializing in Inpatient Hospice (End-of-Life). in the Spiritual Health & Sacred Wellness category. located at 1320 W 17th St, Sioux Falls, SD 57104. Phone: (605) 404-4800. Chaplaincy + compassionate end-of-life care; 21 reviews"
+      "description": "Ava's House is an inpatient hospice provider in Sioux Falls, SD, with a 5-star rating from 21 reviews."
     },
     "practice": {
-      "description": "Ava's House. specializing in Inpatient Hospice (End-of-Life). in the Spiritual Health & Sacred Wellness category. located at 1320 W 17th St, Sioux Falls, SD 57104. Phone: (605) 404-4800. Chaplaincy + compassionate end-of-life care; 21 reviews",
-      "newPatients": true
+      "description": "Ava's House provides inpatient hospice and end-of-life care in Sioux Falls, SD. The facility offers compassionate care with chaplaincy services for individuals and families navigating end-of-life transitions.",
+      "newPatients": true,
+      "about": [
+        "Ava's House specializes in inpatient hospice care, providing a dedicated facility for end-of-life support in Sioux Falls. The organization focuses on compassionate, person-centered care during this significant life transition.",
+        "Chaplaincy services are available as part of the care offering, supporting spiritual and emotional needs alongside medical care."
+      ]
     },
     "specialtyTags": [
-      "Hospice Provider",
-      "Hospice Care",
-      "Palliative Care",
-      "Spiritual Health & Sacred Wellness",
-      "Inpatient Hospice (End-Of-Life)",
-      "Other"
+      "Inpatient Hospice",
+      "End-of-Life Care",
+      "Hospice Services",
+      "Chaplaincy",
+      "Sioux Falls",
+      "South Dakota"
     ],
-    "services": [],
+    "services": [
+      "Inpatient Hospice Care",
+      "End-of-Life Support",
+      "Chaplaincy Services",
+      "Compassionate Care"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
@@ -23024,11 +23105,15 @@
     },
     "profileUrl": "https://www.dialedin.health/directory/home-health-caregiving/avas-house",
     "_enrichment": {
-      "status": "matched",
-      "source": "vgl-enriched_providers",
+      "status": "claude_generated",
+      "source": "claude-provider-facts-no-google-api",
       "matchType": "name",
       "sourceSlug": "ava-s-house",
-      "generatedAt": "2026-06-16T15:54:20.259Z"
+      "generatedAt": "2026-12-09T02:48:32.371Z",
+      "model": "claude-haiku-4-5-20251001",
+      "previousStatus": "matched",
+      "aboutSource": "claude-provider-facts-no-google-api",
+      "aboutSyncedAt": "2026-12-09T02:48:32.371Z"
     }
   },
   "solare-wellness-spa-ceremony": {
