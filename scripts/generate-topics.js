@@ -110,12 +110,10 @@ h2{font-size:24px;font-weight:800;text-transform:uppercase;margin:0 0 14px}.sec{
 .prov{display:block;border:1px solid #E0E0E0;border-radius:8px;padding:14px;text-decoration:none;background:#F5F5F5}
 .provs.short .prov.x{display:none!important}.prov b{display:block;font-size:14px;margin-bottom:4px}.prov span{display:block;font-size:12px;color:#333}.prov i{font-style:normal;font-size:11px;font-weight:800;color:#00A79C;text-transform:uppercase}
 .btn{display:block;text-align:center;border:2px solid #111;border-radius:6px;padding:13px;font-weight:800;text-transform:uppercase;font-size:13px;letter-spacing:1px;text-decoration:none;margin-top:14px}
-.tgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px 12px}@media(min-width:760px){.tgrid{grid-template-columns:repeat(4,1fr)}}
-.tcard{display:block;text-decoration:none;color:#111}
-.tcard .im{aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#111}
-.tcard img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}.tcard:hover img{transform:scale(1.05)}
-.tcard b{display:block;font-size:15px;font-weight:800;line-height:1.2;margin-top:8px}
-.tcard span{display:block;font-size:12px;font-weight:700;color:#00A79C;margin-top:2px}
+.tgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}@media(min-width:760px){.tgrid{grid-template-columns:repeat(4,1fr)}}
+.tcard{display:flex;flex-direction:column;gap:10px;background:#fff;border:1px solid #E3E3E3;border-radius:10px;padding:18px 16px;text-decoration:none;color:#111;transition:border-color .2s,transform .2s}.tcard:hover{border-color:#00BFB2;transform:translateY(-2px)}
+.tcard .ic{width:44px;height:44px;border-radius:50%;background:#000;color:#00BFB2;display:flex;align-items:center;justify-content:center}.tcard .ic .i{width:22px;height:22px}
+.tcard b{font-size:15px;font-weight:800;line-height:1.2}.tcard .n{font-size:12px;font-weight:700;color:#00A79C}
 .foot{background:#000;color:#fff;font-size:12px;padding:22px 0}.foot p{margin:4px 0}
 .empty{font-size:14px}`;
 
@@ -152,7 +150,7 @@ function topicPage(name, cats) {
   const others = TOPICS.filter((t) => t[0] !== name).slice(0, 8).map((t) => tcard(t[0])).join("");
   const words = name.split(" ");
   const h1 = words.length > 1 ? `${esc(words.slice(0, -1).join(" "))} <b>${esc(words[words.length - 1])}</b>` : `<b>${esc(name)}</b>`;
-  const body = `<section class="hero">${topicThumb(name) ? `<div class="bg" style="background-image:url(${topicThumb(name)})"></div>` : ""}<div class="wrap"><div class="crumbs"><a href="/">Home</a> › <a href="${BASE}">Topics</a> › ${esc(name)}</div>
+  const body = `<section class="hero"><div class="wrap"><div class="crumbs"><a href="/">Home</a> › <a href="${BASE}">Topics</a> › ${esc(name)}</div>
 <h1>${h1}</h1><p class="sub">Tap to explore more.</p>
 <div class="sec" style="padding-bottom:0"><div class="causes">${causeBtns}</div>${panels}</div></div></section>
 <section class="sec"><div class="wrap"><p class="k">The directory</p><h2>Find help</h2>
@@ -170,12 +168,47 @@ var m=document.querySelector('.more');if(m)m.addEventListener('click',function()
   write(url, shell({ title: `${name} | Dialed In Health`, desc: `${name}: episodes from Dialed In Health, grouped by cause, plus providers who can help.`, canonical: url, schema, body }));
 }
 
+const IP = {
+  bolt: '<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',
+  horm: '<circle cx="6" cy="7" r="2.5"/><circle cx="18" cy="7" r="2.5"/><circle cx="12" cy="17" r="2.5"/><path d="M8.2 8.4 10.8 15M15.8 8.4 13.2 15M8.5 7h7"/>',
+  moon: '<path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/>',
+  leaf: '<path d="M5 19c0-8 6-14 15-14 0 9-6 15-14 15"/><path d="M5 19 13 11"/>',
+  ear: '<path d="M4 12h2M8.5 8v8M12 5v14M15.5 8v8M20 12h-2"/>',
+  chat: '<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.8A8 8 0 1 1 21 12z"/>',
+  heart: '<path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0 1 12 7.4 4.3 4.3 0 0 1 19.5 10c0 5.4-7.5 10-7.5 10z"/>',
+  dna: '<path d="M7 3c0 6 10 6 10 12s-10 0-10 6M17 3c0 6-10 6-10 12M17 21c0-2-1-3-2.5-4"/><path d="M8.5 6h7M8.5 18h7"/>',
+  home: '<path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>',
+  band: '<rect x="3" y="8" width="18" height="8" rx="4" transform="rotate(-45 12 12)"/><path d="M10 10l4 4M10 14h.01M14 10h.01"/>',
+  scale: '<path d="M5 20h14l-2-12H7z"/><circle cx="12" cy="5" r="2"/><path d="M12 12l2-2"/>',
+  baby: '<circle cx="12" cy="8" r="4"/><path d="M6 21c0-3.3 2.7-6 6-6s6 2.7 6 6"/>',
+  drop: '<path d="M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"/>',
+  brain: '<path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 3 3h1V4z"/><path d="M15 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-3 3h-1V4z"/>',
+  dumb: '<path d="M6 8v8M18 8v8M3 10v4M21 10v4M6 12h12"/>',
+  flower: '<circle cx="12" cy="12" r="2.5"/><path d="M12 3a3 3 0 0 1 0 6 3 3 0 0 1 0-6zM12 15a3 3 0 0 1 0 6 3 3 0 0 1 0-6zM3 12a3 3 0 0 1 6 0 3 3 0 0 1-6 0zM15 12a3 3 0 0 1 6 0 3 3 0 0 1-6 0z"/>',
+  star: '<path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/>',
+  coin: '<circle cx="12" cy="12" r="8"/><path d="M14.5 9.5c-.5-1-1.5-1.5-2.5-1.5-1.4 0-2.5.8-2.5 2s1.1 1.6 2.5 2 2.5.8 2.5 2-1.1 2-2.5 2c-1 0-2-.5-2.5-1.5M12 6v2M12 16v2"/>',
+  grid: '<rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/>',
+  ribbon: '<path d="M12 3c-2 0-3.5 1.6-3.5 3.5 0 3 3.5 6.5 3.5 6.5s3.5-3.5 3.5-6.5C15.5 4.6 14 3 12 3z"/><path d="M10 12.5 7 21l5-2.5 5 2.5-3-8.5"/>',
+  pulse: '<path d="M3 12h4l2-6 4 12 2-6h6"/>',
+  sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+};
+const TICON = {
+  "Neuropathy and nerve health": "bolt", "Hormones and menopause": "horm", "Weight and metabolism": "scale", "Longevity and aging well": "dna",
+  "Pain, injury and recovery": "band", "Hearing and tinnitus": "ear", "Caring for aging parents": "home", "Mental health and anxiety": "chat",
+  "Trouble sleeping": "moon", "Nutrition and supplements": "leaf", "Thyroid and gut health": "drop", "Women's health": "heart", "Pelvic floor": "flower",
+  "Birth and postpartum": "baby", "Babies and kids": "baby", "End of life": "heart", "Alzheimer's and dementia": "brain",
+  "Stress, burnout and nervous system": "pulse", "Addiction and recovery": "sun", "Fitness and strength": "dumb", "Peptides and IV therapy": "drop",
+  "Cancer support": "ribbon", "Skin and aesthetics": "star", "POTS, long COVID and fatigue": "pulse", "Spiritual health": "sun",
+  "Water, toxins and home": "drop", "Healthcare costs and access": "coin",
+};
+const icon = (k) => `<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${IP[k] || IP.star}</svg>`;
+
 function thumb(vid) { return `https://i.ytimg.com/vi/${vid}/mqdefault.jpg`; }
 function big(vid) { return `https://i.ytimg.com/vi/${vid}/maxresdefault.jpg`; }
 function img(vid) { return `<img src="${big(vid)}" onerror="this.onerror=null;this.src='${thumb(vid)}'" alt="" loading="lazy">`; }
 const TVID = {}; { const used = new Set(); TOPICS.forEach(([n]) => { const c = [...new Set(tags.filter((x) => x.topic === n && x.vid).sort((a, b) => b.ep - a.ep).map((x) => x.vid))]; const v = c.find((x) => !used.has(x)) || c[0]; if (v) { used.add(v); TVID[n] = v; } }); }
 function topicThumb(name) { return TVID[name] ? big(TVID[name]) : ""; }
-function tcard(t) { const n = countEps(t); const im = topicThumb(t); return `<a class="tcard" href="${BASE}/${slugify(t)}"><div class="im">${TVID[t] ? img(TVID[t]) : ""}</div><b>${esc(t)}</b><span>${n} episode${n === 1 ? "" : "s"}</span></a>`; }
+function tcard(t) { const n = countEps(t); return `<a class="tcard" href="${BASE}/${slugify(t)}"><span class="ic">${icon(TICON[t])}</span><b>${esc(t)}</b><span class="n">${n} episode${n === 1 ? "" : "s"}</span></a>`; }
 function countEps(name) { return new Set(tags.filter((r) => r.topic === name).map((r) => r.ep)).size; }
 
 function indexPage() {
@@ -226,7 +259,15 @@ function previewPages() {
 <section class="sec dark"><div class="wrap"><p class="k" style="color:#00BFB2">The podcast</p><h2>Latest episodes</h2><div class="vgrid">${latest.map(card).join("")}</div><a class="btn" style="border-color:#fff;color:#fff" href="/podcast">See all ${list.length} episodes</a></div></section>
 <section class="sec"><div class="wrap"><p class="k">The directory</p><h2>Find help near you</h2><div class="provs">${provHtml}</div><a class="btn" href="${DIR_BASE}">Browse the directory</a></div></section>
 <section class="sec" style="background:#F5F5F5"><div class="wrap hostb"><img src="${host}" alt="Melissa Goodwin"><div><p class="k">Meet the host</p><h2 style="margin:0 0 6px">Melissa Goodwin</h2><p style="margin:0">Chemist. 15+ years leading innovation in health and wellness. 140+ launches. 10K+ ideas analyzed. Bush Foundation Fellow.</p></div></div></section>${NL}`;
-  write(`${DIR_BASE}/home-preview`, shell({ title: "Dialed In Health", desc: "Health and wellness questions, answered by experts.", canonical: "/", schema: { "@context": "https://schema.org", "@type": "WebSite", name: "Dialed In Health", url: ORIGIN }, body: home }));
+  // Homepage preview = her current homepage, with only the Browse by Topic tiles pointed at the new topic pages
+  let orig = fs.readFileSync(path.join(__dirname, "..", "assets", "home-original.html"), "utf8");
+  const ti = orig.indexOf('class="sec dx-topics"'); const t0 = orig.indexOf('<div class="tiles">', ti); const t1 = orig.indexOf("</section>", t0);
+  const tiles = TOP8.map((t) => { const n = countEps(t); return `<a class="tile" href="${BASE}/${slugify(t)}"><span class="ic">${icon(TICON[t])}</span><b>${esc(t)}</b><small>${n} episode${n === 1 ? "" : "s"}</small></a>`; }).join("\n")
+    + `\n<a class="tile" href="${BASE}"><span class="ic">${icon("grid")}</span><b>All topics</b><small>${TOPICS.length} topics</small></a>`;
+  orig = orig.slice(0, t0) + `<div class="tiles">\n${tiles}\n    </div>\n  </div>\n` + orig.slice(t1);
+  orig = orig.replace('<h2 class="h2">Start with <em>what you need.</em></h2>', '<h2 class="h2">Popular <em>topics.</em></h2>');
+  orig = orig.replace(/<meta name="robots"[^>]*>/i, "").replace("<head>", '<head><meta name="robots" content="noindex">');
+  write(`${DIR_BASE}/home-preview`, orig);
 
   const top = [32, 17, 6].map((n) => eps[n]).filter(Boolean);
   const chips = `<div class="tchips"><button data-f="all" aria-pressed="true">All</button>${TOPICS.map((t) => t[0]).filter((t) => countEps(t)).map((t) => `<button data-f="${slugify(t)}" aria-pressed="false">${esc(t)}</button>`).join("")}</div>`;
