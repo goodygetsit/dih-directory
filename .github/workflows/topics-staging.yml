@@ -1,0 +1,36 @@
+name: Topic Pages to Staging
+
+# Builds the topic pages and publishes them to the STAGING directory only.
+# Runs on pushes to the topics-staging branch. Never touches production.
+on:
+  push:
+    branches: [topics-staging]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  staging:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Build topic pages (staging path)
+        env:
+          DIH_TOPICS_BASE: /directory/topics
+          DIH_STATIC_OUT: dist-topics
+        run: node scripts/generate-topics.js
+      - name: Dry run
+        env:
+          DIH_STATIC_OUT: dist-topics
+        run: node scripts/upload-kv.js --dry-run
+      - name: Publish to staging KV (no prune)
+        env:
+          DIH_STATIC_OUT: dist-topics
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_KV_NAMESPACE_ID: 707a186fef9f4bb2842ea5eef9e465a4
+        run: node scripts/upload-kv.js

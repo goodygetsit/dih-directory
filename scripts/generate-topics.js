@@ -1,0 +1,177 @@
+#!/usr/bin/env node
+"use strict";
+// Builds the Dialed In Health topic pages (one per topic + an index) from
+// data/episode-tags.json and providers.json. Output matches the dist-kv
+// manifest format, so scripts/upload-kv.js can publish it:
+//   DIH_TOPICS_BASE=/directory/topics DIH_STATIC_OUT=dist-topics node scripts/generate-topics.js
+// Never run upload with --prune against this output.
+
+const fs = require("fs");
+const path = require("path");
+
+const ROOT = path.resolve(__dirname, "..");
+const OUT = path.resolve(process.env.DIH_STATIC_OUT || path.join(ROOT, "dist-topics"));
+const BASE = ("/" + String(process.env.DIH_TOPICS_BASE || "/topics").replace(/^\/+|\/+$/g, "")).replace(/\/$/, "");
+const DIR_BASE = "/directory";
+const ORIGIN = (process.env.DIH_SITE_ORIGIN || "https://www.dialedin.health").replace(/\/$/, "");
+const tags = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "episode-tags.json"), "utf8"));
+const pdata = JSON.parse(fs.readFileSync(path.join(ROOT, "providers.json"), "utf8"));
+const providers = pdata.providers || pdata;
+
+const TOPICS = [
+  ["Neuropathy and nerve health", ["functional-medicine", "chiropractic-care", "physical-therapy"]],
+  ["Hormones and menopause", ["hormone-therapy", "functional-medicine", "womens-health"]],
+  ["Weight and metabolism", ["hormone-therapy", "nutrition", "functional-medicine", "wellness-coaching"]],
+  ["Longevity and aging well", ["functional-medicine", "iv-therapy", "hyperbaric-therapy", "fitness-studios"]],
+  ["Pain, injury and recovery", ["physical-therapy", "chiropractic-care", "massage", "acupuncture-tcm", "hyperbaric-therapy", "orthopedic", "sports-medicine"]],
+  ["Hearing and tinnitus", ["hearing", "ent-allergy"]],
+  ["Caring for aging parents", ["home-health-caregiving"]],
+  ["Mental health and anxiety", ["mental-health", "behavioral-health", "neurofeedback"]],
+  ["Trouble sleeping", ["sleep-medicine", "functional-medicine", "mental-health"]],
+  ["Nutrition and supplements", ["nutrition", "supplements", "functional-medicine"]],
+  ["Thyroid and gut health", ["functional-medicine", "integrative-naturopathic", "nutrition"]],
+  ["Women's health", ["womens-health", "hormone-therapy", "functional-medicine"]],
+  ["Pelvic floor", ["physical-therapy", "womens-health"]],
+  ["Birth and postpartum", ["womens-health", "pediatric-wellness", "mental-health"]],
+  ["Babies and kids", ["pediatric-wellness"]],
+  ["End of life", ["home-health-caregiving", "spiritual-health-sacred-wellness"]],
+  ["Alzheimer's and dementia", ["home-health-caregiving", "neurofeedback", "hearing"]],
+  ["Stress, burnout and nervous system", ["energy-medicine-alternative-healing", "massage", "mental-health", "wellness-coaching"]],
+  ["Addiction and recovery", ["behavioral-health", "mental-health"]],
+  ["Fitness and strength", ["fitness-studios", "sports-medicine"]],
+  ["Peptides and IV therapy", ["iv-therapy", "functional-medicine"]],
+  ["Cancer support", ["integrative-naturopathic", "functional-medicine", "hair-restoration-pmu"]],
+  ["Skin and aesthetics", ["dermatology", "medical-aesthetics", "beauty-grooming", "plastic-surgery"]],
+  ["POTS, long COVID and fatigue", ["functional-medicine", "chiropractic-care", "neurofeedback"]],
+  ["Spiritual health", ["spiritual-health-sacred-wellness", "energy-medicine-alternative-healing"]],
+  ["Water, toxins and home", ["non-toxic-home", "functional-medicine"]],
+  ["Healthcare costs and access", ["primary-care", "public-health"]],
+];
+// Podcast guests listed in the directory, by name fragment -> episode numbers.
+const GUESTS = [["revive functional", [45]], ["metanoia", [34]], ["hightail", [30]], ["puryear", [32]], ["lymphman", [44]], ["ossipinsky", [44]], ["beewell", [35]], ["well balanced", [36]], ["rooted", [47]], ["tiny tots", [48]], ["happy & healthy", [50]], ["happy and healthy", [50]], ["reach new heights", [38]], ["jada dobesh", [39]], ["stenzel", [17, 37]], ["midwest hyperbarics", [1]], ["kore cares", [2, 9]], ["transitions doula", [3]], ["vitalis", [4]], ["encompass wellness", [5]], ["prairie roots", [6, 33]], ["kinetico", [7]], ["alchemy house", [8]], ["radiant health", [10, 27]], ["paula lain", [11]], ["street medicine", [12]], ["origin health", [13]], ["empower", [14]], ["modern midlife", [15, 49]], ["oknin", [15, 49]], ["baker audiology", [16]], ["radiance day spa", [18]], ["wayne", [19]], ["archway counseling", [20]], ["mb wellness", [21]], ["tallgrass", [22]], ["mega strong", [23]], ["megastrong", [23]], ["audiology associates", [24, 31]], ["brain health", [26]], ["relaxin", [28]], ["rise skin", [29]], ["move u", [40]], ["healing hearts", [41]], ["evolve consulting", [42]], ["prime iv", [43]], ["divinity", [46]]];
+const guestEps = (p) => { const n = String(p.name || "").toLowerCase(); const hit = GUESTS.find((g) => n.includes(g[0])); return hit ? hit[1] : []; };
+const TOP8 = TOPICS.slice(0, 8).map((t) => t[0]);
+
+const esc = (s) => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const slugify = (s) => String(s).toLowerCase().replace(/'/g, "").replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const mmss = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+const isOnline = (p) => /virtual|online|nationwide/i.test(`${p.market_label || ""} ${p.market || ""}`);
+const marketOf = (p) => {
+  const m = `${p.market_label || ""} ${p.market || ""}`;
+  const out = [];
+  if (/sioux falls/i.test(m)) out.push("sf");
+  if (/minneapolis|twin cities|st\.? paul|, mn/i.test(m)) out.push("tc");
+  if (isOnline(p)) out.push("online");
+  return out;
+};
+const marketLabel = (p) => p.market_label || p.market || "";
+const providerUrl = (p) => `${DIR_BASE}/${p.category_slug}/${p.slug}`;
+const rank = (p, eps) => (guestEps(p).some((e) => eps.has(e)) ? 1000 : 0) + (p.tier === "Featured" ? 500 : 0) + (p.tier === "Activated" ? 300 : 0) + (Number(p.google_rating) || 0) * Math.log10((Number(p.reviews) || 0) + 1);
+
+const manifest = [];
+function write(key, html) {
+  const file = path.join(OUT, key.replace(/^\//, "") + (key.endsWith(".css") ? "" : "/index.html"));
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  fs.writeFileSync(file, html);
+  manifest.push({ key, file: path.relative(OUT, file), contentType: key.endsWith(".css") ? "text/css; charset=utf-8" : "text/html; charset=utf-8", bytes: Buffer.byteLength(html) });
+}
+
+const CSS = `
+*{box-sizing:border-box}body{margin:0;font-family:Montserrat,Arial,sans-serif;color:#111;background:#fff}
+a{color:inherit}.wrap{max-width:1040px;margin:0 auto;padding:0 18px}
+.nav{background:#000;color:#fff}.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:800;letter-spacing:1px;line-height:1;text-decoration:none}.logo span{display:block;font-weight:500;letter-spacing:5px;font-size:13px}
+.nav nav a{color:#fff;text-decoration:none;font-weight:700;font-size:13px;text-transform:uppercase;margin-left:18px}
+.hero{background:#000;color:#fff;padding:22px 0 30px}.crumbs{font-size:12px;color:#fff;opacity:.85;margin-bottom:14px}.crumbs a{text-decoration:none}
+h1{font-weight:800;text-transform:uppercase;font-size:34px;line-height:1.05;margin:0 0 8px}h1 b{color:#00BFB2}
+.sub{font-size:16px;font-weight:500;margin:0}
+.k{font-size:12px;font-weight:800;letter-spacing:2px;color:#00A79C;text-transform:uppercase;margin:0 0 6px}
+h2{font-size:24px;font-weight:800;text-transform:uppercase;margin:0 0 14px}.sec{padding:30px 0}
+.causes{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}@media(min-width:760px){.causes{grid-template-columns:repeat(3,1fr)}}
+.cause{background:#1A1A1A;color:#fff;border:1px solid #444;border-radius:8px;padding:14px;text-align:left;cursor:pointer;font:inherit}
+.cause b{display:block;font-size:15px;font-weight:800}.cause span{font-size:12px;opacity:.85}
+.cause[aria-pressed=true]{border:2px solid #00BFB2;background:#0d2b29}
+.panel{margin-top:14px;background:#fff;color:#111;border-radius:8px;padding:16px;border:2px solid #00BFB2}
+.panel h3{margin:0 0 10px;font-size:16px;text-transform:uppercase}
+.ep{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-top:1px solid #E5E5E5}.ep:first-of-type{border-top:0}
+.ep .n{background:#000;color:#00BFB2;font-weight:800;font-size:12px;border-radius:6px;padding:8px 6px;min-width:46px;text-align:center}
+.ep .t{font-weight:800;font-size:14px;margin-bottom:6px}.ep .a a{display:inline-block;font-size:12px;font-weight:700;border:1px solid #111;border-radius:6px;padding:6px 10px;text-decoration:none;margin:0 6px 6px 0}
+.ep .a a.w{background:#00BFB2;border-color:#00BFB2;color:#000}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}.chip{border:1px solid #111;background:#fff;border-radius:20px;padding:7px 14px;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.chip[aria-pressed=true]{background:#111;color:#fff}
+.provs{display:grid;grid-template-columns:1fr;gap:10px}@media(min-width:760px){.provs{grid-template-columns:repeat(3,1fr)}}
+.prov{display:block;border:1px solid #E0E0E0;border-radius:8px;padding:14px;text-decoration:none;background:#F5F5F5}
+.prov b{display:block;font-size:14px;margin-bottom:4px}.prov span{display:block;font-size:12px;color:#333}.prov i{font-style:normal;font-size:11px;font-weight:800;color:#00A79C;text-transform:uppercase}
+.btn{display:block;text-align:center;border:2px solid #111;border-radius:6px;padding:13px;font-weight:800;text-transform:uppercase;font-size:13px;letter-spacing:1px;text-decoration:none;margin-top:14px}
+.tgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}@media(min-width:760px){.tgrid{grid-template-columns:repeat(4,1fr)}}
+.tcard{display:block;background:#F5F5F5;border:1px solid #E0E0E0;border-radius:8px;padding:14px;text-decoration:none;min-height:84px}
+.tcard b{display:block;font-size:14px;font-weight:800;margin-bottom:6px}.tcard span{font-size:12px;color:#333}
+.foot{background:#000;color:#fff;font-size:12px;padding:22px 0}.foot p{margin:4px 0}
+.empty{font-size:14px}`;
+
+function shell({ title, desc, canonical, schema, body }) {
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>${esc(title)}</title><meta name="description" content="${esc(desc)}"><link rel="canonical" href="${esc(ORIGIN + canonical)}">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="${BASE}/style.css">
+<script type="application/ld+json">${JSON.stringify(schema).replace(/</g, "\\u003c")}</script></head><body>
+<header class="nav"><div class="wrap"><a class="logo" href="/">DIALED IN<span>HEALTH</span></a><nav><a href="/podcast">Podcast</a><a href="${BASE}">Topics</a><a href="${DIR_BASE}">Directory</a></nav></div></header>
+${body}
+<footer class="foot"><div class="wrap"><p>Dialed In Health</p><p>For education only. Not medical advice.</p></div></footer>
+</body></html>`;
+}
+
+function topicPage(name, cats) {
+  const slug = slugify(name);
+  const rows = tags.filter((r) => r.topic === name);
+  const causes = [];
+  rows.forEach((r) => { let c = causes.find((x) => x.name === r.cause); if (!c) causes.push((c = { name: r.cause, eps: [] })); c.eps.push(r); });
+  const seen = new Set();
+  const epSet = new Set(rows.map((r) => r.ep));
+  const provs = providers.filter((p) => cats.includes(p.category_slug) || guestEps(p).some((e) => epSet.has(e))).filter((p) => (seen.has(p.slug) ? false : seen.add(p.slug))).sort((a, b) => rank(b, epSet) - rank(a, epSet)).slice(0, 9);
+  const epHtml = (r) => `<div class="ep"><div class="n">EP ${String(r.ep).padStart(2, "0")}</div><div><div class="t">${esc(r.title)}</div><div class="a">${r.start != null ? `<a class="w" href="https://www.youtube.com/watch?v=${esc(r.vid)}&amp;t=${r.start}s" target="_blank" rel="noopener">Watch from ${mmss(r.start)}</a>` : ""}<a href="${esc(r.page)}">Episode page</a></div></div></div>`;
+  const panels = causes.map((c, i) => `<div class="panel" id="c${i}" ${i ? "hidden" : ""}><h3>${esc(c.name)}</h3>${c.eps.map(epHtml).join("")}</div>`).join("");
+  const causeBtns = causes.map((c, i) => `<button class="cause" type="button" data-c="c${i}" aria-pressed="${i ? "false" : "true"}"><b>${esc(c.name)}</b><span>${c.eps.length} episode${c.eps.length > 1 ? "s" : ""}</span></button>`).join("");
+  const provHtml = provs.length
+    ? provs.map((p) => `<a class="prov" href="${esc(providerUrl(p))}" data-m="${marketOf(p).join(" ")}"><i>${esc(guestEps(p).some((e) => epSet.has(e)) ? "Podcast guest" : p.master_category || "")}</i><b>${esc(p.name)}</b><span>${esc(marketLabel(p))}${isOnline(p) ? " · Online" : ""}</span></a>`).join("")
+    : `<p class="empty">Providers for this topic are coming soon.</p>`;
+  const others = TOPICS.filter((t) => t[0] !== name).slice(0, 8).map((t) => `<a class="tcard" href="${BASE}/${slugify(t[0])}"><b>${esc(t[0])}</b><span>${countEps(t[0])} episodes</span></a>`).join("");
+  const words = name.split(" ");
+  const h1 = words.length > 1 ? `${esc(words.slice(0, -1).join(" "))} <b>${esc(words[words.length - 1])}</b>` : `<b>${esc(name)}</b>`;
+  const body = `<section class="hero"><div class="wrap"><div class="crumbs"><a href="/">Home</a> › <a href="${BASE}">Topics</a> › ${esc(name)}</div>
+<h1>${h1}</h1><p class="sub">Tap to explore more.</p>
+<div class="sec" style="padding-bottom:0"><div class="causes">${causeBtns}</div>${panels}</div></div></section>
+<section class="sec"><div class="wrap"><p class="k">The directory</p><h2>Find help</h2>
+<div class="chips"><button class="chip" data-f="all" aria-pressed="true">All</button><button class="chip" data-f="sf" aria-pressed="false">Sioux Falls</button><button class="chip" data-f="tc" aria-pressed="false">Twin Cities</button><button class="chip" data-f="online" aria-pressed="false">Online</button></div>
+<div class="provs">${provHtml}</div><a class="btn" href="${DIR_BASE}">Browse the directory</a></div></section>
+<section class="sec" style="background:#F5F5F5"><div class="wrap"><p class="k">Keep exploring</p><h2>More topics</h2><div class="tgrid">${others}</div><a class="btn" href="${BASE}">See all topics</a></div></section>
+<script>(function(){var b=document.querySelectorAll('.cause');b.forEach(function(x){x.addEventListener('click',function(){b.forEach(function(y){y.setAttribute('aria-pressed','false');document.getElementById(y.dataset.c).hidden=true;});x.setAttribute('aria-pressed','true');var p=document.getElementById(x.dataset.c);p.hidden=false;});});
+var c=document.querySelectorAll('.chip');c.forEach(function(x){x.addEventListener('click',function(){c.forEach(function(y){y.setAttribute('aria-pressed','false')});x.setAttribute('aria-pressed','true');var f=x.dataset.f;document.querySelectorAll('.prov').forEach(function(p){p.style.display=(f==='all'||(' '+p.dataset.m+' ').indexOf(' '+f+' ')>-1)?'':'none';});});});})();</script>`;
+  const url = `${BASE}/${slug}`;
+  const schema = { "@context": "https://schema.org", "@graph": [
+    { "@type": "CollectionPage", name: `${name} | Dialed In Health`, url: ORIGIN + url, about: name,
+      hasPart: rows.map((r) => ({ "@type": "PodcastEpisode", name: r.title, url: ORIGIN + r.page, episodeNumber: r.ep })) },
+    { "@type": "BreadcrumbList", itemListElement: [["Home", "/"], ["Topics", BASE], [name, url]].map((x, i) => ({ "@type": "ListItem", position: i + 1, name: x[0], item: ORIGIN + x[1] })) },
+  ] };
+  write(url, shell({ title: `${name} | Dialed In Health`, desc: `${name}: episodes from Dialed In Health, grouped by cause, plus providers who can help.`, canonical: url, schema, body }));
+}
+
+function countEps(name) { return new Set(tags.filter((r) => r.topic === name).map((r) => r.ep)).size; }
+
+function indexPage() {
+  const card = (t) => `<a class="tcard" href="${BASE}/${slugify(t)}"><b>${esc(t)}</b><span>${countEps(t)} episode${countEps(t) === 1 ? "" : "s"}</span></a>`;
+  const rest = TOPICS.map((t) => t[0]).filter((t) => !TOP8.includes(t)).sort();
+  const body = `<section class="hero"><div class="wrap"><div class="crumbs"><a href="/">Home</a> › Topics</div><h1>Browse by <b>topic</b></h1><p class="sub">Pick a topic. See every possible cause, the episodes and the providers.</p></div></section>
+<section class="sec"><div class="wrap"><p class="k">Most watched</p><h2>Popular topics</h2><div class="tgrid">${TOP8.map(card).join("")}</div></div></section>
+<section class="sec" style="background:#F5F5F5"><div class="wrap"><p class="k">Everything else</p><h2>All topics</h2><div class="tgrid">${rest.map(card).join("")}</div></div></section>`;
+  const schema = { "@context": "https://schema.org", "@type": "CollectionPage", name: "Topics | Dialed In Health", url: ORIGIN + BASE,
+    hasPart: TOPICS.map((t) => ({ "@type": "CollectionPage", name: t[0], url: `${ORIGIN}${BASE}/${slugify(t[0])}` })) };
+  write(BASE, shell({ title: "Browse by topic | Dialed In Health", desc: "Every Dialed In Health topic, with episodes and providers for each.", canonical: BASE, schema, body }));
+}
+
+fs.rmSync(OUT, { recursive: true, force: true });
+write(`${BASE}/style.css`, CSS);
+indexPage();
+TOPICS.forEach(([n, c]) => topicPage(n, c));
+fs.writeFileSync(path.join(OUT, "kv-manifest.json"), JSON.stringify({ generatedAt: new Date().toISOString(), keys: manifest }, null, 1));
+console.log(`Built ${manifest.length} keys into ${OUT} under ${BASE}`);
