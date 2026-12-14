@@ -200,7 +200,7 @@ function previewPages() {
   const PCSS = `<style>
 .hhero{position:relative;background:#000;color:#fff;min-height:560px;display:flex;align-items:flex-end;overflow:hidden}
 .hhero .ph{position:absolute;inset:0;background:url(${host}) center top/cover}.hhero .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.92) 78%)}
-@media(min-width:900px){.hhero .ph{left:45%}.hhero .ph:after{background:linear-gradient(90deg,#000 0%,rgba(0,0,0,0) 40%)}.hhero{align-items:center}}
+@media(min-width:900px){.hhero .ph{left:55%;background-position:center 30%}.hhero .ph:after{background:linear-gradient(90deg,#000 0%,rgba(0,0,0,0) 40%)}.hhero{align-items:center}}
 .hhero .wrap{position:relative;padding:40px 20px 34px}.hhero h1{font-size:40px;max-width:560px}
 .go{display:grid;gap:10px;margin-top:20px;max-width:520px}@media(min-width:600px){.go{grid-template-columns:repeat(3,1fr)}}
 .go a{display:block;background:#00BFB2;color:#000;text-decoration:none;font-weight:800;text-transform:uppercase;font-size:13px;letter-spacing:1px;padding:14px;border-radius:8px;text-align:center}.go a.o{background:transparent;color:#fff;border:1.5px solid #fff}
