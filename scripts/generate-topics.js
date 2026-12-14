@@ -128,7 +128,7 @@ function topicPage(name, cats) {
   rows.forEach((r) => { let c = causes.find((x) => x.name === r.cause); if (!c) causes.push((c = { name: r.cause, eps: [] })); c.eps.push(r); });
   causes.sort((a, b) => b.eps.length - a.eps.length);
   const allEps = []; const seenEp = new Set();
-  rows.slice().sort((a, b) => b.ep - a.ep).forEach((r) => { if (!seenEp.has(r.ep)) { seenEp.add(r.ep); allEps.push(r); } });
+  rows.slice().sort((a, b) => (b.ep - a.ep) || ((a.start == null ? 1e9 : a.start) - (b.start == null ? 1e9 : b.start))).forEach((r) => { if (!seenEp.has(r.ep)) { seenEp.add(r.ep); allEps.push(r); } });
   causes.unshift({ name: "All episodes", eps: allEps });
   const seen = new Set();
   const epSet = new Set(rows.map((r) => r.ep));
