@@ -199,7 +199,7 @@ function previewPages() {
   const host = "data:image/jpeg;base64," + fs.readFileSync(path.join(__dirname, "..", "assets", "dih-host.jpg")).toString("base64");
   const PCSS = `<style>
 .hhero{position:relative;background:#000;color:#fff;min-height:560px;display:flex;align-items:flex-end;overflow:hidden}
-.hhero .ph{position:absolute;inset:0;background:url(${host}) center 20%/cover}.hhero .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.92) 78%)}
+.hhero .ph{position:absolute;inset:0;background:url(${host}) center top/cover}.hhero .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.92) 78%)}
 @media(min-width:900px){.hhero .ph{left:45%}.hhero .ph:after{background:linear-gradient(90deg,#000 0%,rgba(0,0,0,0) 40%)}.hhero{align-items:center}}
 .hhero .wrap{position:relative;padding:40px 20px 34px}.hhero h1{font-size:40px;max-width:560px}
 .go{display:grid;gap:10px;margin-top:20px;max-width:520px}@media(min-width:600px){.go{grid-template-columns:repeat(3,1fr)}}
@@ -231,7 +231,7 @@ function previewPages() {
   const top = [32, 17, 6].map((n) => eps[n]).filter(Boolean);
   const chips = `<div class="tchips"><button data-f="all" aria-pressed="true">All</button>${TOPICS.map((t) => t[0]).filter((t) => countEps(t)).map((t) => `<button data-f="${slugify(t)}" aria-pressed="false">${esc(t)}</button>`).join("")}</div>`;
   const pod = `${PCSS}<section class="hero"><div class="wrap"><p class="k" style="color:#00BFB2">The podcast</p><h1>What you ask ChatGPT at midnight. <b>Answered by experts.</b></h1>${plats}
-<div class="feat"><div class="vgrid" style="grid-template-columns:1fr">${card(list[0]).replace('class="ec"', 'class="ec big"')}</div><div><p class="k">Newest · EP ${pad(list[0].ep)}</p><h3>${esc(list[0].title)}</h3><div class="go" style="margin-top:0"><a href="https://www.youtube.com/watch?v=${esc(list[0].vid)}" target="_blank" rel="noopener">Watch now</a></div></div></div></div></section>
+<div class="feat"><div class="vgrid" style="grid-template-columns:1fr">${card(list[0]).replace('class="ec"', 'class="ec big"').replace(/<div class="t">[\s\S]*?<\/div><\/a><a class="v-more"[^>]*>[^<]*<\/a>/, '</a>')}</div><div><p class="k">Newest · EP ${pad(list[0].ep)}</p><h3>${esc(list[0].title)}</h3><div class="go" style="margin-top:0"><a href="https://www.youtube.com/watch?v=${esc(list[0].vid)}" target="_blank" rel="noopener">Watch now</a></div></div></div></div></section>
 <section class="sec dark" style="padding-top:0"><div class="wrap"><p class="k" style="color:#00BFB2">Start here</p><h2>Top episodes</h2><div class="vgrid">${top.map(card).join("")}</div></div></section>
 <section class="sec light"><div class="wrap"><h2>All ${list.length} episodes</h2><input class="srch" type="search" placeholder="Search episodes">${chips}<div class="vgrid" id="all">${list.map(card).join("")}</div></div></section>${NL}
 <script>(function(){var q=document.querySelector('.srch'),f='all',b=document.querySelectorAll('.tchips button');function run(){var s=(q.value||'').toLowerCase();document.querySelectorAll('#all .ec').forEach(function(e){var ok=(f==='all'||(' '+e.dataset.t+' ').indexOf(' '+f+' ')>-1)&&(!s||e.dataset.s.indexOf(s)>-1);e.style.display=ok?'':'none';});}
