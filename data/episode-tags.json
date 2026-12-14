@@ -31,15 +31,6 @@
   "vid": "JCfdU-lgM7c",
   "title": "Can HBOT Heal Herniated Discs, Anxiety & Addiction?",
   "page": "/podcast/episode-01-midwest-hyperbarics",
-  "topic": "Mental health and anxiety",
-  "cause": "Anxiety and depression",
-  "start": 206
- },
- {
-  "ep": 1,
-  "vid": "JCfdU-lgM7c",
-  "title": "Can HBOT Heal Herniated Discs, Anxiety & Addiction?",
-  "page": "/podcast/episode-01-midwest-hyperbarics",
   "topic": "Pain, injury and recovery",
   "cause": "Back and neck",
   "start": 1152
@@ -131,26 +122,8 @@
   "title": "Peptide Therapy Explained by an NP",
   "page": "/podcast/episode-04-peptide-therapy",
   "topic": "Hormones and menopause",
-  "cause": "Thyroid",
-  "start": 290
- },
- {
-  "ep": 4,
-  "vid": "PP_qCwy2Huk",
-  "title": "Peptide Therapy Explained by an NP",
-  "page": "/podcast/episode-04-peptide-therapy",
-  "topic": "Hormones and menopause",
   "cause": "Hormone testing",
-  "start": 690
- },
- {
-  "ep": 4,
-  "vid": "PP_qCwy2Huk",
-  "title": "Peptide Therapy Explained by an NP",
-  "page": "/podcast/episode-04-peptide-therapy",
-  "topic": "Hormones and menopause",
-  "cause": "Hormones and weight",
-  "start": 1549
+  "start": 1185
  },
  {
   "ep": 4,
@@ -239,15 +212,6 @@
   "title": "The Missing Hormone Most Women Never Get Tested For",
   "page": "/podcast/episode-05-hormones-hrt",
   "topic": "Hormones and menopause",
-  "cause": "Cortisol and stress",
-  "start": 1073
- },
- {
-  "ep": 5,
-  "vid": "FTyqFRYGyt8",
-  "title": "The Missing Hormone Most Women Never Get Tested For",
-  "page": "/podcast/episode-05-hormones-hrt",
-  "topic": "Hormones and menopause",
   "cause": "Thyroid",
   "start": 123
  },
@@ -284,26 +248,8 @@
   "title": "Is Cortisol Making You Gain Weight?",
   "page": "/podcast/episode-06-cortisol-stress",
   "topic": "Hormones and menopause",
-  "cause": "Testosterone",
-  "start": 2550
- },
- {
-  "ep": 6,
-  "vid": "oxEGiZ-ivFU",
-  "title": "Is Cortisol Making You Gain Weight?",
-  "page": "/podcast/episode-06-cortisol-stress",
-  "topic": "Hormones and menopause",
   "cause": "Perimenopause and menopause",
   "start": 1667
- },
- {
-  "ep": 6,
-  "vid": "oxEGiZ-ivFU",
-  "title": "Is Cortisol Making You Gain Weight?",
-  "page": "/podcast/episode-06-cortisol-stress",
-  "topic": "Hormones and menopause",
-  "cause": "Estrogen and progesterone",
-  "start": 2550
  },
  {
   "ep": 6,
@@ -405,15 +351,6 @@
   "start": 863
  },
  {
-  "ep": 7,
-  "vid": "WffbgP76HYY",
-  "title": "Is Tap Water Actually Safe?",
-  "page": "/podcast/episode-07-kinetico",
-  "topic": "Water, toxins and home",
-  "cause": "Detox",
-  "start": 1026
- },
- {
   "ep": 8,
   "vid": "HnoicWaCAoQ",
   "title": "Your Body Keeps the Score: How to Heal Your Nervous System",
@@ -509,15 +446,6 @@
   "title": "Your Couch, Perfume, and Makeup Are Sabotaging Your Hormones",
   "page": "/podcast/episode-10-radiant-hormones",
   "topic": "Hormones and menopause",
-  "cause": "Hormone testing",
-  "start": 940
- },
- {
-  "ep": 10,
-  "vid": "OVpgXncV8CE",
-  "title": "Your Couch, Perfume, and Makeup Are Sabotaging Your Hormones",
-  "page": "/podcast/episode-10-radiant-hormones",
-  "topic": "Hormones and menopause",
   "cause": "Toxins and hormones",
   "start": 85
  },
@@ -563,26 +491,8 @@
   "title": "Your Couch, Perfume, and Makeup Are Sabotaging Your Hormones",
   "page": "/podcast/episode-10-radiant-hormones",
   "topic": "Women's health",
-  "cause": "Hormone testing",
-  "start": 940
- },
- {
-  "ep": 10,
-  "vid": "OVpgXncV8CE",
-  "title": "Your Couch, Perfume, and Makeup Are Sabotaging Your Hormones",
-  "page": "/podcast/episode-10-radiant-hormones",
-  "topic": "Women's health",
   "cause": "PCOS and fertility",
   "start": 328
- },
- {
-  "ep": 10,
-  "vid": "OVpgXncV8CE",
-  "title": "Your Couch, Perfume, and Makeup Are Sabotaging Your Hormones",
-  "page": "/podcast/episode-10-radiant-hormones",
-  "topic": "Women's health",
-  "cause": "Eating enough",
-  "start": 627
  },
  {
   "ep": 11,
@@ -601,15 +511,6 @@
   "topic": "Mental health and anxiety",
   "cause": "Therapy options",
   "start": 105
- },
- {
-  "ep": 11,
-  "vid": "fIv7QeFaWEQ",
-  "title": "Is ChatGPT Actually Therapy?",
-  "page": "/podcast/episode-11-paula-lain-counseling",
-  "topic": "Mental health and anxiety",
-  "cause": "Trauma",
-  "start": 1165
  },
  {
   "ep": 11,
@@ -664,15 +565,6 @@
   "topic": "Fitness and strength",
   "cause": "Strength training",
   "start": 72
- },
- {
-  "ep": 13,
-  "vid": "7xtdhSlX8Xo",
-  "title": "Men's Nutrition Playbook for Midlife",
-  "page": "/podcast/episode-13-origin-nutrition",
-  "topic": "Hormones and menopause",
-  "cause": "Hormone testing",
-  "start": 1109
  },
  {
   "ep": 13,
@@ -1022,15 +914,6 @@
   "title": "Reverse Peripheral Neuropathy: 6 Things Your Nerves Need",
   "page": "/podcast/episode-17-stenzel-chiropractic",
   "topic": "Nutrition and supplements",
-  "cause": "Fiber and gut",
-  "start": 2293
- },
- {
-  "ep": 17,
-  "vid": "bp_z8qcFV6M",
-  "title": "Reverse Peripheral Neuropathy: 6 Things Your Nerves Need",
-  "page": "/podcast/episode-17-stenzel-chiropractic",
-  "topic": "Nutrition and supplements",
   "cause": "Supplements",
   "start": 2000
  },
@@ -1123,15 +1006,6 @@
   "topic": "Nutrition and supplements",
   "cause": "Supplements",
   "start": 94
- },
- {
-  "ep": 19,
-  "vid": "TgCB9fAatbY",
-  "title": "55 Years in Supplements: The 5 We Take Daily",
-  "page": "/podcast/episode-19-wayne-marys-supplements",
-  "topic": "Nutrition and supplements",
-  "cause": "B vitamins and MTHFR",
-  "start": 1437
  },
  {
   "ep": 19,
@@ -1580,15 +1454,6 @@
   "title": "Metabolic Health After 40: The 5 Numbers That Matter",
   "page": "/podcast/episode-27-metabolic-health",
   "topic": "Nutrition and supplements",
-  "cause": "Supplements",
-  "start": 1337
- },
- {
-  "ep": 27,
-  "vid": "oVq3QjT-ZKY",
-  "title": "Metabolic Health After 40: The 5 Numbers That Matter",
-  "page": "/podcast/episode-27-metabolic-health",
-  "topic": "Nutrition and supplements",
   "cause": "Sugar and processed food",
   "start": 1163
  },
@@ -1670,15 +1535,6 @@
   "title": "Nurse Tattoo Artist: Nipple Tattoo After Mastectomy",
   "page": "/podcast/episode-29-areola-tattoo",
   "topic": "Cancer support",
-  "cause": "During chemo",
-  "start": 1445
- },
- {
-  "ep": 29,
-  "vid": "dCItXNfc2VI",
-  "title": "Nurse Tattoo Artist: Nipple Tattoo After Mastectomy",
-  "page": "/podcast/episode-29-areola-tattoo",
-  "topic": "Cancer support",
   "cause": "After breast cancer",
   "start": 1381
  },
@@ -1690,15 +1546,6 @@
   "topic": "Skin and aesthetics",
   "cause": "Tattoo and reconstruction",
   "start": 1381
- },
- {
-  "ep": 29,
-  "vid": "dCItXNfc2VI",
-  "title": "Nurse Tattoo Artist: Nipple Tattoo After Mastectomy",
-  "page": "/podcast/episode-29-areola-tattoo",
-  "topic": "Women's health",
-  "cause": "Hormone testing",
-  "start": 1663
  },
  {
   "ep": 29,
@@ -1859,15 +1706,6 @@
   "title": "MTHFR: Your Methylated B Vitamin Could Be Making You Worse",
   "page": "/podcast/episode-35-mthfr-methylation",
   "topic": "Nutrition and supplements",
-  "cause": "Fiber and gut",
-  "start": 1759
- },
- {
-  "ep": 35,
-  "vid": "4HTjZjSzLbU",
-  "title": "MTHFR: Your Methylated B Vitamin Could Be Making You Worse",
-  "page": "/podcast/episode-35-mthfr-methylation",
-  "topic": "Nutrition and supplements",
   "cause": "Supplements",
   "start": 1501
  },
@@ -1915,15 +1753,6 @@
   "topic": "Fitness and strength",
   "cause": "Motivation",
   "start": 2094
- },
- {
-  "ep": 36,
-  "vid": "9bkNjH61hRY",
-  "title": "The Most Common Pelvic Floor Fix Is Making It Worse",
-  "page": "/podcast/episode-36-well-balanced-pt",
-  "topic": "Fitness and strength",
-  "cause": "Mobility",
-  "start": 1384
  },
  {
   "ep": 36,
@@ -2075,15 +1904,6 @@
   "title": "Not Eating Enough? Why So Many Women Need More Food",
   "page": "/podcast/episode-38-high-protein-foods",
   "topic": "Nutrition and supplements",
-  "cause": "Supplements",
-  "start": 269
- },
- {
-  "ep": 38,
-  "vid": "KCGZgL0jDSI",
-  "title": "Not Eating Enough? Why So Many Women Need More Food",
-  "page": "/podcast/episode-38-high-protein-foods",
-  "topic": "Nutrition and supplements",
   "cause": "Sugar and processed food",
   "start": 2622
  },
@@ -2185,15 +2005,6 @@
   "topic": "Babies and kids",
   "cause": "Tantrums and sensory",
   "start": 79
- },
- {
-  "ep": 41,
-  "vid": "E08O9wKDdTA",
-  "title": "Healing With Horses: What a Horse Sees in You",
-  "page": "/podcast/episode-41-healing-with-horses",
-  "topic": "Mental health and anxiety",
-  "cause": "Anxiety and depression",
-  "start": 228
  },
  {
   "ep": 41,
@@ -2320,15 +2131,6 @@
   "topic": "Longevity and aging well",
   "cause": "Lymph and circulation",
   "start": 59
- },
- {
-  "ep": 44,
-  "vid": "6j9c_aHWMwk",
-  "title": "What Is the Lymphatic System? How to Get It Moving at Home",
-  "page": "/podcast/episode-44-lymphatic-system",
-  "topic": "Longevity and aging well",
-  "cause": "Bone health",
-  "start": 1060
  },
  {
   "ep": 44,
@@ -2518,15 +2320,6 @@
   "topic": "Pain, injury and recovery",
   "cause": "Back and neck",
   "start": 119
- },
- {
-  "ep": 47,
-  "vid": "6sctfG63x2c",
-  "title": "What Is Fascia? An OT on What TikTok Gets Right and Wrong",
-  "page": "/podcast/episode-47-myofascial-release",
-  "topic": "Pain, injury and recovery",
-  "cause": "Dry needling and PT",
-  "start": 719
  },
  {
   "ep": 47,
