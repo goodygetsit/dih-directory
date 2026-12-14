@@ -20,7 +20,8 @@ jobs:
           node-version: "20"
       - name: Build topic pages (staging path)
         env:
-          DIH_TOPICS_BASE: /directory/topics
+          DIH_TOPICS_BASE: /stage-directory/topics
+          DIH_DIRECTORY_BASE: /stage-directory
           DIH_STATIC_OUT: dist-topics
         run: node scripts/generate-topics.js
       - name: Dry run
