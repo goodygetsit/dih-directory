@@ -1,0 +1,37 @@
+name: Site Backup
+on:
+  push:
+    branches: ['site-backup-*']
+    paths: ['.github/workflows/site-backup.yml']
+permissions:
+  contents: write
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Save every page on dialedin.health as it is today
+        run: |
+          set -e
+          mkdir -p backup/pages
+          curl -sL https://www.dialedin.health/sitemap.xml -o backup/sitemap.xml
+          # include nested sitemaps
+          urls=$(grep -o '<loc>[^<]*' backup/sitemap.xml | sed 's/<loc>//')
+          for s in $(echo "$urls" | grep '\.xml$'); do curl -sL "$s" >> backup/sitemap-all.xml; done
+          all=$( (echo "$urls"; grep -o '<loc>[^<]*' backup/sitemap-all.xml 2>/dev/null | sed 's/<loc>//') | grep -v '\.xml$' | sort -u)
+          echo "https://www.dialedin.health/" > backup/url-list.txt; echo "$all" >> backup/url-list.txt
+          for u in $(sort -u backup/url-list.txt); do
+            p=$(echo "$u" | sed 's#https\?://[^/]*/##; s#/$##'); [ -z "$p" ] && p=home
+            mkdir -p "backup/pages/$(dirname "$p")"
+            curl -sL "$u" -o "backup/pages/$p.html" || true
+          done
+          echo "Saved $(find backup/pages -name '*.html' | wc -l) pages on $(TZ=America/Chicago date)" | tee backup/README.txt
+      - name: Commit snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add backup && git commit -m "Snapshot of dialedin.health before topic pages go live" && git push
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dialedin-health-site-backup
+          path: backup
