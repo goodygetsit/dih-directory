@@ -103,19 +103,19 @@ h2{font-size:24px;font-weight:800;text-transform:uppercase;margin:0 0 14px}.sec{
 .v .ts{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.8);color:#fff;font-size:12px;font-weight:700;padding:3px 7px;border-radius:4px}
 .v .t{font-weight:700;font-size:15px;line-height:1.3;margin-top:10px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .v-more{display:inline-block;font-size:12px;color:#00BFB2;text-decoration:none;margin-top:4px;font-weight:700}
-.hero{position:relative;overflow:hidden}.hero .bg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.28;filter:grayscale(.3)}.hero .bg:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.2),#000 92%)}.hero .wrap{position:relative}
+.hero{position:relative;overflow:hidden}.hero .bg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.18;filter:blur(6px) grayscale(.4);transform:scale(1.1)}.hero .bg:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.2),#000 92%)}.hero .wrap{position:relative}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}.chip{border:1px solid #111;background:#fff;border-radius:20px;padding:7px 14px;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
 .chip[aria-pressed=true]{background:#111;color:#fff}
 .provs{display:grid;grid-template-columns:1fr;gap:10px}@media(min-width:760px){.provs{grid-template-columns:repeat(3,1fr)}}
 .prov{display:block;border:1px solid #E0E0E0;border-radius:8px;padding:14px;text-decoration:none;background:#F5F5F5}
 .provs.short .prov.x{display:none!important}.prov b{display:block;font-size:14px;margin-bottom:4px}.prov span{display:block;font-size:12px;color:#333}.prov i{font-style:normal;font-size:11px;font-weight:800;color:#00A79C;text-transform:uppercase}
 .btn{display:block;text-align:center;border:2px solid #111;border-radius:6px;padding:13px;font-weight:800;text-transform:uppercase;font-size:13px;letter-spacing:1px;text-decoration:none;margin-top:14px}
-.tgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}@media(min-width:760px){.tgrid{grid-template-columns:repeat(4,1fr)}}
-.tcard{position:relative;display:block;aspect-ratio:4/5;border-radius:10px;overflow:hidden;text-decoration:none;background:#111}
-.tcard img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .3s}.tcard:hover img{transform:scale(1.05)}
-.tcard:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(0,0,0,.9))}
-.tcard b{position:absolute;left:12px;right:12px;bottom:28px;z-index:1;color:#fff;font-size:16px;font-weight:800;line-height:1.15}
-.tcard span{position:absolute;left:12px;bottom:10px;z-index:1;color:#00BFB2;font-size:12px;font-weight:700}
+.tgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px 12px}@media(min-width:760px){.tgrid{grid-template-columns:repeat(4,1fr)}}
+.tcard{display:block;text-decoration:none;color:#111}
+.tcard .im{aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#111}
+.tcard img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}.tcard:hover img{transform:scale(1.05)}
+.tcard b{display:block;font-size:15px;font-weight:800;line-height:1.2;margin-top:8px}
+.tcard span{display:block;font-size:12px;font-weight:700;color:#00A79C;margin-top:2px}
 .foot{background:#000;color:#fff;font-size:12px;padding:22px 0}.foot p{margin:4px 0}
 .empty{font-size:14px}`;
 
@@ -143,7 +143,7 @@ function topicPage(name, cats) {
   const seen = new Set();
   const epSet = new Set(rows.map((r) => r.ep));
   const provs = providers.filter((p) => cats.includes(p.category_slug) || guestEps(p).some((e) => epSet.has(e))).filter((p) => (seen.has(p.slug) ? false : seen.add(p.slug))).sort((a, b) => rank(b, epSet) - rank(a, epSet)).slice(0, 60);
-  const epHtml = (r) => `<div><a class="v" href="https://www.youtube.com/watch?v=${esc(r.vid)}${r.start != null ? `&amp;t=${r.start}s` : ""}" target="_blank" rel="noopener"><div class="im"><img src="${thumb(r.vid)}" alt="" loading="lazy"><div class="pl"><i></i></div><span class="tag">EP ${String(r.ep).padStart(2, "0")}</span>${r.start != null ? `<span class="ts">▶ ${mmss(r.start)}</span>` : ""}</div><div class="t">${esc(r.title)}</div></a><a class="v-more" href="${esc(r.page)}">Show notes →</a></div>`;
+  const epHtml = (r) => `<div><a class="v" href="https://www.youtube.com/watch?v=${esc(r.vid)}${r.start != null ? `&amp;t=${r.start}s` : ""}" target="_blank" rel="noopener"><div class="im">${img(r.vid)}<div class="pl"><i></i></div><span class="tag">EP ${String(r.ep).padStart(2, "0")}</span>${r.start != null ? `<span class="ts">▶ ${mmss(r.start)}</span>` : ""}</div><div class="t">${esc(r.title)}</div></a><a class="v-more" href="${esc(r.page)}">Show notes →</a></div>`;
   const panels = causes.map((c, i) => `<div class="panel" id="c${i}" ${i ? "hidden" : ""}><div class="vgrid">${c.eps.map(epHtml).join("")}</div></div>`).join("");
   const causeBtns = causes.map((c, i) => `<button class="cause" type="button" data-c="c${i}" aria-pressed="${i ? "false" : "true"}">${esc(c.name)}<span>${c.eps.length}</span></button>`).join("");
   const provHtml = provs.length
@@ -170,9 +170,12 @@ var m=document.querySelector('.more');if(m)m.addEventListener('click',function()
   write(url, shell({ title: `${name} | Dialed In Health`, desc: `${name}: episodes from Dialed In Health, grouped by cause, plus providers who can help.`, canonical: url, schema, body }));
 }
 
-function thumb(vid) { return `https://i.ytimg.com/vi/${vid}/hqdefault.jpg`; }
-function topicThumb(name) { const r = tags.filter((x) => x.topic === name && x.vid).sort((a, b) => b.ep - a.ep)[0]; return r ? thumb(r.vid) : ""; }
-function tcard(t) { const n = countEps(t); const im = topicThumb(t); return `<a class="tcard" href="${BASE}/${slugify(t)}">${im ? `<img src="${im}" alt="" loading="lazy">` : ""}<b>${esc(t)}</b><span>${n} episode${n === 1 ? "" : "s"}</span></a>`; }
+function thumb(vid) { return `https://i.ytimg.com/vi/${vid}/mqdefault.jpg`; }
+function big(vid) { return `https://i.ytimg.com/vi/${vid}/maxresdefault.jpg`; }
+function img(vid) { return `<img src="${big(vid)}" onerror="this.onerror=null;this.src='${thumb(vid)}'" alt="" loading="lazy">`; }
+const TVID = {}; { const used = new Set(); TOPICS.forEach(([n]) => { const c = [...new Set(tags.filter((x) => x.topic === n && x.vid).sort((a, b) => b.ep - a.ep).map((x) => x.vid))]; const v = c.find((x) => !used.has(x)) || c[0]; if (v) { used.add(v); TVID[n] = v; } }); }
+function topicThumb(name) { return TVID[name] ? big(TVID[name]) : ""; }
+function tcard(t) { const n = countEps(t); const im = topicThumb(t); return `<a class="tcard" href="${BASE}/${slugify(t)}"><div class="im">${TVID[t] ? img(TVID[t]) : ""}</div><b>${esc(t)}</b><span>${n} episode${n === 1 ? "" : "s"}</span></a>`; }
 function countEps(name) { return new Set(tags.filter((r) => r.topic === name).map((r) => r.ep)).size; }
 
 function indexPage() {
