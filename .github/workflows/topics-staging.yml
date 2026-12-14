@@ -21,6 +21,7 @@ jobs:
       - name: Build topic pages (staging path)
         env:
           DIH_TOPICS_BASE: /stage-directory/topics
+          DIH_PREVIEW_PAGES: "true"
           DIH_DIRECTORY_BASE: /stage-directory
           DIH_STATIC_OUT: dist-topics
         run: node scripts/generate-topics.js

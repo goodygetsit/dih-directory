@@ -189,9 +189,60 @@ function indexPage() {
   write(BASE, shell({ title: "Browse by topic | Dialed In Health", desc: "Every Dialed In Health topic, with episodes and providers for each.", canonical: BASE, schema, body }));
 }
 
+
+// ---------- Preview pages (staging only): new homepage + podcast page ----------
+function previewPages() {
+  const eps = {}; tags.forEach((r) => { if (!eps[r.ep]) eps[r.ep] = { ep: r.ep, vid: r.vid, title: r.title, page: r.page, topics: new Set() }; eps[r.ep].topics.add(r.topic); });
+  const list = Object.values(eps).sort((a, b) => b.ep - a.ep);
+  const pad = (n) => String(n).padStart(2, "0");
+  const card = (e) => `<div class="ec" data-t="${esc([...e.topics].map(slugify).join(" "))}" data-s="${esc(e.title.toLowerCase())}"><a class="v" href="https://www.youtube.com/watch?v=${esc(e.vid)}" target="_blank" rel="noopener"><div class="im">${img(e.vid)}<div class="pl"><i></i></div><span class="tag">EP ${pad(e.ep)}</span></div><div class="t">${esc(e.title)}</div></a><a class="v-more" href="${esc(e.page)}">Show notes →</a></div>`;
+  const host = "data:image/jpeg;base64," + fs.readFileSync(path.join(__dirname, "..", "assets", "dih-host.jpg")).toString("base64");
+  const PCSS = `<style>
+.hhero{position:relative;background:#000;color:#fff;min-height:560px;display:flex;align-items:flex-end;overflow:hidden}
+.hhero .ph{position:absolute;inset:0;background:url(${host}) center 20%/cover}.hhero .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 30%,rgba(0,0,0,.92) 78%)}
+@media(min-width:900px){.hhero .ph{left:45%}.hhero .ph:after{background:linear-gradient(90deg,#000 0%,rgba(0,0,0,0) 40%)}.hhero{align-items:center}}
+.hhero .wrap{position:relative;padding:40px 20px 34px}.hhero h1{font-size:40px;max-width:560px}
+.go{display:grid;gap:10px;margin-top:20px;max-width:520px}@media(min-width:600px){.go{grid-template-columns:repeat(3,1fr)}}
+.go a{display:block;background:#00BFB2;color:#000;text-decoration:none;font-weight:800;text-transform:uppercase;font-size:13px;letter-spacing:1px;padding:14px;border-radius:8px;text-align:center}.go a.o{background:transparent;color:#fff;border:1.5px solid #fff}
+.plats{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.plats a{border:1.5px solid #fff;color:#fff;text-decoration:none;border-radius:999px;padding:9px 16px;font-weight:700;font-size:13px}
+.feat{display:grid;gap:18px;margin-top:22px}@media(min-width:800px){.feat{grid-template-columns:1.4fr 1fr;align-items:center}}
+.feat .k{color:#00BFB2}.feat h3{font-size:24px;margin:4px 0 14px;line-height:1.2}
+.dark{background:#000;color:#fff}.dark .v-more{color:#00BFB2}
+.srch{width:100%;font:inherit;font-size:16px;padding:14px 16px;border:2px solid #111;border-radius:8px;margin-bottom:12px}
+.tchips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;margin-bottom:18px}.tchips button{flex:0 0 auto;border:1.5px solid #111;background:#fff;border-radius:999px;padding:8px 14px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;white-space:nowrap}.tchips button[aria-pressed=true]{background:#111;color:#fff}
+.light .v{color:#111}.light .v-more{color:#00A79C}
+.hostb{display:flex;gap:18px;align-items:center}.hostb img{width:96px;height:96px;border-radius:50%;object-fit:cover;object-position:center 20%}
+.nl{background:#00BFB2;color:#000;text-align:center}.nl a{display:inline-block;background:#000;color:#fff;text-decoration:none;font-weight:800;text-transform:uppercase;letter-spacing:1px;font-size:13px;padding:14px 28px;border-radius:8px;margin-top:6px}
+</style>`;
+  const PLATS = [["YouTube", "https://www.youtube.com/@dialedinhealth"], ["Spotify", "https://open.spotify.com/show/2AIQu4k8DINEq06vl3LITn"], ["Apple Podcasts", "https://podcasts.apple.com/us/podcast/dialed-in-health/id1885383990"], ["iHeartRadio", "https://www.iheart.com/podcast/263-dialed-in-health-326899524"]];
+  const plats = `<div class="plats">${PLATS.map(([n, u]) => `<a href="${u}" target="_blank" rel="noopener">${n}</a>`).join("")}</div>`;
+  const NL = `<section class="sec nl"><div class="wrap"><h2>Get the newsletter</h2><a href="https://dialedinhealth.kit.com/bc70e0bc47">Subscribe free</a></div></section>`;
+  const guests = providers.filter((p) => guestEps(p).length).filter((p, i, a) => a.findIndex((q) => q.slug === p.slug) === i).slice(0, 6);
+  const provHtml = guests.map((p) => `<a class="prov" href="${esc(providerUrl(p))}"><i>Podcast guest</i><b>${esc(p.name)}</b><span>${esc(marketLabel(p))}</span></a>`).join("");
+  const latest = list.slice(0, 3);
+  const home = `${PCSS}<section class="hhero"><div class="ph"></div><div class="wrap"><p class="k" style="color:#00BFB2">Let's get dialed in</p><h1>What you ask ChatGPT at midnight. <b>Answered by experts.</b></h1>
+<div class="go"><a href="${BASE}">Topics</a><a class="o" href="/podcast">Podcast</a><a class="o" href="${DIR_BASE}">Directory</a></div></div></section>
+<section class="sec"><div class="wrap"><p class="k">Browse by topic</p><h2>Popular topics</h2><div class="tgrid">${TOP8.map(tcard).join("")}</div><a class="btn" href="${BASE}">See all topics</a></div></section>
+<section class="sec dark"><div class="wrap"><p class="k" style="color:#00BFB2">The podcast</p><h2>Latest episodes</h2><div class="vgrid">${latest.map(card).join("")}</div><a class="btn" style="border-color:#fff;color:#fff" href="/podcast">See all ${list.length} episodes</a></div></section>
+<section class="sec"><div class="wrap"><p class="k">The directory</p><h2>Find help near you</h2><div class="provs">${provHtml}</div><a class="btn" href="${DIR_BASE}">Browse the directory</a></div></section>
+<section class="sec" style="background:#F5F5F5"><div class="wrap hostb"><img src="${host}" alt="Melissa Goodwin"><div><p class="k">Meet the host</p><h2 style="margin:0 0 6px">Melissa Goodwin</h2><p style="margin:0">Chemist. 15+ years leading innovation in health and wellness. 140+ launches. 10K+ ideas analyzed. Bush Foundation Fellow.</p></div></div></section>${NL}`;
+  write(`${DIR_BASE}/home-preview`, shell({ title: "Dialed In Health", desc: "Health and wellness questions, answered by experts.", canonical: "/", schema: { "@context": "https://schema.org", "@type": "WebSite", name: "Dialed In Health", url: ORIGIN }, body: home }));
+
+  const top = [32, 17, 6].map((n) => eps[n]).filter(Boolean);
+  const chips = `<div class="tchips"><button data-f="all" aria-pressed="true">All</button>${TOPICS.map((t) => t[0]).filter((t) => countEps(t)).map((t) => `<button data-f="${slugify(t)}" aria-pressed="false">${esc(t)}</button>`).join("")}</div>`;
+  const pod = `${PCSS}<section class="hero"><div class="wrap"><p class="k" style="color:#00BFB2">The podcast</p><h1>What you ask ChatGPT at midnight. <b>Answered by experts.</b></h1>${plats}
+<div class="feat"><div class="vgrid" style="grid-template-columns:1fr">${card(list[0]).replace('class="ec"', 'class="ec big"')}</div><div><p class="k">Newest · EP ${pad(list[0].ep)}</p><h3>${esc(list[0].title)}</h3><div class="go" style="margin-top:0"><a href="https://www.youtube.com/watch?v=${esc(list[0].vid)}" target="_blank" rel="noopener">Watch now</a></div></div></div></div></section>
+<section class="sec dark" style="padding-top:0"><div class="wrap"><p class="k" style="color:#00BFB2">Start here</p><h2>Top episodes</h2><div class="vgrid">${top.map(card).join("")}</div></div></section>
+<section class="sec light"><div class="wrap"><h2>All ${list.length} episodes</h2><input class="srch" type="search" placeholder="Search episodes">${chips}<div class="vgrid" id="all">${list.map(card).join("")}</div></div></section>${NL}
+<script>(function(){var q=document.querySelector('.srch'),f='all',b=document.querySelectorAll('.tchips button');function run(){var s=(q.value||'').toLowerCase();document.querySelectorAll('#all .ec').forEach(function(e){var ok=(f==='all'||(' '+e.dataset.t+' ').indexOf(' '+f+' ')>-1)&&(!s||e.dataset.s.indexOf(s)>-1);e.style.display=ok?'':'none';});}
+q.addEventListener('input',run);b.forEach(function(x){x.addEventListener('click',function(){b.forEach(function(y){y.setAttribute('aria-pressed','false')});x.setAttribute('aria-pressed','true');f=x.dataset.f;run();});});})();</script>`;
+  write(`${DIR_BASE}/podcast-preview`, shell({ title: "The Podcast | Dialed In Health", desc: "Every Dialed In Health episode.", canonical: "/podcast", schema: { "@context": "https://schema.org", "@type": "PodcastSeries", name: "Dialed In Health", url: ORIGIN + "/podcast" }, body: pod }));
+}
+
 fs.rmSync(OUT, { recursive: true, force: true });
 write(`${BASE}/style.css`, CSS);
 indexPage();
 TOPICS.forEach(([n, c]) => topicPage(n, c));
+if (process.env.DIH_PREVIEW_PAGES === "true") previewPages();
 fs.writeFileSync(path.join(OUT, "kv-manifest.json"), JSON.stringify({ generatedAt: new Date().toISOString(), keys: manifest }, null, 1));
 console.log(`Built ${manifest.length} keys into ${OUT} under ${BASE}`);
