@@ -68,6 +68,8 @@ async function main() {
 async function pruneStaleDirectoryKeys(currentKeys) {
   const stale = [];
   for await (const key of listKeys("/directory/")) {
+    // topic pages are published by their own workflow; never prune them here
+    if (key.startsWith("/directory/topics")) continue;
     if (!currentKeys.has(key)) stale.push(key);
   }
   for (const key of stale) {

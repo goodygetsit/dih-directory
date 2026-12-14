@@ -1,0 +1,38 @@
+name: Topic Pages (live)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/episode-tags.json'
+      - 'scripts/generate-topics.js'
+      - 'providers.json'
+      - '.github/workflows/topics-prod.yml'
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Build topic pages
+        env:
+          DIH_SITE_ORIGIN: https://www.dialedin.health
+          DIH_TOPICS_BASE: /directory/topics
+          DIH_DIRECTORY_BASE: /directory
+          DIH_STATIC_OUT: dist-topics
+        run: node scripts/generate-topics.js
+      - name: Dry run
+        env:
+          DIH_STATIC_OUT: dist-topics
+        run: node scripts/upload-kv.js --dry-run
+      - name: Upload to live site (no prune)
+        env:
+          DIH_STATIC_OUT: dist-topics
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_KV_NAMESPACE_ID: ${{ secrets.DIH_PROD_KV_NAMESPACE_ID }}
+        run: node scripts/upload-kv.js
