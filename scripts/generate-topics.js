@@ -87,25 +87,35 @@ h1{font-weight:800;text-transform:uppercase;font-size:34px;line-height:1.05;marg
 .sub{font-size:16px;font-weight:500;margin:0}
 .k{font-size:12px;font-weight:800;letter-spacing:2px;color:#00A79C;text-transform:uppercase;margin:0 0 6px}
 h2{font-size:24px;font-weight:800;text-transform:uppercase;margin:0 0 14px}.sec{padding:30px 0}
-.causes{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}@media(min-width:760px){.causes{grid-template-columns:repeat(3,1fr)}}
-.cause{background:#1A1A1A;color:#fff;border:1px solid #444;border-radius:8px;padding:14px;text-align:left;cursor:pointer;font:inherit}
-.cause b{display:block;font-size:15px;font-weight:800}.cause span{font-size:12px;opacity:.85}
-.cause[aria-pressed=true]{border:2px solid #00BFB2;background:#0d2b29}
-.panel{margin-top:14px;background:#fff;color:#111;border-radius:8px;padding:16px;border:2px solid #00BFB2}
-.panel h3{margin:0 0 10px;font-size:16px;text-transform:uppercase}
-.ep{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-top:1px solid #E5E5E5}.ep:first-of-type{border-top:0}
-.ep .n{background:#000;color:#00BFB2;font-weight:800;font-size:12px;border-radius:6px;padding:8px 6px;min-width:46px;text-align:center}
-.ep .t{font-weight:800;font-size:14px;margin-bottom:6px}.ep .a a{display:inline-block;font-size:12px;font-weight:700;border:1px solid #111;border-radius:6px;padding:6px 10px;text-decoration:none;margin:0 6px 6px 0}
-.ep .a a.w{background:#00BFB2;border-color:#00BFB2;color:#000}
+.causes{display:flex;gap:8px;overflow-x:auto;padding:4px 0 6px;scrollbar-width:none}.causes::-webkit-scrollbar{display:none}
+.cause{flex:0 0 auto;background:transparent;color:#fff;border:1.5px solid #555;border-radius:999px;padding:9px 16px;cursor:pointer;font:inherit;font-size:14px;font-weight:700;white-space:nowrap}
+.cause span{opacity:.6;margin-left:6px;font-weight:500}
+.cause[aria-pressed=true]{background:#00BFB2;border-color:#00BFB2;color:#000}.cause[aria-pressed=true] span{opacity:.8}
+.panel{margin-top:18px}
+.vgrid{display:grid;grid-template-columns:1fr;gap:18px}@media(min-width:600px){.vgrid{grid-template-columns:repeat(2,1fr)}}@media(min-width:900px){.vgrid{grid-template-columns:repeat(3,1fr)}}
+.v{display:block;text-decoration:none;color:#fff}
+.v .im{position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#222}
+.v img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}.v:hover img{transform:scale(1.04)}
+.v .pl{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.v .pl i{width:54px;height:54px;border-radius:50%;background:rgba(0,0,0,.55);border:2px solid #fff;display:flex;align-items:center;justify-content:center}
+.v .pl i:after{content:"";border-left:16px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px}
+.v .tag{position:absolute;left:8px;top:8px;background:#000;color:#00BFB2;font-size:11px;font-weight:800;padding:4px 7px;border-radius:4px}
+.v .ts{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.8);color:#fff;font-size:12px;font-weight:700;padding:3px 7px;border-radius:4px}
+.v .t{font-weight:700;font-size:15px;line-height:1.3;margin-top:10px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.v-more{display:inline-block;font-size:12px;color:#00BFB2;text-decoration:none;margin-top:4px;font-weight:700}
+.hero{position:relative;overflow:hidden}.hero .bg{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.28;filter:grayscale(.3)}.hero .bg:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.2),#000 92%)}.hero .wrap{position:relative}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}.chip{border:1px solid #111;background:#fff;border-radius:20px;padding:7px 14px;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
 .chip[aria-pressed=true]{background:#111;color:#fff}
 .provs{display:grid;grid-template-columns:1fr;gap:10px}@media(min-width:760px){.provs{grid-template-columns:repeat(3,1fr)}}
 .prov{display:block;border:1px solid #E0E0E0;border-radius:8px;padding:14px;text-decoration:none;background:#F5F5F5}
 .provs.short .prov.x{display:none!important}.prov b{display:block;font-size:14px;margin-bottom:4px}.prov span{display:block;font-size:12px;color:#333}.prov i{font-style:normal;font-size:11px;font-weight:800;color:#00A79C;text-transform:uppercase}
 .btn{display:block;text-align:center;border:2px solid #111;border-radius:6px;padding:13px;font-weight:800;text-transform:uppercase;font-size:13px;letter-spacing:1px;text-decoration:none;margin-top:14px}
-.tgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}@media(min-width:760px){.tgrid{grid-template-columns:repeat(4,1fr)}}
-.tcard{display:block;background:#F5F5F5;border:1px solid #E0E0E0;border-radius:8px;padding:14px;text-decoration:none;min-height:84px}
-.tcard b{display:block;font-size:14px;font-weight:800;margin-bottom:6px}.tcard span{font-size:12px;color:#333}
+.tgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}@media(min-width:760px){.tgrid{grid-template-columns:repeat(4,1fr)}}
+.tcard{position:relative;display:block;aspect-ratio:4/5;border-radius:10px;overflow:hidden;text-decoration:none;background:#111}
+.tcard img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .3s}.tcard:hover img{transform:scale(1.05)}
+.tcard:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(0,0,0,.9))}
+.tcard b{position:absolute;left:12px;right:12px;bottom:28px;z-index:1;color:#fff;font-size:16px;font-weight:800;line-height:1.15}
+.tcard span{position:absolute;left:12px;bottom:10px;z-index:1;color:#00BFB2;font-size:12px;font-weight:700}
 .foot{background:#000;color:#fff;font-size:12px;padding:22px 0}.foot p{margin:4px 0}
 .empty{font-size:14px}`;
 
@@ -133,16 +143,16 @@ function topicPage(name, cats) {
   const seen = new Set();
   const epSet = new Set(rows.map((r) => r.ep));
   const provs = providers.filter((p) => cats.includes(p.category_slug) || guestEps(p).some((e) => epSet.has(e))).filter((p) => (seen.has(p.slug) ? false : seen.add(p.slug))).sort((a, b) => rank(b, epSet) - rank(a, epSet)).slice(0, 60);
-  const epHtml = (r) => `<div class="ep"><div class="n">EP ${String(r.ep).padStart(2, "0")}</div><div><div class="t">${esc(r.title)}</div><div class="a">${r.start != null ? `<a class="w" href="https://www.youtube.com/watch?v=${esc(r.vid)}&amp;t=${r.start}s" target="_blank" rel="noopener">Watch from ${mmss(r.start)}</a>` : ""}<a href="${esc(r.page)}">Episode page</a></div></div></div>`;
-  const panels = causes.map((c, i) => `<div class="panel" id="c${i}" ${i ? "hidden" : ""}><h3>${esc(c.name)}</h3>${c.eps.map(epHtml).join("")}</div>`).join("");
-  const causeBtns = causes.map((c, i) => `<button class="cause" type="button" data-c="c${i}" aria-pressed="${i ? "false" : "true"}"><b>${esc(c.name)}</b><span>${c.eps.length} episode${c.eps.length > 1 ? "s" : ""}</span></button>`).join("");
+  const epHtml = (r) => `<div><a class="v" href="https://www.youtube.com/watch?v=${esc(r.vid)}${r.start != null ? `&amp;t=${r.start}s` : ""}" target="_blank" rel="noopener"><div class="im"><img src="${thumb(r.vid)}" alt="" loading="lazy"><div class="pl"><i></i></div><span class="tag">EP ${String(r.ep).padStart(2, "0")}</span>${r.start != null ? `<span class="ts">▶ ${mmss(r.start)}</span>` : ""}</div><div class="t">${esc(r.title)}</div></a><a class="v-more" href="${esc(r.page)}">Show notes →</a></div>`;
+  const panels = causes.map((c, i) => `<div class="panel" id="c${i}" ${i ? "hidden" : ""}><div class="vgrid">${c.eps.map(epHtml).join("")}</div></div>`).join("");
+  const causeBtns = causes.map((c, i) => `<button class="cause" type="button" data-c="c${i}" aria-pressed="${i ? "false" : "true"}">${esc(c.name)}<span>${c.eps.length}</span></button>`).join("");
   const provHtml = provs.length
     ? provs.map((p, i) => `<a class="prov${i >= 9 ? " x" : ""}" href="${esc(providerUrl(p))}" data-m="${marketOf(p).join(" ")}"><i>${esc(guestEps(p).some((e) => epSet.has(e)) ? "Podcast guest" : p.master_category || "")}</i><b>${esc(p.name)}</b><span>${esc(marketLabel(p))}${isOnline(p) ? " · Online" : ""}</span></a>`).join("")
     : `<p class="empty">Providers for this topic are coming soon.</p>`;
-  const others = TOPICS.filter((t) => t[0] !== name).slice(0, 8).map((t) => `<a class="tcard" href="${BASE}/${slugify(t[0])}"><b>${esc(t[0])}</b><span>${countEps(t[0])} episodes</span></a>`).join("");
+  const others = TOPICS.filter((t) => t[0] !== name).slice(0, 8).map((t) => tcard(t[0])).join("");
   const words = name.split(" ");
   const h1 = words.length > 1 ? `${esc(words.slice(0, -1).join(" "))} <b>${esc(words[words.length - 1])}</b>` : `<b>${esc(name)}</b>`;
-  const body = `<section class="hero"><div class="wrap"><div class="crumbs"><a href="/">Home</a> › <a href="${BASE}">Topics</a> › ${esc(name)}</div>
+  const body = `<section class="hero">${topicThumb(name) ? `<div class="bg" style="background-image:url(${topicThumb(name)})"></div>` : ""}<div class="wrap"><div class="crumbs"><a href="/">Home</a> › <a href="${BASE}">Topics</a> › ${esc(name)}</div>
 <h1>${h1}</h1><p class="sub">Tap to explore more.</p>
 <div class="sec" style="padding-bottom:0"><div class="causes">${causeBtns}</div>${panels}</div></div></section>
 <section class="sec"><div class="wrap"><p class="k">The directory</p><h2>Find help</h2>
@@ -160,12 +170,15 @@ var m=document.querySelector('.more');if(m)m.addEventListener('click',function()
   write(url, shell({ title: `${name} | Dialed In Health`, desc: `${name}: episodes from Dialed In Health, grouped by cause, plus providers who can help.`, canonical: url, schema, body }));
 }
 
+function thumb(vid) { return `https://i.ytimg.com/vi/${vid}/hqdefault.jpg`; }
+function topicThumb(name) { const r = tags.filter((x) => x.topic === name && x.vid).sort((a, b) => b.ep - a.ep)[0]; return r ? thumb(r.vid) : ""; }
+function tcard(t) { const n = countEps(t); const im = topicThumb(t); return `<a class="tcard" href="${BASE}/${slugify(t)}">${im ? `<img src="${im}" alt="" loading="lazy">` : ""}<b>${esc(t)}</b><span>${n} episode${n === 1 ? "" : "s"}</span></a>`; }
 function countEps(name) { return new Set(tags.filter((r) => r.topic === name).map((r) => r.ep)).size; }
 
 function indexPage() {
-  const card = (t) => `<a class="tcard" href="${BASE}/${slugify(t)}"><b>${esc(t)}</b><span>${countEps(t)} episode${countEps(t) === 1 ? "" : "s"}</span></a>`;
+  const card = tcard;
   const rest = TOPICS.map((t) => t[0]).filter((t) => !TOP8.includes(t)).sort();
-  const body = `<section class="hero"><div class="wrap"><div class="crumbs"><a href="/">Home</a> › Topics</div><h1>Browse by <b>topic</b></h1><p class="sub">Pick a topic. See every possible cause, the episodes and the providers.</p></div></section>
+  const body = `<section class="hero"><div class="wrap"><div class="crumbs"><a href="/">Home</a> › Topics</div><h1>Browse by <b>topic</b></h1><p class="sub">Tap to explore more.</p></div></section>
 <section class="sec"><div class="wrap"><p class="k">Most watched</p><h2>Popular topics</h2><div class="tgrid">${TOP8.map(card).join("")}</div></div></section>
 <section class="sec" style="background:#F5F5F5"><div class="wrap"><p class="k">Everything else</p><h2>All topics</h2><div class="tgrid">${rest.map(card).join("")}</div></div></section>`;
   const schema = { "@context": "https://schema.org", "@type": "CollectionPage", name: "Topics | Dialed In Health", url: ORIGIN + BASE,
