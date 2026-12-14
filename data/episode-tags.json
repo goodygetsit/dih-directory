@@ -3,37 +3,64 @@
   "ep": 1,
   "vid": "JCfdU-lgM7c",
   "title": "Can HBOT Heal Herniated Discs, Anxiety & Addiction?",
-  "topic": "Pain, injury and recovery",
-  "cause": "Wounds and disc injuries",
-  "start": 334,
-  "page": "/podcast/episode-01-midwest-hyperbarics"
+  "page": "/podcast/episode-01-midwest-hyperbarics",
+  "topic": "Addiction and recovery",
+  "cause": "Drugs and street medicine",
+  "start": 529
  },
  {
   "ep": 1,
   "vid": "JCfdU-lgM7c",
   "title": "Can HBOT Heal Herniated Discs, Anxiety & Addiction?",
+  "page": "/podcast/episode-01-midwest-hyperbarics",
   "topic": "Hearing and tinnitus",
   "cause": "Sudden hearing loss",
-  "start": 650,
-  "page": "/podcast/episode-01-midwest-hyperbarics"
+  "start": 637
  },
  {
   "ep": 1,
   "vid": "JCfdU-lgM7c",
   "title": "Can HBOT Heal Herniated Discs, Anxiety & Addiction?",
-  "topic": "Addiction and recovery",
-  "cause": "Recovery support",
-  "start": 1037,
-  "page": "/podcast/episode-01-midwest-hyperbarics"
+  "page": "/podcast/episode-01-midwest-hyperbarics",
+  "topic": "Hearing and tinnitus",
+  "cause": "Hearing changes and testing",
+  "start": 786
  },
  {
   "ep": 1,
   "vid": "JCfdU-lgM7c",
   "title": "Can HBOT Heal Herniated Discs, Anxiety & Addiction?",
+  "page": "/podcast/episode-01-midwest-hyperbarics",
   "topic": "Mental health and anxiety",
   "cause": "Anxiety and depression",
-  "start": 1000,
-  "page": "/podcast/episode-01-midwest-hyperbarics"
+  "start": 206
+ },
+ {
+  "ep": 1,
+  "vid": "JCfdU-lgM7c",
+  "title": "Can HBOT Heal Herniated Discs, Anxiety & Addiction?",
+  "page": "/podcast/episode-01-midwest-hyperbarics",
+  "topic": "Pain, injury and recovery",
+  "cause": "Back and neck",
+  "start": 1152
+ },
+ {
+  "ep": 1,
+  "vid": "JCfdU-lgM7c",
+  "title": "Can HBOT Heal Herniated Discs, Anxiety & Addiction?",
+  "page": "/podcast/episode-01-midwest-hyperbarics",
+  "topic": "Pain, injury and recovery",
+  "cause": "Injury and surgery recovery",
+  "start": 1152
+ },
+ {
+  "ep": 1,
+  "vid": "JCfdU-lgM7c",
+  "title": "Can HBOT Heal Herniated Discs, Anxiety & Addiction?",
+  "page": "/podcast/episode-01-midwest-hyperbarics",
+  "topic": "Pain, injury and recovery",
+  "cause": "Wound healing",
+  "start": 270
  },
  {
   "ep": 2,
@@ -49,7 +76,7 @@
   "vid": "hzaISL8HXu8",
   "title": "22 Surgeries Later, This Marine Asked for Help",
   "topic": "Pain, injury and recovery",
-  "cause": "Recovery after surgery",
+  "cause": "Injury and surgery recovery",
   "start": 255,
   "page": "/podcast/episode-02-kore-cares"
  },
@@ -57,963 +84,2637 @@
   "ep": 3,
   "vid": "HmZM9GK-L_A",
   "title": "What Does a Doula Do? Birth, Postpartum and End of Life",
+  "page": "/podcast/episode-03-transitions-doula",
   "topic": "Birth and postpartum",
-  "cause": "Birth and postpartum support",
-  "start": 51,
-  "page": "/podcast/episode-03-transitions-doula"
+  "cause": "Doulas",
+  "start": 60
  },
  {
   "ep": 3,
   "vid": "HmZM9GK-L_A",
   "title": "What Does a Doula Do? Birth, Postpartum and End of Life",
+  "page": "/podcast/episode-03-transitions-doula",
+  "topic": "Birth and postpartum",
+  "cause": "Pregnancy",
+  "start": 653
+ },
+ {
+  "ep": 3,
+  "vid": "HmZM9GK-L_A",
+  "title": "What Does a Doula Do? Birth, Postpartum and End of Life",
+  "page": "/podcast/episode-03-transitions-doula",
   "topic": "End of life",
   "cause": "End-of-life doulas",
-  "start": 855,
-  "page": "/podcast/episode-03-transitions-doula"
+  "start": 60
+ },
+ {
+  "ep": 3,
+  "vid": "HmZM9GK-L_A",
+  "title": "What Does a Doula Do? Birth, Postpartum and End of Life",
+  "page": "/podcast/episode-03-transitions-doula",
+  "topic": "End of life",
+  "cause": "Planning ahead",
+  "start": 217
  },
  {
   "ep": 4,
   "vid": "PP_qCwy2Huk",
   "title": "Peptide Therapy Explained by an NP",
+  "page": "/podcast/episode-04-peptide-therapy",
+  "topic": "Hormones and menopause",
+  "cause": "Perimenopause and menopause",
+  "start": 811
+ },
+ {
+  "ep": 4,
+  "vid": "PP_qCwy2Huk",
+  "title": "Peptide Therapy Explained by an NP",
+  "page": "/podcast/episode-04-peptide-therapy",
+  "topic": "Hormones and menopause",
+  "cause": "Thyroid",
+  "start": 290
+ },
+ {
+  "ep": 4,
+  "vid": "PP_qCwy2Huk",
+  "title": "Peptide Therapy Explained by an NP",
+  "page": "/podcast/episode-04-peptide-therapy",
+  "topic": "Hormones and menopause",
+  "cause": "Hormone testing",
+  "start": 690
+ },
+ {
+  "ep": 4,
+  "vid": "PP_qCwy2Huk",
+  "title": "Peptide Therapy Explained by an NP",
+  "page": "/podcast/episode-04-peptide-therapy",
+  "topic": "Hormones and menopause",
+  "cause": "Hormones and weight",
+  "start": 1549
+ },
+ {
+  "ep": 4,
+  "vid": "PP_qCwy2Huk",
+  "title": "Peptide Therapy Explained by an NP",
+  "page": "/podcast/episode-04-peptide-therapy",
   "topic": "Peptides and IV therapy",
   "cause": "Peptides",
-  "start": 51,
-  "page": "/podcast/episode-04-peptide-therapy"
+  "start": 52
  },
  {
   "ep": 4,
   "vid": "PP_qCwy2Huk",
   "title": "Peptide Therapy Explained by an NP",
+  "page": "/podcast/episode-04-peptide-therapy",
+  "topic": "Peptides and IV therapy",
+  "cause": "GLP-1s",
+  "start": 1105
+ },
+ {
+  "ep": 4,
+  "vid": "PP_qCwy2Huk",
+  "title": "Peptide Therapy Explained by an NP",
+  "page": "/podcast/episode-04-peptide-therapy",
   "topic": "Weight and metabolism",
-  "cause": "Weight-loss peptides",
-  "start": 302,
-  "page": "/podcast/episode-04-peptide-therapy"
+  "cause": "GLP-1s",
+  "start": 1105
  },
  {
   "ep": 4,
   "vid": "PP_qCwy2Huk",
   "title": "Peptide Therapy Explained by an NP",
-  "topic": "Hormones and menopause",
-  "cause": "Perimenopause symptoms",
-  "start": 815,
-  "page": "/podcast/episode-04-peptide-therapy"
+  "page": "/podcast/episode-04-peptide-therapy",
+  "topic": "Weight and metabolism",
+  "cause": "Insulin and blood sugar",
+  "start": 1041
+ },
+ {
+  "ep": 4,
+  "vid": "PP_qCwy2Huk",
+  "title": "Peptide Therapy Explained by an NP",
+  "page": "/podcast/episode-04-peptide-therapy",
+  "topic": "Weight and metabolism",
+  "cause": "Muscle and protein",
+  "start": 515
+ },
+ {
+  "ep": 4,
+  "vid": "PP_qCwy2Huk",
+  "title": "Peptide Therapy Explained by an NP",
+  "page": "/podcast/episode-04-peptide-therapy",
+  "topic": "Weight and metabolism",
+  "cause": "Hormones and menopause",
+  "start": 284
  },
  {
   "ep": 5,
   "vid": "FTyqFRYGyt8",
   "title": "The Missing Hormone Most Women Never Get Tested For",
+  "page": "/podcast/episode-05-hormones-hrt",
   "topic": "Hormones and menopause",
-  "cause": "Testosterone in women",
-  "start": 51,
-  "page": "/podcast/episode-05-hormones-hrt"
+  "cause": "Testosterone",
+  "start": 209
  },
  {
   "ep": 5,
   "vid": "FTyqFRYGyt8",
   "title": "The Missing Hormone Most Women Never Get Tested For",
+  "page": "/podcast/episode-05-hormones-hrt",
+  "topic": "Hormones and menopause",
+  "cause": "Perimenopause and menopause",
+  "start": 482
+ },
+ {
+  "ep": 5,
+  "vid": "FTyqFRYGyt8",
+  "title": "The Missing Hormone Most Women Never Get Tested For",
+  "page": "/podcast/episode-05-hormones-hrt",
+  "topic": "Hormones and menopause",
+  "cause": "Estrogen and progesterone",
+  "start": 202
+ },
+ {
+  "ep": 5,
+  "vid": "FTyqFRYGyt8",
+  "title": "The Missing Hormone Most Women Never Get Tested For",
+  "page": "/podcast/episode-05-hormones-hrt",
+  "topic": "Hormones and menopause",
+  "cause": "Cortisol and stress",
+  "start": 1073
+ },
+ {
+  "ep": 5,
+  "vid": "FTyqFRYGyt8",
+  "title": "The Missing Hormone Most Women Never Get Tested For",
+  "page": "/podcast/episode-05-hormones-hrt",
+  "topic": "Hormones and menopause",
+  "cause": "Thyroid",
+  "start": 123
+ },
+ {
+  "ep": 5,
+  "vid": "FTyqFRYGyt8",
+  "title": "The Missing Hormone Most Women Never Get Tested For",
+  "page": "/podcast/episode-05-hormones-hrt",
+  "topic": "Hormones and menopause",
+  "cause": "Hormone testing",
+  "start": 312
+ },
+ {
+  "ep": 5,
+  "vid": "FTyqFRYGyt8",
+  "title": "The Missing Hormone Most Women Never Get Tested For",
+  "page": "/podcast/episode-05-hormones-hrt",
+  "topic": "Thyroid and gut health",
+  "cause": "Thyroid and gut health",
+  "start": 60
+ },
+ {
+  "ep": 5,
+  "vid": "FTyqFRYGyt8",
+  "title": "The Missing Hormone Most Women Never Get Tested For",
+  "page": "/podcast/episode-05-hormones-hrt",
   "topic": "Women's health",
   "cause": "Hormone testing",
-  "start": 214,
-  "page": "/podcast/episode-05-hormones-hrt"
+  "start": 312
  },
  {
   "ep": 6,
   "vid": "oxEGiZ-ivFU",
   "title": "Is Cortisol Making You Gain Weight?",
+  "page": "/podcast/episode-06-cortisol-stress",
+  "topic": "Hormones and menopause",
+  "cause": "Testosterone",
+  "start": 2550
+ },
+ {
+  "ep": 6,
+  "vid": "oxEGiZ-ivFU",
+  "title": "Is Cortisol Making You Gain Weight?",
+  "page": "/podcast/episode-06-cortisol-stress",
+  "topic": "Hormones and menopause",
+  "cause": "Perimenopause and menopause",
+  "start": 1667
+ },
+ {
+  "ep": 6,
+  "vid": "oxEGiZ-ivFU",
+  "title": "Is Cortisol Making You Gain Weight?",
+  "page": "/podcast/episode-06-cortisol-stress",
+  "topic": "Hormones and menopause",
+  "cause": "Estrogen and progesterone",
+  "start": 2550
+ },
+ {
+  "ep": 6,
+  "vid": "oxEGiZ-ivFU",
+  "title": "Is Cortisol Making You Gain Weight?",
+  "page": "/podcast/episode-06-cortisol-stress",
+  "topic": "Hormones and menopause",
+  "cause": "Cortisol and stress",
+  "start": 262
+ },
+ {
+  "ep": 6,
+  "vid": "oxEGiZ-ivFU",
+  "title": "Is Cortisol Making You Gain Weight?",
+  "page": "/podcast/episode-06-cortisol-stress",
+  "topic": "Hormones and menopause",
+  "cause": "Hormone testing",
+  "start": 127
+ },
+ {
+  "ep": 6,
+  "vid": "oxEGiZ-ivFU",
+  "title": "Is Cortisol Making You Gain Weight?",
+  "page": "/podcast/episode-06-cortisol-stress",
+  "topic": "Hormones and menopause",
+  "cause": "Hormones and weight",
+  "start": 675
+ },
+ {
+  "ep": 6,
+  "vid": "oxEGiZ-ivFU",
+  "title": "Is Cortisol Making You Gain Weight?",
+  "page": "/podcast/episode-06-cortisol-stress",
   "topic": "Stress, burnout and nervous system",
   "cause": "Cortisol",
-  "start": 423,
-  "page": "/podcast/episode-06-cortisol-stress"
+  "start": 262
  },
  {
   "ep": 6,
   "vid": "oxEGiZ-ivFU",
   "title": "Is Cortisol Making You Gain Weight?",
+  "page": "/podcast/episode-06-cortisol-stress",
+  "topic": "Stress, burnout and nervous system",
+  "cause": "Nervous system reset",
+  "start": 539
+ },
+ {
+  "ep": 6,
+  "vid": "oxEGiZ-ivFU",
+  "title": "Is Cortisol Making You Gain Weight?",
+  "page": "/podcast/episode-06-cortisol-stress",
+  "topic": "Stress, burnout and nervous system",
+  "cause": "Body-based healing",
+  "start": 533
+ },
+ {
+  "ep": 6,
+  "vid": "oxEGiZ-ivFU",
+  "title": "Is Cortisol Making You Gain Weight?",
+  "page": "/podcast/episode-06-cortisol-stress",
   "topic": "Weight and metabolism",
-  "cause": "Cortisol and belly fat",
-  "start": 658,
-  "page": "/podcast/episode-06-cortisol-stress"
+  "cause": "Insulin and blood sugar",
+  "start": 663
  },
  {
   "ep": 6,
   "vid": "oxEGiZ-ivFU",
   "title": "Is Cortisol Making You Gain Weight?",
-  "topic": "Hormones and menopause",
-  "cause": "Cortisol and sex hormones",
-  "start": 694,
-  "page": "/podcast/episode-06-cortisol-stress"
+  "page": "/podcast/episode-06-cortisol-stress",
+  "topic": "Weight and metabolism",
+  "cause": "Cortisol and stress",
+  "start": 262
+ },
+ {
+  "ep": 6,
+  "vid": "oxEGiZ-ivFU",
+  "title": "Is Cortisol Making You Gain Weight?",
+  "page": "/podcast/episode-06-cortisol-stress",
+  "topic": "Weight and metabolism",
+  "cause": "Hormones and menopause",
+  "start": 1667
  },
  {
   "ep": 7,
   "vid": "WffbgP76HYY",
   "title": "Is Tap Water Actually Safe?",
+  "page": "/podcast/episode-07-kinetico",
   "topic": "Water, toxins and home",
   "cause": "Tap water",
-  "start": 83,
-  "page": "/podcast/episode-07-kinetico"
+  "start": 99
+ },
+ {
+  "ep": 7,
+  "vid": "WffbgP76HYY",
+  "title": "Is Tap Water Actually Safe?",
+  "page": "/podcast/episode-07-kinetico",
+  "topic": "Water, toxins and home",
+  "cause": "Plastics and chemicals",
+  "start": 863
+ },
+ {
+  "ep": 7,
+  "vid": "WffbgP76HYY",
+  "title": "Is Tap Water Actually Safe?",
+  "page": "/podcast/episode-07-kinetico",
+  "topic": "Water, toxins and home",
+  "cause": "Detox",
+  "start": 1026
  },
  {
   "ep": 8,
   "vid": "HnoicWaCAoQ",
   "title": "Your Body Keeps the Score: How to Heal Your Nervous System",
-  "topic": "Stress, burnout and nervous system",
-  "cause": "Nervous system reset",
-  "start": 571,
-  "page": "/podcast/episode-08-alchemy-house"
- },
- {
-  "ep": 8,
-  "vid": "HnoicWaCAoQ",
-  "title": "Your Body Keeps the Score: How to Heal Your Nervous System",
+  "page": "/podcast/episode-08-alchemy-house",
   "topic": "Spiritual health",
   "cause": "Energy work",
-  "start": 1033,
-  "page": "/podcast/episode-08-alchemy-house"
+  "start": 936
+ },
+ {
+  "ep": 8,
+  "vid": "HnoicWaCAoQ",
+  "title": "Your Body Keeps the Score: How to Heal Your Nervous System",
+  "page": "/podcast/episode-08-alchemy-house",
+  "topic": "Spiritual health",
+  "cause": "Somatic healing",
+  "start": 81
+ },
+ {
+  "ep": 8,
+  "vid": "HnoicWaCAoQ",
+  "title": "Your Body Keeps the Score: How to Heal Your Nervous System",
+  "page": "/podcast/episode-08-alchemy-house",
+  "topic": "Stress, burnout and nervous system",
+  "cause": "Nervous system reset",
+  "start": 76
+ },
+ {
+  "ep": 8,
+  "vid": "HnoicWaCAoQ",
+  "title": "Your Body Keeps the Score: How to Heal Your Nervous System",
+  "page": "/podcast/episode-08-alchemy-house",
+  "topic": "Stress, burnout and nervous system",
+  "cause": "Body-based healing",
+  "start": 291
  },
  {
   "ep": 9,
   "vid": "ztsHYJTbHVY",
   "title": "Signs Your Aging Parent Needs In-Home Care",
+  "page": "/podcast/episode-09-kore-cares-homecare",
   "topic": "Caring for aging parents",
   "cause": "In-home care",
-  "start": 65,
-  "page": "/podcast/episode-09-kore-cares-homecare"
+  "start": 99
  },
  {
   "ep": 9,
   "vid": "ztsHYJTbHVY",
   "title": "Signs Your Aging Parent Needs In-Home Care",
+  "page": "/podcast/episode-09-kore-cares-homecare",
+  "topic": "Caring for aging parents",
+  "cause": "Paying for care",
+  "start": 366
+ },
+ {
+  "ep": 9,
+  "vid": "ztsHYJTbHVY",
+  "title": "Signs Your Aging Parent Needs In-Home Care",
+  "page": "/podcast/episode-09-kore-cares-homecare",
+  "topic": "Caring for aging parents",
+  "cause": "Talking with family",
+  "start": 1092
+ },
+ {
+  "ep": 9,
+  "vid": "ztsHYJTbHVY",
+  "title": "Signs Your Aging Parent Needs In-Home Care",
+  "page": "/podcast/episode-09-kore-cares-homecare",
+  "topic": "Caring for aging parents",
+  "cause": "Falls and safety",
+  "start": 119
+ },
+ {
+  "ep": 9,
+  "vid": "ztsHYJTbHVY",
+  "title": "Signs Your Aging Parent Needs In-Home Care",
+  "page": "/podcast/episode-09-kore-cares-homecare",
   "topic": "Healthcare costs and access",
-  "cause": "What Medicare covers",
-  "start": 577,
-  "page": "/podcast/episode-09-kore-cares-homecare"
+  "cause": "Insurance and Medicare",
+  "start": 366
  },
  {
   "ep": 10,
   "vid": "OVpgXncV8CE",
   "title": "Your Couch, Perfume, and Makeup Are Sabotaging Your Hormones",
-  "topic": "Water, toxins and home",
-  "cause": "Everyday chemicals",
-  "start": 83,
-  "page": "/podcast/episode-10-radiant-hormones"
- },
- {
-  "ep": 10,
-  "vid": "OVpgXncV8CE",
-  "title": "Your Couch, Perfume, and Makeup Are Sabotaging Your Hormones",
+  "page": "/podcast/episode-10-radiant-hormones",
   "topic": "Hormones and menopause",
-  "cause": "Endocrine disruptors",
-  "start": 117,
-  "page": "/podcast/episode-10-radiant-hormones"
+  "cause": "Perimenopause and menopause",
+  "start": 1182
  },
  {
   "ep": 10,
   "vid": "OVpgXncV8CE",
   "title": "Your Couch, Perfume, and Makeup Are Sabotaging Your Hormones",
+  "page": "/podcast/episode-10-radiant-hormones",
+  "topic": "Hormones and menopause",
+  "cause": "Hormone testing",
+  "start": 940
+ },
+ {
+  "ep": 10,
+  "vid": "OVpgXncV8CE",
+  "title": "Your Couch, Perfume, and Makeup Are Sabotaging Your Hormones",
+  "page": "/podcast/episode-10-radiant-hormones",
+  "topic": "Hormones and menopause",
+  "cause": "Toxins and hormones",
+  "start": 85
+ },
+ {
+  "ep": 10,
+  "vid": "OVpgXncV8CE",
+  "title": "Your Couch, Perfume, and Makeup Are Sabotaging Your Hormones",
+  "page": "/podcast/episode-10-radiant-hormones",
+  "topic": "Hormones and menopause",
+  "cause": "Hormones and weight",
+  "start": 136
+ },
+ {
+  "ep": 10,
+  "vid": "OVpgXncV8CE",
+  "title": "Your Couch, Perfume, and Makeup Are Sabotaging Your Hormones",
+  "page": "/podcast/episode-10-radiant-hormones",
+  "topic": "Water, toxins and home",
+  "cause": "Tap water",
+  "start": 214
+ },
+ {
+  "ep": 10,
+  "vid": "OVpgXncV8CE",
+  "title": "Your Couch, Perfume, and Makeup Are Sabotaging Your Hormones",
+  "page": "/podcast/episode-10-radiant-hormones",
+  "topic": "Water, toxins and home",
+  "cause": "Plastics and chemicals",
+  "start": 189
+ },
+ {
+  "ep": 10,
+  "vid": "OVpgXncV8CE",
+  "title": "Your Couch, Perfume, and Makeup Are Sabotaging Your Hormones",
+  "page": "/podcast/episode-10-radiant-hormones",
+  "topic": "Water, toxins and home",
+  "cause": "Detox",
+  "start": 390
+ },
+ {
+  "ep": 10,
+  "vid": "OVpgXncV8CE",
+  "title": "Your Couch, Perfume, and Makeup Are Sabotaging Your Hormones",
+  "page": "/podcast/episode-10-radiant-hormones",
+  "topic": "Women's health",
+  "cause": "Hormone testing",
+  "start": 940
+ },
+ {
+  "ep": 10,
+  "vid": "OVpgXncV8CE",
+  "title": "Your Couch, Perfume, and Makeup Are Sabotaging Your Hormones",
+  "page": "/podcast/episode-10-radiant-hormones",
   "topic": "Women's health",
   "cause": "PCOS and fertility",
-  "start": 320,
-  "page": "/podcast/episode-10-radiant-hormones"
+  "start": 328
+ },
+ {
+  "ep": 10,
+  "vid": "OVpgXncV8CE",
+  "title": "Your Couch, Perfume, and Makeup Are Sabotaging Your Hormones",
+  "page": "/podcast/episode-10-radiant-hormones",
+  "topic": "Women's health",
+  "cause": "Eating enough",
+  "start": 627
  },
  {
   "ep": 11,
   "vid": "fIv7QeFaWEQ",
   "title": "Is ChatGPT Actually Therapy?",
+  "page": "/podcast/episode-11-paula-lain-counseling",
   "topic": "Mental health and anxiety",
-  "cause": "Therapy and AI",
-  "start": 105,
-  "page": "/podcast/episode-11-paula-lain-counseling"
+  "cause": "Anxiety and depression",
+  "start": 646
+ },
+ {
+  "ep": 11,
+  "vid": "fIv7QeFaWEQ",
+  "title": "Is ChatGPT Actually Therapy?",
+  "page": "/podcast/episode-11-paula-lain-counseling",
+  "topic": "Mental health and anxiety",
+  "cause": "Therapy options",
+  "start": 105
+ },
+ {
+  "ep": 11,
+  "vid": "fIv7QeFaWEQ",
+  "title": "Is ChatGPT Actually Therapy?",
+  "page": "/podcast/episode-11-paula-lain-counseling",
+  "topic": "Mental health and anxiety",
+  "cause": "Trauma",
+  "start": 1165
+ },
+ {
+  "ep": 11,
+  "vid": "fIv7QeFaWEQ",
+  "title": "Is ChatGPT Actually Therapy?",
+  "page": "/podcast/episode-11-paula-lain-counseling",
+  "topic": "Mental health and anxiety",
+  "cause": "AI and self-diagnosis",
+  "start": 360
  },
  {
   "ep": 12,
   "vid": "7p-W0_dlzV8",
   "title": "What Most People Get Wrong About Homelessness",
+  "page": "/podcast/episode-12-midwest-street-medicine",
   "topic": "Addiction and recovery",
-  "cause": "Addiction treatment",
-  "start": 83,
-  "page": "/podcast/episode-12-midwest-street-medicine"
+  "cause": "Alcohol",
+  "start": 318
  },
  {
   "ep": 12,
   "vid": "7p-W0_dlzV8",
   "title": "What Most People Get Wrong About Homelessness",
+  "page": "/podcast/episode-12-midwest-street-medicine",
+  "topic": "Addiction and recovery",
+  "cause": "Drugs and street medicine",
+  "start": 316
+ },
+ {
+  "ep": 12,
+  "vid": "7p-W0_dlzV8",
+  "title": "What Most People Get Wrong About Homelessness",
+  "page": "/podcast/episode-12-midwest-street-medicine",
   "topic": "Healthcare costs and access",
-  "cause": "Street medicine",
-  "start": 412,
-  "page": "/podcast/episode-12-midwest-street-medicine"
+  "cause": "Insurance and Medicare",
+  "start": 497
+ },
+ {
+  "ep": 12,
+  "vid": "7p-W0_dlzV8",
+  "title": "What Most People Get Wrong About Homelessness",
+  "page": "/podcast/episode-12-midwest-street-medicine",
+  "topic": "Healthcare costs and access",
+  "cause": "Care for people without homes",
+  "start": 60
  },
  {
   "ep": 13,
   "vid": "7xtdhSlX8Xo",
   "title": "Men's Nutrition Playbook for Midlife",
-  "topic": "Nutrition and supplements",
-  "cause": "Protein and real food",
-  "start": 51,
-  "page": "/podcast/episode-13-origin-nutrition"
- },
- {
-  "ep": 13,
-  "vid": "7xtdhSlX8Xo",
-  "title": "Men's Nutrition Playbook for Midlife",
-  "topic": "Weight and metabolism",
-  "cause": "Belly fat in men",
-  "start": 2700,
-  "page": "/podcast/episode-13-origin-nutrition"
- },
- {
-  "ep": 13,
-  "vid": "7xtdhSlX8Xo",
-  "title": "Men's Nutrition Playbook for Midlife",
-  "topic": "Hormones and menopause",
-  "cause": "TRT for men",
-  "start": 1178,
-  "page": "/podcast/episode-13-origin-nutrition"
- },
- {
-  "ep": 13,
-  "vid": "7xtdhSlX8Xo",
-  "title": "Men's Nutrition Playbook for Midlife",
-  "topic": "Fitness and strength",
-  "cause": "Training in midlife",
-  "start": 108,
-  "page": "/podcast/episode-13-origin-nutrition"
- },
- {
-  "ep": 14,
-  "vid": "vj9j21yUEuc",
-  "title": "Dry Needling, Root Cause PT, and Why Your Pain Keeps Coming Back",
-  "topic": "Pain, injury and recovery",
-  "cause": "Dry needling and PT",
-  "start": 64,
-  "page": "/podcast/episode-14-empoweru"
- },
- {
-  "ep": 14,
-  "vid": "vj9j21yUEuc",
-  "title": "Dry Needling, Root Cause PT, and Why Your Pain Keeps Coming Back",
-  "topic": "Fitness and strength",
-  "cause": "Performance PT",
-  "start": 429,
-  "page": "/podcast/episode-14-empoweru"
- },
- {
-  "ep": 15,
-  "vid": "dfVzxYkmN7w",
-  "title": "Why Your GLP-1 Stops Working",
-  "topic": "Weight and metabolism",
-  "cause": "GLP-1s",
-  "start": 54,
-  "page": "/podcast/episode-15-midlife-modern-woman"
- },
- {
-  "ep": 15,
-  "vid": "dfVzxYkmN7w",
-  "title": "Why Your GLP-1 Stops Working",
-  "topic": "Nutrition and supplements",
-  "cause": "Eating on a GLP-1",
-  "start": 1328,
-  "page": "/podcast/episode-15-midlife-modern-woman"
- },
- {
-  "ep": 15,
-  "vid": "dfVzxYkmN7w",
-  "title": "Why Your GLP-1 Stops Working",
-  "topic": "Peptides and IV therapy",
-  "cause": "Peptides with GLP-1s",
-  "start": 2610,
-  "page": "/podcast/episode-15-midlife-modern-woman"
- },
- {
-  "ep": 15,
-  "vid": "dfVzxYkmN7w",
-  "title": "Why Your GLP-1 Stops Working",
-  "topic": "Hormones and menopause",
-  "cause": "Midlife hormones",
-  "start": 1127,
-  "page": "/podcast/episode-15-midlife-modern-woman"
- },
- {
-  "ep": 16,
-  "vid": "5JlVBCY7geg",
-  "title": "Hearing Loss in Pregnancy",
-  "topic": "Hearing and tinnitus",
-  "cause": "Hearing changes and testing",
-  "start": 90,
-  "page": "/podcast/episode-16-baker-audiology"
- },
- {
-  "ep": 16,
-  "vid": "5JlVBCY7geg",
-  "title": "Hearing Loss in Pregnancy",
-  "topic": "Birth and postpartum",
-  "cause": "Hearing loss in pregnancy",
-  "start": 495,
-  "page": "/podcast/episode-16-baker-audiology"
- },
- {
-  "ep": 17,
-  "vid": "bp_z8qcFV6M",
-  "title": "Reverse Peripheral Neuropathy: 6 Things Your Nerves Need",
-  "topic": "Neuropathy and nerve health",
-  "cause": "Nerve repair",
-  "start": 139,
-  "page": "/podcast/episode-17-stenzel-chiropractic"
- },
- {
-  "ep": 17,
-  "vid": "bp_z8qcFV6M",
-  "title": "Reverse Peripheral Neuropathy: 6 Things Your Nerves Need",
-  "topic": "Nutrition and supplements",
-  "cause": "Nutrients for nerves",
-  "start": 2000,
-  "page": "/podcast/episode-17-stenzel-chiropractic"
- },
- {
-  "ep": 17,
-  "vid": "bp_z8qcFV6M",
-  "title": "Reverse Peripheral Neuropathy: 6 Things Your Nerves Need",
-  "topic": "Peptides and IV therapy",
-  "cause": "NAD+ and peptides",
-  "start": 1744,
-  "page": "/podcast/episode-17-stenzel-chiropractic"
- },
- {
-  "ep": 18,
-  "vid": "OTmsH6baDoY",
-  "title": "When Is a Facial More Than a Facial?",
-  "topic": "Skin and aesthetics",
-  "cause": "Facials",
-  "start": 76,
-  "page": "/podcast/episode-18-radiance-day-spa"
- },
- {
-  "ep": 18,
-  "vid": "OTmsH6baDoY",
-  "title": "When Is a Facial More Than a Facial?",
-  "topic": "Stress, burnout and nervous system",
-  "cause": "Stress and skin",
-  "start": 996,
-  "page": "/podcast/episode-18-radiance-day-spa"
- },
- {
-  "ep": 19,
-  "vid": "TgCB9fAatbY",
-  "title": "55 Years in Supplements: The 5 We Take Daily",
-  "topic": "Nutrition and supplements",
-  "cause": "Daily supplements",
-  "start": 94,
-  "page": "/podcast/episode-19-wayne-marys-supplements"
- },
- {
-  "ep": 19,
-  "vid": "TgCB9fAatbY",
-  "title": "55 Years in Supplements: The 5 We Take Daily",
-  "topic": "Trouble sleeping",
-  "cause": "Magnesium and sleep",
-  "start": 455,
-  "page": "/podcast/episode-19-wayne-marys-supplements"
- },
- {
-  "ep": 20,
-  "vid": "kCv8IcykGPQ",
-  "title": "If You're Having Scary Thoughts About Your Baby",
-  "topic": "Birth and postpartum",
-  "cause": "Postpartum mental health",
-  "start": 183,
-  "page": "/podcast/episode-20-perinatal-mental-health"
- },
- {
-  "ep": 20,
-  "vid": "kCv8IcykGPQ",
-  "title": "If You're Having Scary Thoughts About Your Baby",
-  "topic": "Mental health and anxiety",
-  "cause": "Intrusive thoughts and anxiety",
-  "start": 712,
-  "page": "/podcast/episode-20-perinatal-mental-health"
- },
- {
-  "ep": 21,
-  "vid": "y68vEuFRmnw",
-  "title": "Why You Don't Need to Sweat to Get Stronger After 40",
-  "topic": "Fitness and strength",
-  "cause": "Strength after 40",
-  "start": 145,
-  "page": "/podcast/episode-21-functional-fitness-over-40"
- },
- {
-  "ep": 21,
-  "vid": "y68vEuFRmnw",
-  "title": "Why You Don't Need to Sweat to Get Stronger After 40",
-  "topic": "Longevity and aging well",
-  "cause": "Staying strong with age",
-  "start": 151,
-  "page": "/podcast/episode-21-functional-fitness-over-40"
- },
- {
-  "ep": 21,
-  "vid": "y68vEuFRmnw",
-  "title": "Why You Don't Need to Sweat to Get Stronger After 40",
-  "topic": "Pain, injury and recovery",
-  "cause": "Back pain and mobility",
-  "start": 479,
-  "page": "/podcast/episode-21-functional-fitness-over-40"
- },
- {
-  "ep": 22,
-  "vid": "9yao7aqX_ak",
-  "title": "Sober 28 Years: You Don't Have to Hit Rock Bottom",
-  "topic": "Addiction and recovery",
-  "cause": "Alcohol and 12 steps",
-  "start": 146,
-  "page": "/podcast/episode-22-tallgrass-recovery"
- },
- {
-  "ep": 22,
-  "vid": "9yao7aqX_ak",
-  "title": "Sober 28 Years: You Don't Have to Hit Rock Bottom",
-  "topic": "Spiritual health",
-  "cause": "Faith in recovery",
-  "start": 1022,
-  "page": "/podcast/episode-22-tallgrass-recovery"
- },
- {
-  "ep": 23,
-  "vid": "rPVBvxhgshc",
-  "title": "Everybody Wants It Until the Alarm Goes Off",
-  "topic": "Fitness and strength",
-  "cause": "Motivation and consistency",
-  "start": 139,
-  "page": "/podcast/episode-23-mega-strong-fitness"
- },
- {
-  "ep": 23,
-  "vid": "rPVBvxhgshc",
-  "title": "Everybody Wants It Until the Alarm Goes Off",
-  "topic": "Nutrition and supplements",
-  "cause": "Eating for training",
-  "start": 1271,
-  "page": "/podcast/episode-23-mega-strong-fitness"
- },
- {
-  "ep": 24,
-  "vid": "9FoesRYDq1g",
-  "title": "Your Brain Is Working Overtime (And You Don't Even Know It)",
-  "topic": "Hearing and tinnitus",
-  "cause": "Hearing loss in midlife",
-  "start": 63,
-  "page": "/podcast/episode-24-audiology-associates"
- },
- {
-  "ep": 24,
-  "vid": "9FoesRYDq1g",
-  "title": "Your Brain Is Working Overtime (And You Don't Even Know It)",
-  "topic": "Hormones and menopause",
-  "cause": "Menopause and hearing",
-  "start": 1341,
-  "page": "/podcast/episode-24-audiology-associates"
- },
- {
-  "ep": 24,
-  "vid": "9FoesRYDq1g",
-  "title": "Your Brain Is Working Overtime (And You Don't Even Know It)",
-  "topic": "Alzheimer's and dementia",
-  "cause": "Hearing loss and dementia",
-  "start": 812,
-  "page": "/podcast/episode-24-audiology-associates"
- },
- {
-  "ep": 25,
-  "vid": "HVawVUStJR4",
-  "title": "Two Pastors Reveal What Real Spiritual Health Looks Like",
-  "topic": "Spiritual health",
-  "cause": "Faith and prayer",
-  "start": 57,
-  "page": "/podcast/episode-25-spiritual-health"
- },
- {
-  "ep": 25,
-  "vid": "HVawVUStJR4",
-  "title": "Two Pastors Reveal What Real Spiritual Health Looks Like",
-  "topic": "Mental health and anxiety",
-  "cause": "Faith and mental health",
-  "start": 2346,
-  "page": "/podcast/episode-25-spiritual-health"
- },
- {
-  "ep": 26,
-  "vid": "o-rrtVsfpuI",
-  "title": "Why Salt Won't Fix POTS",
-  "topic": "POTS, long COVID and fatigue",
-  "cause": "POTS",
-  "start": 175,
-  "page": "/podcast/episode-26-pots-dysautonomia"
- },
- {
-  "ep": 26,
-  "vid": "o-rrtVsfpuI",
-  "title": "Why Salt Won't Fix POTS",
-  "topic": "Stress, burnout and nervous system",
-  "cause": "Nervous system and POTS",
-  "start": 1435,
-  "page": "/podcast/episode-26-pots-dysautonomia"
- },
- {
-  "ep": 26,
-  "vid": "o-rrtVsfpuI",
-  "title": "Why Salt Won't Fix POTS",
-  "topic": "Mental health and anxiety",
-  "cause": "POTS vs anxiety",
-  "start": 1243,
-  "page": "/podcast/episode-26-pots-dysautonomia"
- },
- {
-  "ep": 27,
-  "vid": "oVq3QjT-ZKY",
-  "title": "Metabolic Health After 40: The 5 Numbers That Matter",
-  "topic": "Weight and metabolism",
-  "cause": "Metabolic numbers",
-  "start": 115,
-  "page": "/podcast/episode-27-metabolic-health"
- },
- {
-  "ep": 27,
-  "vid": "oVq3QjT-ZKY",
-  "title": "Metabolic Health After 40: The 5 Numbers That Matter",
-  "topic": "Nutrition and supplements",
-  "cause": "Protein after 40",
-  "start": 1337,
-  "page": "/podcast/episode-27-metabolic-health"
- },
- {
-  "ep": 27,
-  "vid": "oVq3QjT-ZKY",
-  "title": "Metabolic Health After 40: The 5 Numbers That Matter",
+  "page": "/podcast/episode-13-origin-nutrition",
   "topic": "Fitness and strength",
   "cause": "Strength training",
-  "start": 2143,
-  "page": "/podcast/episode-27-metabolic-health"
+  "start": 72
+ },
+ {
+  "ep": 13,
+  "vid": "7xtdhSlX8Xo",
+  "title": "Men's Nutrition Playbook for Midlife",
+  "page": "/podcast/episode-13-origin-nutrition",
+  "topic": "Hormones and menopause",
+  "cause": "Hormone testing",
+  "start": 1109
+ },
+ {
+  "ep": 13,
+  "vid": "7xtdhSlX8Xo",
+  "title": "Men's Nutrition Playbook for Midlife",
+  "page": "/podcast/episode-13-origin-nutrition",
+  "topic": "Hormones and menopause",
+  "cause": "Men's hormones",
+  "start": 59
+ },
+ {
+  "ep": 13,
+  "vid": "7xtdhSlX8Xo",
+  "title": "Men's Nutrition Playbook for Midlife",
+  "page": "/podcast/episode-13-origin-nutrition",
+  "topic": "Hormones and menopause",
+  "cause": "Hormones and weight",
+  "start": 2762
+ },
+ {
+  "ep": 13,
+  "vid": "7xtdhSlX8Xo",
+  "title": "Men's Nutrition Playbook for Midlife",
+  "page": "/podcast/episode-13-origin-nutrition",
+  "topic": "Nutrition and supplements",
+  "cause": "Protein",
+  "start": 68
+ },
+ {
+  "ep": 13,
+  "vid": "7xtdhSlX8Xo",
+  "title": "Men's Nutrition Playbook for Midlife",
+  "page": "/podcast/episode-13-origin-nutrition",
+  "topic": "Nutrition and supplements",
+  "cause": "Sugar and processed food",
+  "start": 2490
+ },
+ {
+  "ep": 13,
+  "vid": "7xtdhSlX8Xo",
+  "title": "Men's Nutrition Playbook for Midlife",
+  "page": "/podcast/episode-13-origin-nutrition",
+  "topic": "Peptides and IV therapy",
+  "cause": "Peptides",
+  "start": 1269
+ },
+ {
+  "ep": 13,
+  "vid": "7xtdhSlX8Xo",
+  "title": "Men's Nutrition Playbook for Midlife",
+  "page": "/podcast/episode-13-origin-nutrition",
+  "topic": "Peptides and IV therapy",
+  "cause": "GLP-1s",
+  "start": 1269
+ },
+ {
+  "ep": 13,
+  "vid": "7xtdhSlX8Xo",
+  "title": "Men's Nutrition Playbook for Midlife",
+  "page": "/podcast/episode-13-origin-nutrition",
+  "topic": "Weight and metabolism",
+  "cause": "GLP-1s",
+  "start": 1269
+ },
+ {
+  "ep": 13,
+  "vid": "7xtdhSlX8Xo",
+  "title": "Men's Nutrition Playbook for Midlife",
+  "page": "/podcast/episode-13-origin-nutrition",
+  "topic": "Weight and metabolism",
+  "cause": "Insulin and blood sugar",
+  "start": 2817
+ },
+ {
+  "ep": 13,
+  "vid": "7xtdhSlX8Xo",
+  "title": "Men's Nutrition Playbook for Midlife",
+  "page": "/podcast/episode-13-origin-nutrition",
+  "topic": "Weight and metabolism",
+  "cause": "Muscle and protein",
+  "start": 68
+ },
+ {
+  "ep": 14,
+  "vid": "vj9j21yUEuc",
+  "title": "Dry Needling, Root Cause PT, and Why Your Pain Keeps Coming Back",
+  "page": "/podcast/episode-14-empoweru",
+  "topic": "Fitness and strength",
+  "cause": "Fitness and strength",
+  "start": 429
+ },
+ {
+  "ep": 14,
+  "vid": "vj9j21yUEuc",
+  "title": "Dry Needling, Root Cause PT, and Why Your Pain Keeps Coming Back",
+  "page": "/podcast/episode-14-empoweru",
+  "topic": "Pain, injury and recovery",
+  "cause": "Injury and surgery recovery",
+  "start": 209
+ },
+ {
+  "ep": 14,
+  "vid": "vj9j21yUEuc",
+  "title": "Dry Needling, Root Cause PT, and Why Your Pain Keeps Coming Back",
+  "page": "/podcast/episode-14-empoweru",
+  "topic": "Pain, injury and recovery",
+  "cause": "Dry needling and PT",
+  "start": 64
+ },
+ {
+  "ep": 15,
+  "vid": "dfVzxYkmN7w",
+  "title": "Why Your GLP-1 Stops Working",
+  "page": "/podcast/episode-15-midlife-modern-woman",
+  "topic": "Hormones and menopause",
+  "cause": "Perimenopause and menopause",
+  "start": 515
+ },
+ {
+  "ep": 15,
+  "vid": "dfVzxYkmN7w",
+  "title": "Why Your GLP-1 Stops Working",
+  "page": "/podcast/episode-15-midlife-modern-woman",
+  "topic": "Hormones and menopause",
+  "cause": "Estrogen and progesterone",
+  "start": 1139
+ },
+ {
+  "ep": 15,
+  "vid": "dfVzxYkmN7w",
+  "title": "Why Your GLP-1 Stops Working",
+  "page": "/podcast/episode-15-midlife-modern-woman",
+  "topic": "Hormones and menopause",
+  "cause": "Cortisol and stress",
+  "start": 1143
+ },
+ {
+  "ep": 15,
+  "vid": "dfVzxYkmN7w",
+  "title": "Why Your GLP-1 Stops Working",
+  "page": "/podcast/episode-15-midlife-modern-woman",
+  "topic": "Hormones and menopause",
+  "cause": "Thyroid",
+  "start": 638
+ },
+ {
+  "ep": 15,
+  "vid": "dfVzxYkmN7w",
+  "title": "Why Your GLP-1 Stops Working",
+  "page": "/podcast/episode-15-midlife-modern-woman",
+  "topic": "Hormones and menopause",
+  "cause": "Hormone testing",
+  "start": 532
+ },
+ {
+  "ep": 15,
+  "vid": "dfVzxYkmN7w",
+  "title": "Why Your GLP-1 Stops Working",
+  "page": "/podcast/episode-15-midlife-modern-woman",
+  "topic": "Hormones and menopause",
+  "cause": "Hormones and weight",
+  "start": 1146
+ },
+ {
+  "ep": 15,
+  "vid": "dfVzxYkmN7w",
+  "title": "Why Your GLP-1 Stops Working",
+  "page": "/podcast/episode-15-midlife-modern-woman",
+  "topic": "Nutrition and supplements",
+  "cause": "Supplements",
+  "start": 1296
+ },
+ {
+  "ep": 15,
+  "vid": "dfVzxYkmN7w",
+  "title": "Why Your GLP-1 Stops Working",
+  "page": "/podcast/episode-15-midlife-modern-woman",
+  "topic": "Peptides and IV therapy",
+  "cause": "Peptides",
+  "start": 1912
+ },
+ {
+  "ep": 15,
+  "vid": "dfVzxYkmN7w",
+  "title": "Why Your GLP-1 Stops Working",
+  "page": "/podcast/episode-15-midlife-modern-woman",
+  "topic": "Peptides and IV therapy",
+  "cause": "GLP-1s",
+  "start": 924
+ },
+ {
+  "ep": 15,
+  "vid": "dfVzxYkmN7w",
+  "title": "Why Your GLP-1 Stops Working",
+  "page": "/podcast/episode-15-midlife-modern-woman",
+  "topic": "Weight and metabolism",
+  "cause": "GLP-1s",
+  "start": 924
+ },
+ {
+  "ep": 15,
+  "vid": "dfVzxYkmN7w",
+  "title": "Why Your GLP-1 Stops Working",
+  "page": "/podcast/episode-15-midlife-modern-woman",
+  "topic": "Weight and metabolism",
+  "cause": "Insulin and blood sugar",
+  "start": 1146
+ },
+ {
+  "ep": 15,
+  "vid": "dfVzxYkmN7w",
+  "title": "Why Your GLP-1 Stops Working",
+  "page": "/podcast/episode-15-midlife-modern-woman",
+  "topic": "Weight and metabolism",
+  "cause": "Cortisol and stress",
+  "start": 1143
+ },
+ {
+  "ep": 15,
+  "vid": "dfVzxYkmN7w",
+  "title": "Why Your GLP-1 Stops Working",
+  "page": "/podcast/episode-15-midlife-modern-woman",
+  "topic": "Weight and metabolism",
+  "cause": "Muscle and protein",
+  "start": 2266
+ },
+ {
+  "ep": 15,
+  "vid": "dfVzxYkmN7w",
+  "title": "Why Your GLP-1 Stops Working",
+  "page": "/podcast/episode-15-midlife-modern-woman",
+  "topic": "Weight and metabolism",
+  "cause": "Hormones and menopause",
+  "start": 1139
+ },
+ {
+  "ep": 16,
+  "vid": "5JlVBCY7geg",
+  "title": "Hearing Loss in Pregnancy",
+  "page": "/podcast/episode-16-baker-audiology",
+  "topic": "Birth and postpartum",
+  "cause": "Pregnancy",
+  "start": 495
+ },
+ {
+  "ep": 16,
+  "vid": "5JlVBCY7geg",
+  "title": "Hearing Loss in Pregnancy",
+  "page": "/podcast/episode-16-baker-audiology",
+  "topic": "Hearing and tinnitus",
+  "cause": "Sudden hearing loss",
+  "start": 1871
+ },
+ {
+  "ep": 16,
+  "vid": "5JlVBCY7geg",
+  "title": "Hearing Loss in Pregnancy",
+  "page": "/podcast/episode-16-baker-audiology",
+  "topic": "Hearing and tinnitus",
+  "cause": "Hearing changes and testing",
+  "start": 972
+ },
+ {
+  "ep": 16,
+  "vid": "5JlVBCY7geg",
+  "title": "Hearing Loss in Pregnancy",
+  "page": "/podcast/episode-16-baker-audiology",
+  "topic": "Hearing and tinnitus",
+  "cause": "Hearing aids and AirPods",
+  "start": 109
+ },
+ {
+  "ep": 16,
+  "vid": "5JlVBCY7geg",
+  "title": "Hearing Loss in Pregnancy",
+  "page": "/podcast/episode-16-baker-audiology",
+  "topic": "Hearing and tinnitus",
+  "cause": "Tinnitus",
+  "start": 664
+ },
+ {
+  "ep": 16,
+  "vid": "5JlVBCY7geg",
+  "title": "Hearing Loss in Pregnancy",
+  "page": "/podcast/episode-16-baker-audiology",
+  "topic": "Hearing and tinnitus",
+  "cause": "Hearing and the brain",
+  "start": 97
+ },
+ {
+  "ep": 16,
+  "vid": "5JlVBCY7geg",
+  "title": "Hearing Loss in Pregnancy",
+  "page": "/podcast/episode-16-baker-audiology",
+  "topic": "Hearing and tinnitus",
+  "cause": "Hormones and hearing",
+  "start": 495
+ },
+ {
+  "ep": 17,
+  "vid": "bp_z8qcFV6M",
+  "title": "Reverse Peripheral Neuropathy: 6 Things Your Nerves Need",
+  "page": "/podcast/episode-17-stenzel-chiropractic",
+  "topic": "Neuropathy and nerve health",
+  "cause": "Diabetes and blood sugar",
+  "start": 524
+ },
+ {
+  "ep": 17,
+  "vid": "bp_z8qcFV6M",
+  "title": "Reverse Peripheral Neuropathy: 6 Things Your Nerves Need",
+  "page": "/podcast/episode-17-stenzel-chiropractic",
+  "topic": "Neuropathy and nerve health",
+  "cause": "Nutrients and supplements",
+  "start": 1527
+ },
+ {
+  "ep": 17,
+  "vid": "bp_z8qcFV6M",
+  "title": "Reverse Peripheral Neuropathy: 6 Things Your Nerves Need",
+  "page": "/podcast/episode-17-stenzel-chiropractic",
+  "topic": "Neuropathy and nerve health",
+  "cause": "At-home therapies",
+  "start": 2348
+ },
+ {
+  "ep": 17,
+  "vid": "bp_z8qcFV6M",
+  "title": "Reverse Peripheral Neuropathy: 6 Things Your Nerves Need",
+  "page": "/podcast/episode-17-stenzel-chiropractic",
+  "topic": "Neuropathy and nerve health",
+  "cause": "Medications",
+  "start": 1072
+ },
+ {
+  "ep": 17,
+  "vid": "bp_z8qcFV6M",
+  "title": "Reverse Peripheral Neuropathy: 6 Things Your Nerves Need",
+  "page": "/podcast/episode-17-stenzel-chiropractic",
+  "topic": "Neuropathy and nerve health",
+  "cause": "Chemo and nerve damage",
+  "start": 530
+ },
+ {
+  "ep": 17,
+  "vid": "bp_z8qcFV6M",
+  "title": "Reverse Peripheral Neuropathy: 6 Things Your Nerves Need",
+  "page": "/podcast/episode-17-stenzel-chiropractic",
+  "topic": "Nutrition and supplements",
+  "cause": "Fiber and gut",
+  "start": 2293
+ },
+ {
+  "ep": 17,
+  "vid": "bp_z8qcFV6M",
+  "title": "Reverse Peripheral Neuropathy: 6 Things Your Nerves Need",
+  "page": "/podcast/episode-17-stenzel-chiropractic",
+  "topic": "Nutrition and supplements",
+  "cause": "Supplements",
+  "start": 2000
+ },
+ {
+  "ep": 17,
+  "vid": "bp_z8qcFV6M",
+  "title": "Reverse Peripheral Neuropathy: 6 Things Your Nerves Need",
+  "page": "/podcast/episode-17-stenzel-chiropractic",
+  "topic": "Nutrition and supplements",
+  "cause": "Sugar and processed food",
+  "start": 2335
+ },
+ {
+  "ep": 17,
+  "vid": "bp_z8qcFV6M",
+  "title": "Reverse Peripheral Neuropathy: 6 Things Your Nerves Need",
+  "page": "/podcast/episode-17-stenzel-chiropractic",
+  "topic": "Peptides and IV therapy",
+  "cause": "Peptides",
+  "start": 1744
+ },
+ {
+  "ep": 17,
+  "vid": "bp_z8qcFV6M",
+  "title": "Reverse Peripheral Neuropathy: 6 Things Your Nerves Need",
+  "page": "/podcast/episode-17-stenzel-chiropractic",
+  "topic": "Peptides and IV therapy",
+  "cause": "NAD+",
+  "start": 1527
+ },
+ {
+  "ep": 17,
+  "vid": "bp_z8qcFV6M",
+  "title": "Reverse Peripheral Neuropathy: 6 Things Your Nerves Need",
+  "page": "/podcast/episode-17-stenzel-chiropractic",
+  "topic": "Peptides and IV therapy",
+  "cause": "GLP-1s",
+  "start": 1688
+ },
+ {
+  "ep": 18,
+  "vid": "OTmsH6baDoY",
+  "title": "When Is a Facial More Than a Facial?",
+  "page": "/podcast/episode-18-radiance-day-spa",
+  "topic": "Skin and aesthetics",
+  "cause": "Facials",
+  "start": 239
+ },
+ {
+  "ep": 18,
+  "vid": "OTmsH6baDoY",
+  "title": "When Is a Facial More Than a Facial?",
+  "page": "/podcast/episode-18-radiance-day-spa",
+  "topic": "Skin and aesthetics",
+  "cause": "Skincare routine",
+  "start": 797
+ },
+ {
+  "ep": 18,
+  "vid": "OTmsH6baDoY",
+  "title": "When Is a Facial More Than a Facial?",
+  "page": "/podcast/episode-18-radiance-day-spa",
+  "topic": "Skin and aesthetics",
+  "cause": "Stress and skin",
+  "start": 81
+ },
+ {
+  "ep": 18,
+  "vid": "OTmsH6baDoY",
+  "title": "When Is a Facial More Than a Facial?",
+  "page": "/podcast/episode-18-radiance-day-spa",
+  "topic": "Stress, burnout and nervous system",
+  "cause": "Nervous system reset",
+  "start": 81
+ },
+ {
+  "ep": 19,
+  "vid": "TgCB9fAatbY",
+  "title": "55 Years in Supplements: The 5 We Take Daily",
+  "page": "/podcast/episode-19-wayne-marys-supplements",
+  "topic": "Nutrition and supplements",
+  "cause": "Protein",
+  "start": 2750
+ },
+ {
+  "ep": 19,
+  "vid": "TgCB9fAatbY",
+  "title": "55 Years in Supplements: The 5 We Take Daily",
+  "page": "/podcast/episode-19-wayne-marys-supplements",
+  "topic": "Nutrition and supplements",
+  "cause": "Supplements",
+  "start": 94
+ },
+ {
+  "ep": 19,
+  "vid": "TgCB9fAatbY",
+  "title": "55 Years in Supplements: The 5 We Take Daily",
+  "page": "/podcast/episode-19-wayne-marys-supplements",
+  "topic": "Nutrition and supplements",
+  "cause": "B vitamins and MTHFR",
+  "start": 1437
+ },
+ {
+  "ep": 19,
+  "vid": "TgCB9fAatbY",
+  "title": "55 Years in Supplements: The 5 We Take Daily",
+  "page": "/podcast/episode-19-wayne-marys-supplements",
+  "topic": "Trouble sleeping",
+  "cause": "Stress and cortisol",
+  "start": 475
+ },
+ {
+  "ep": 19,
+  "vid": "TgCB9fAatbY",
+  "title": "55 Years in Supplements: The 5 We Take Daily",
+  "page": "/podcast/episode-19-wayne-marys-supplements",
+  "topic": "Trouble sleeping",
+  "cause": "Supplements for sleep",
+  "start": 98
+ },
+ {
+  "ep": 20,
+  "vid": "kCv8IcykGPQ",
+  "title": "If You're Having Scary Thoughts About Your Baby",
+  "page": "/podcast/episode-20-perinatal-mental-health",
+  "topic": "Babies and kids",
+  "cause": "Parent mental health",
+  "start": 344
+ },
+ {
+  "ep": 20,
+  "vid": "kCv8IcykGPQ",
+  "title": "If You're Having Scary Thoughts About Your Baby",
+  "page": "/podcast/episode-20-perinatal-mental-health",
+  "topic": "Birth and postpartum",
+  "cause": "Postpartum mental health",
+  "start": 344
+ },
+ {
+  "ep": 20,
+  "vid": "kCv8IcykGPQ",
+  "title": "If You're Having Scary Thoughts About Your Baby",
+  "page": "/podcast/episode-20-perinatal-mental-health",
+  "topic": "Birth and postpartum",
+  "cause": "Pregnancy",
+  "start": 350
+ },
+ {
+  "ep": 20,
+  "vid": "kCv8IcykGPQ",
+  "title": "If You're Having Scary Thoughts About Your Baby",
+  "page": "/podcast/episode-20-perinatal-mental-health",
+  "topic": "Mental health and anxiety",
+  "cause": "Anxiety and depression",
+  "start": 340
+ },
+ {
+  "ep": 20,
+  "vid": "kCv8IcykGPQ",
+  "title": "If You're Having Scary Thoughts About Your Baby",
+  "page": "/podcast/episode-20-perinatal-mental-health",
+  "topic": "Mental health and anxiety",
+  "cause": "Therapy options",
+  "start": 106
+ },
+ {
+  "ep": 20,
+  "vid": "kCv8IcykGPQ",
+  "title": "If You're Having Scary Thoughts About Your Baby",
+  "page": "/podcast/episode-20-perinatal-mental-health",
+  "topic": "Mental health and anxiety",
+  "cause": "Trauma",
+  "start": 745
+ },
+ {
+  "ep": 20,
+  "vid": "kCv8IcykGPQ",
+  "title": "If You're Having Scary Thoughts About Your Baby",
+  "page": "/podcast/episode-20-perinatal-mental-health",
+  "topic": "Mental health and anxiety",
+  "cause": "After having a baby",
+  "start": 344
+ },
+ {
+  "ep": 21,
+  "vid": "y68vEuFRmnw",
+  "title": "Why You Don't Need to Sweat to Get Stronger After 40",
+  "page": "/podcast/episode-21-functional-fitness-over-40",
+  "topic": "Fitness and strength",
+  "cause": "Strength training",
+  "start": 1233
+ },
+ {
+  "ep": 21,
+  "vid": "y68vEuFRmnw",
+  "title": "Why You Don't Need to Sweat to Get Stronger After 40",
+  "page": "/podcast/episode-21-functional-fitness-over-40",
+  "topic": "Fitness and strength",
+  "cause": "Mobility",
+  "start": 502
+ },
+ {
+  "ep": 21,
+  "vid": "y68vEuFRmnw",
+  "title": "Why You Don't Need to Sweat to Get Stronger After 40",
+  "page": "/podcast/episode-21-functional-fitness-over-40",
+  "topic": "Longevity and aging well",
+  "cause": "Strength with age",
+  "start": 151
+ },
+ {
+  "ep": 21,
+  "vid": "y68vEuFRmnw",
+  "title": "Why You Don't Need to Sweat to Get Stronger After 40",
+  "page": "/podcast/episode-21-functional-fitness-over-40",
+  "topic": "Pain, injury and recovery",
+  "cause": "Back and neck",
+  "start": 482
+ },
+ {
+  "ep": 21,
+  "vid": "y68vEuFRmnw",
+  "title": "Why You Don't Need to Sweat to Get Stronger After 40",
+  "page": "/podcast/episode-21-functional-fitness-over-40",
+  "topic": "Pain, injury and recovery",
+  "cause": "Injury and surgery recovery",
+  "start": 426
+ },
+ {
+  "ep": 22,
+  "vid": "9yao7aqX_ak",
+  "title": "Sober 28 Years: You Don't Have to Hit Rock Bottom",
+  "page": "/podcast/episode-22-tallgrass-recovery",
+  "topic": "Addiction and recovery",
+  "cause": "Alcohol",
+  "start": 160
+ },
+ {
+  "ep": 22,
+  "vid": "9yao7aqX_ak",
+  "title": "Sober 28 Years: You Don't Have to Hit Rock Bottom",
+  "page": "/podcast/episode-22-tallgrass-recovery",
+  "topic": "Addiction and recovery",
+  "cause": "Drugs and street medicine",
+  "start": 747
+ },
+ {
+  "ep": 22,
+  "vid": "9yao7aqX_ak",
+  "title": "Sober 28 Years: You Don't Have to Hit Rock Bottom",
+  "page": "/podcast/episode-22-tallgrass-recovery",
+  "topic": "Addiction and recovery",
+  "cause": "12 steps and support",
+  "start": 157
+ },
+ {
+  "ep": 22,
+  "vid": "9yao7aqX_ak",
+  "title": "Sober 28 Years: You Don't Have to Hit Rock Bottom",
+  "page": "/podcast/episode-22-tallgrass-recovery",
+  "topic": "Spiritual health",
+  "cause": "Faith and prayer",
+  "start": 1022
+ },
+ {
+  "ep": 22,
+  "vid": "9yao7aqX_ak",
+  "title": "Sober 28 Years: You Don't Have to Hit Rock Bottom",
+  "page": "/podcast/episode-22-tallgrass-recovery",
+  "topic": "Spiritual health",
+  "cause": "Somatic healing",
+  "start": 2747
+ },
+ {
+  "ep": 23,
+  "vid": "rPVBvxhgshc",
+  "title": "Everybody Wants It Until the Alarm Goes Off",
+  "page": "/podcast/episode-23-mega-strong-fitness",
+  "topic": "Fitness and strength",
+  "cause": "Strength training",
+  "start": 494
+ },
+ {
+  "ep": 23,
+  "vid": "rPVBvxhgshc",
+  "title": "Everybody Wants It Until the Alarm Goes Off",
+  "page": "/podcast/episode-23-mega-strong-fitness",
+  "topic": "Fitness and strength",
+  "cause": "Motivation",
+  "start": 399
+ },
+ {
+  "ep": 23,
+  "vid": "rPVBvxhgshc",
+  "title": "Everybody Wants It Until the Alarm Goes Off",
+  "page": "/podcast/episode-23-mega-strong-fitness",
+  "topic": "Nutrition and supplements",
+  "cause": "Nutrition and supplements",
+  "start": 1271
+ },
+ {
+  "ep": 24,
+  "vid": "9FoesRYDq1g",
+  "title": "Your Brain Is Working Overtime (And You Don't Even Know It)",
+  "page": "/podcast/episode-24-audiology-associates",
+  "topic": "Alzheimer's and dementia",
+  "cause": "Hearing and memory",
+  "start": 63
+ },
+ {
+  "ep": 24,
+  "vid": "9FoesRYDq1g",
+  "title": "Your Brain Is Working Overtime (And You Don't Even Know It)",
+  "page": "/podcast/episode-24-audiology-associates",
+  "topic": "Hearing and tinnitus",
+  "cause": "Hearing changes and testing",
+  "start": 206
+ },
+ {
+  "ep": 24,
+  "vid": "9FoesRYDq1g",
+  "title": "Your Brain Is Working Overtime (And You Don't Even Know It)",
+  "page": "/podcast/episode-24-audiology-associates",
+  "topic": "Hearing and tinnitus",
+  "cause": "Hearing aids and AirPods",
+  "start": 93
+ },
+ {
+  "ep": 24,
+  "vid": "9FoesRYDq1g",
+  "title": "Your Brain Is Working Overtime (And You Don't Even Know It)",
+  "page": "/podcast/episode-24-audiology-associates",
+  "topic": "Hearing and tinnitus",
+  "cause": "Tinnitus",
+  "start": 67
+ },
+ {
+  "ep": 24,
+  "vid": "9FoesRYDq1g",
+  "title": "Your Brain Is Working Overtime (And You Don't Even Know It)",
+  "page": "/podcast/episode-24-audiology-associates",
+  "topic": "Hearing and tinnitus",
+  "cause": "Hearing and the brain",
+  "start": 46
+ },
+ {
+  "ep": 24,
+  "vid": "9FoesRYDq1g",
+  "title": "Your Brain Is Working Overtime (And You Don't Even Know It)",
+  "page": "/podcast/episode-24-audiology-associates",
+  "topic": "Hearing and tinnitus",
+  "cause": "Hormones and hearing",
+  "start": 55
+ },
+ {
+  "ep": 24,
+  "vid": "9FoesRYDq1g",
+  "title": "Your Brain Is Working Overtime (And You Don't Even Know It)",
+  "page": "/podcast/episode-24-audiology-associates",
+  "topic": "Hormones and menopause",
+  "cause": "Perimenopause and menopause",
+  "start": 55
+ },
+ {
+  "ep": 24,
+  "vid": "9FoesRYDq1g",
+  "title": "Your Brain Is Working Overtime (And You Don't Even Know It)",
+  "page": "/podcast/episode-24-audiology-associates",
+  "topic": "Hormones and menopause",
+  "cause": "Estrogen and progesterone",
+  "start": 60
+ },
+ {
+  "ep": 24,
+  "vid": "9FoesRYDq1g",
+  "title": "Your Brain Is Working Overtime (And You Don't Even Know It)",
+  "page": "/podcast/episode-24-audiology-associates",
+  "topic": "Hormones and menopause",
+  "cause": "Hormone testing",
+  "start": 292
+ },
+ {
+  "ep": 25,
+  "vid": "HVawVUStJR4",
+  "title": "Two Pastors Reveal What Real Spiritual Health Looks Like",
+  "page": "/podcast/episode-25-spiritual-health",
+  "topic": "Mental health and anxiety",
+  "cause": "Anxiety and depression",
+  "start": 3141
+ },
+ {
+  "ep": 25,
+  "vid": "HVawVUStJR4",
+  "title": "Two Pastors Reveal What Real Spiritual Health Looks Like",
+  "page": "/podcast/episode-25-spiritual-health",
+  "topic": "Mental health and anxiety",
+  "cause": "Therapy options",
+  "start": 2365
+ },
+ {
+  "ep": 25,
+  "vid": "HVawVUStJR4",
+  "title": "Two Pastors Reveal What Real Spiritual Health Looks Like",
+  "page": "/podcast/episode-25-spiritual-health",
+  "topic": "Spiritual health",
+  "cause": "Faith and prayer",
+  "start": 72
+ },
+ {
+  "ep": 25,
+  "vid": "HVawVUStJR4",
+  "title": "Two Pastors Reveal What Real Spiritual Health Looks Like",
+  "page": "/podcast/episode-25-spiritual-health",
+  "topic": "Spiritual health",
+  "cause": "Somatic healing",
+  "start": 2979
+ },
+ {
+  "ep": 26,
+  "vid": "o-rrtVsfpuI",
+  "title": "Why Salt Won't Fix POTS",
+  "page": "/podcast/episode-26-pots-dysautonomia",
+  "topic": "Mental health and anxiety",
+  "cause": "Anxiety and depression",
+  "start": 210
+ },
+ {
+  "ep": 26,
+  "vid": "o-rrtVsfpuI",
+  "title": "Why Salt Won't Fix POTS",
+  "page": "/podcast/episode-26-pots-dysautonomia",
+  "topic": "Mental health and anxiety",
+  "cause": "Therapy options",
+  "start": 1157
+ },
+ {
+  "ep": 26,
+  "vid": "o-rrtVsfpuI",
+  "title": "Why Salt Won't Fix POTS",
+  "page": "/podcast/episode-26-pots-dysautonomia",
+  "topic": "POTS, long COVID and fatigue",
+  "cause": "POTS",
+  "start": 175
+ },
+ {
+  "ep": 26,
+  "vid": "o-rrtVsfpuI",
+  "title": "Why Salt Won't Fix POTS",
+  "page": "/podcast/episode-26-pots-dysautonomia",
+  "topic": "POTS, long COVID and fatigue",
+  "cause": "Long COVID",
+  "start": 612
+ },
+ {
+  "ep": 26,
+  "vid": "o-rrtVsfpuI",
+  "title": "Why Salt Won't Fix POTS",
+  "page": "/podcast/episode-26-pots-dysautonomia",
+  "topic": "POTS, long COVID and fatigue",
+  "cause": "Brain and nervous system",
+  "start": 209
+ },
+ {
+  "ep": 26,
+  "vid": "o-rrtVsfpuI",
+  "title": "Why Salt Won't Fix POTS",
+  "page": "/podcast/episode-26-pots-dysautonomia",
+  "topic": "Stress, burnout and nervous system",
+  "cause": "Nervous system reset",
+  "start": 580
  },
  {
   "ep": 27,
   "vid": "oVq3QjT-ZKY",
   "title": "Metabolic Health After 40: The 5 Numbers That Matter",
+  "page": "/podcast/episode-27-metabolic-health",
+  "topic": "Fitness and strength",
+  "cause": "Strength training",
+  "start": 1506
+ },
+ {
+  "ep": 27,
+  "vid": "oVq3QjT-ZKY",
+  "title": "Metabolic Health After 40: The 5 Numbers That Matter",
+  "page": "/podcast/episode-27-metabolic-health",
+  "topic": "Fitness and strength",
+  "cause": "Motivation",
+  "start": 1353
+ },
+ {
+  "ep": 27,
+  "vid": "oVq3QjT-ZKY",
+  "title": "Metabolic Health After 40: The 5 Numbers That Matter",
+  "page": "/podcast/episode-27-metabolic-health",
   "topic": "Hormones and menopause",
-  "cause": "Menopause and metabolism",
-  "start": 1515,
-  "page": "/podcast/episode-27-metabolic-health"
+  "cause": "Testosterone",
+  "start": 1629
+ },
+ {
+  "ep": 27,
+  "vid": "oVq3QjT-ZKY",
+  "title": "Metabolic Health After 40: The 5 Numbers That Matter",
+  "page": "/podcast/episode-27-metabolic-health",
+  "topic": "Hormones and menopause",
+  "cause": "Estrogen and progesterone",
+  "start": 1608
+ },
+ {
+  "ep": 27,
+  "vid": "oVq3QjT-ZKY",
+  "title": "Metabolic Health After 40: The 5 Numbers That Matter",
+  "page": "/podcast/episode-27-metabolic-health",
+  "topic": "Hormones and menopause",
+  "cause": "Hormone testing",
+  "start": 394
+ },
+ {
+  "ep": 27,
+  "vid": "oVq3QjT-ZKY",
+  "title": "Metabolic Health After 40: The 5 Numbers That Matter",
+  "page": "/podcast/episode-27-metabolic-health",
+  "topic": "Hormones and menopause",
+  "cause": "Hormones and weight",
+  "start": 609
+ },
+ {
+  "ep": 27,
+  "vid": "oVq3QjT-ZKY",
+  "title": "Metabolic Health After 40: The 5 Numbers That Matter",
+  "page": "/podcast/episode-27-metabolic-health",
+  "topic": "Nutrition and supplements",
+  "cause": "Protein",
+  "start": 1201
+ },
+ {
+  "ep": 27,
+  "vid": "oVq3QjT-ZKY",
+  "title": "Metabolic Health After 40: The 5 Numbers That Matter",
+  "page": "/podcast/episode-27-metabolic-health",
+  "topic": "Nutrition and supplements",
+  "cause": "Fiber and gut",
+  "start": 1397
+ },
+ {
+  "ep": 27,
+  "vid": "oVq3QjT-ZKY",
+  "title": "Metabolic Health After 40: The 5 Numbers That Matter",
+  "page": "/podcast/episode-27-metabolic-health",
+  "topic": "Nutrition and supplements",
+  "cause": "Supplements",
+  "start": 1337
+ },
+ {
+  "ep": 27,
+  "vid": "oVq3QjT-ZKY",
+  "title": "Metabolic Health After 40: The 5 Numbers That Matter",
+  "page": "/podcast/episode-27-metabolic-health",
+  "topic": "Nutrition and supplements",
+  "cause": "Sugar and processed food",
+  "start": 1163
+ },
+ {
+  "ep": 27,
+  "vid": "oVq3QjT-ZKY",
+  "title": "Metabolic Health After 40: The 5 Numbers That Matter",
+  "page": "/podcast/episode-27-metabolic-health",
+  "topic": "Weight and metabolism",
+  "cause": "GLP-1s",
+  "start": 1673
+ },
+ {
+  "ep": 27,
+  "vid": "oVq3QjT-ZKY",
+  "title": "Metabolic Health After 40: The 5 Numbers That Matter",
+  "page": "/podcast/episode-27-metabolic-health",
+  "topic": "Weight and metabolism",
+  "cause": "Insulin and blood sugar",
+  "start": 606
+ },
+ {
+  "ep": 27,
+  "vid": "oVq3QjT-ZKY",
+  "title": "Metabolic Health After 40: The 5 Numbers That Matter",
+  "page": "/podcast/episode-27-metabolic-health",
+  "topic": "Weight and metabolism",
+  "cause": "Muscle and protein",
+  "start": 936
+ },
+ {
+  "ep": 27,
+  "vid": "oVq3QjT-ZKY",
+  "title": "Metabolic Health After 40: The 5 Numbers That Matter",
+  "page": "/podcast/episode-27-metabolic-health",
+  "topic": "Weight and metabolism",
+  "cause": "Hormones and menopause",
+  "start": 930
  },
  {
   "ep": 28,
   "vid": "YKCONJTcqbc",
   "title": "Esthetician of 17 Years: Your Skincare Isn't the Problem",
+  "page": "/podcast/episode-28-skincare-routine",
+  "topic": "Peptides and IV therapy",
+  "cause": "Peptides",
+  "start": 824
+ },
+ {
+  "ep": 28,
+  "vid": "YKCONJTcqbc",
+  "title": "Esthetician of 17 Years: Your Skincare Isn't the Problem",
+  "page": "/podcast/episode-28-skincare-routine",
+  "topic": "Skin and aesthetics",
+  "cause": "Facials",
+  "start": 1431
+ },
+ {
+  "ep": 28,
+  "vid": "YKCONJTcqbc",
+  "title": "Esthetician of 17 Years: Your Skincare Isn't the Problem",
+  "page": "/podcast/episode-28-skincare-routine",
   "topic": "Skin and aesthetics",
   "cause": "Skincare routine",
-  "start": 77,
-  "page": "/podcast/episode-28-skincare-routine"
+  "start": 649
+ },
+ {
+  "ep": 28,
+  "vid": "YKCONJTcqbc",
+  "title": "Esthetician of 17 Years: Your Skincare Isn't the Problem",
+  "page": "/podcast/episode-28-skincare-routine",
+  "topic": "Skin and aesthetics",
+  "cause": "Peptides and collagen",
+  "start": 824
  },
  {
   "ep": 29,
   "vid": "dCItXNfc2VI",
   "title": "Nurse Tattoo Artist: Nipple Tattoo After Mastectomy",
+  "page": "/podcast/episode-29-areola-tattoo",
+  "topic": "Cancer support",
+  "cause": "During chemo",
+  "start": 1445
+ },
+ {
+  "ep": 29,
+  "vid": "dCItXNfc2VI",
+  "title": "Nurse Tattoo Artist: Nipple Tattoo After Mastectomy",
+  "page": "/podcast/episode-29-areola-tattoo",
   "topic": "Cancer support",
   "cause": "After breast cancer",
-  "start": 60,
-  "page": "/podcast/episode-29-areola-tattoo"
+  "start": 1381
  },
  {
   "ep": 29,
   "vid": "dCItXNfc2VI",
   "title": "Nurse Tattoo Artist: Nipple Tattoo After Mastectomy",
+  "page": "/podcast/episode-29-areola-tattoo",
   "topic": "Skin and aesthetics",
-  "cause": "Areola tattoo",
-  "start": 1679,
-  "page": "/podcast/episode-29-areola-tattoo"
+  "cause": "Tattoo and reconstruction",
+  "start": 1381
  },
  {
   "ep": 29,
   "vid": "dCItXNfc2VI",
   "title": "Nurse Tattoo Artist: Nipple Tattoo After Mastectomy",
+  "page": "/podcast/episode-29-areola-tattoo",
   "topic": "Women's health",
-  "cause": "Breast reconstruction",
-  "start": 1342,
-  "page": "/podcast/episode-29-areola-tattoo"
+  "cause": "Hormone testing",
+  "start": 1663
+ },
+ {
+  "ep": 29,
+  "vid": "dCItXNfc2VI",
+  "title": "Nurse Tattoo Artist: Nipple Tattoo After Mastectomy",
+  "page": "/podcast/episode-29-areola-tattoo",
+  "topic": "Women's health",
+  "cause": "Breast health",
+  "start": 1735
  },
  {
   "ep": 30,
   "vid": "d6FRaDMNSrU",
   "title": "THC Drinks Explained: What's In Your Can",
+  "page": "/podcast/episode-30-hightail",
+  "topic": "Addiction and recovery",
+  "cause": "Alcohol",
+  "start": 233
+ },
+ {
+  "ep": 30,
+  "vid": "d6FRaDMNSrU",
+  "title": "THC Drinks Explained: What's In Your Can",
+  "page": "/podcast/episode-30-hightail",
+  "topic": "Addiction and recovery",
+  "cause": "Drugs and street medicine",
+  "start": 959
+ },
+ {
+  "ep": 30,
+  "vid": "d6FRaDMNSrU",
+  "title": "THC Drinks Explained: What's In Your Can",
+  "page": "/podcast/episode-30-hightail",
   "topic": "Addiction and recovery",
   "cause": "Drinking less",
-  "start": 248,
-  "page": "/podcast/episode-30-hightail"
+  "start": 383
  },
  {
   "ep": 31,
   "vid": "-A7lhpX7Ly4",
   "title": "Using AirPods for Hearing Loss",
+  "page": "/podcast/episode-31-airpods-hearing-aids",
+  "topic": "Hearing and tinnitus",
+  "cause": "Hearing changes and testing",
+  "start": 158
+ },
+ {
+  "ep": 31,
+  "vid": "-A7lhpX7Ly4",
+  "title": "Using AirPods for Hearing Loss",
+  "page": "/podcast/episode-31-airpods-hearing-aids",
   "topic": "Hearing and tinnitus",
   "cause": "Hearing aids and AirPods",
-  "start": 94,
-  "page": "/podcast/episode-31-airpods-hearing-aids"
+  "start": 84
+ },
+ {
+  "ep": 31,
+  "vid": "-A7lhpX7Ly4",
+  "title": "Using AirPods for Hearing Loss",
+  "page": "/podcast/episode-31-airpods-hearing-aids",
+  "topic": "Hearing and tinnitus",
+  "cause": "Hearing and the brain",
+  "start": 666
  },
  {
   "ep": 32,
   "vid": "EdgkR-5vcFI",
   "title": "Why You Can't Sleep and How to Fix It on Any Shift",
+  "page": "/podcast/episode-32-sleep",
   "topic": "Trouble sleeping",
-  "cause": "Insomnia, apnea and shift work",
-  "start": 94,
-  "page": "/podcast/episode-32-sleep"
+  "cause": "Insomnia",
+  "start": 1762
+ },
+ {
+  "ep": 32,
+  "vid": "EdgkR-5vcFI",
+  "title": "Why You Can't Sleep and How to Fix It on Any Shift",
+  "page": "/podcast/episode-32-sleep",
+  "topic": "Trouble sleeping",
+  "cause": "Sleep apnea",
+  "start": 141
+ },
+ {
+  "ep": 32,
+  "vid": "EdgkR-5vcFI",
+  "title": "Why You Can't Sleep and How to Fix It on Any Shift",
+  "page": "/podcast/episode-32-sleep",
+  "topic": "Trouble sleeping",
+  "cause": "Shift work and body clock",
+  "start": 125
+ },
+ {
+  "ep": 32,
+  "vid": "EdgkR-5vcFI",
+  "title": "Why You Can't Sleep and How to Fix It on Any Shift",
+  "page": "/podcast/episode-32-sleep",
+  "topic": "Trouble sleeping",
+  "cause": "Supplements for sleep",
+  "start": 2488
  },
  {
   "ep": 33,
   "vid": "twuEEWr9904",
   "title": "$80 a Month, Unlimited Visits: Direct Primary Care",
+  "page": "/podcast/episode-33-direct-primary-care",
+  "topic": "Healthcare costs and access",
+  "cause": "Insurance and Medicare",
+  "start": 395
+ },
+ {
+  "ep": 33,
+  "vid": "twuEEWr9904",
+  "title": "$80 a Month, Unlimited Visits: Direct Primary Care",
+  "page": "/podcast/episode-33-direct-primary-care",
   "topic": "Healthcare costs and access",
   "cause": "Direct primary care",
-  "start": 60,
-  "page": "/podcast/episode-33-direct-primary-care"
+  "start": 60
  },
  {
   "ep": 34,
   "vid": "ar5gD-9_b54",
   "title": "\"I Went to Hell in a Ketamine Session\"",
+  "page": "/podcast/episode-34-ketamine-assisted-therapy",
   "topic": "Mental health and anxiety",
-  "cause": "Ketamine therapy",
-  "start": 131,
-  "page": "/podcast/episode-34-ketamine-assisted-therapy"
+  "cause": "Anxiety and depression",
+  "start": 1520
+ },
+ {
+  "ep": 34,
+  "vid": "ar5gD-9_b54",
+  "title": "\"I Went to Hell in a Ketamine Session\"",
+  "page": "/podcast/episode-34-ketamine-assisted-therapy",
+  "topic": "Mental health and anxiety",
+  "cause": "Therapy options",
+  "start": 157
+ },
+ {
+  "ep": 34,
+  "vid": "ar5gD-9_b54",
+  "title": "\"I Went to Hell in a Ketamine Session\"",
+  "page": "/podcast/episode-34-ketamine-assisted-therapy",
+  "topic": "Mental health and anxiety",
+  "cause": "Ketamine and psychedelics",
+  "start": 178
+ },
+ {
+  "ep": 34,
+  "vid": "ar5gD-9_b54",
+  "title": "\"I Went to Hell in a Ketamine Session\"",
+  "page": "/podcast/episode-34-ketamine-assisted-therapy",
+  "topic": "Mental health and anxiety",
+  "cause": "Trauma",
+  "start": 226
  },
  {
   "ep": 35,
   "vid": "4HTjZjSzLbU",
   "title": "MTHFR: Your Methylated B Vitamin Could Be Making You Worse",
+  "page": "/podcast/episode-35-mthfr-methylation",
   "topic": "Nutrition and supplements",
-  "cause": "MTHFR and B vitamins",
-  "start": 247,
-  "page": "/podcast/episode-35-mthfr-methylation"
+  "cause": "Fiber and gut",
+  "start": 1759
+ },
+ {
+  "ep": 35,
+  "vid": "4HTjZjSzLbU",
+  "title": "MTHFR: Your Methylated B Vitamin Could Be Making You Worse",
+  "page": "/podcast/episode-35-mthfr-methylation",
+  "topic": "Nutrition and supplements",
+  "cause": "Supplements",
+  "start": 1501
+ },
+ {
+  "ep": 35,
+  "vid": "4HTjZjSzLbU",
+  "title": "MTHFR: Your Methylated B Vitamin Could Be Making You Worse",
+  "page": "/podcast/episode-35-mthfr-methylation",
+  "topic": "Nutrition and supplements",
+  "cause": "B vitamins and MTHFR",
+  "start": 95
  },
  {
   "ep": 36,
   "vid": "9bkNjH61hRY",
   "title": "The Most Common Pelvic Floor Fix Is Making It Worse",
+  "page": "/podcast/episode-36-well-balanced-pt",
+  "topic": "Birth and postpartum",
+  "cause": "Pregnancy",
+  "start": 188
+ },
+ {
+  "ep": 36,
+  "vid": "9bkNjH61hRY",
+  "title": "The Most Common Pelvic Floor Fix Is Making It Worse",
+  "page": "/podcast/episode-36-well-balanced-pt",
+  "topic": "Birth and postpartum",
+  "cause": "Body recovery",
+  "start": 322
+ },
+ {
+  "ep": 36,
+  "vid": "9bkNjH61hRY",
+  "title": "The Most Common Pelvic Floor Fix Is Making It Worse",
+  "page": "/podcast/episode-36-well-balanced-pt",
+  "topic": "Fitness and strength",
+  "cause": "Strength training",
+  "start": 301
+ },
+ {
+  "ep": 36,
+  "vid": "9bkNjH61hRY",
+  "title": "The Most Common Pelvic Floor Fix Is Making It Worse",
+  "page": "/podcast/episode-36-well-balanced-pt",
+  "topic": "Fitness and strength",
+  "cause": "Motivation",
+  "start": 2094
+ },
+ {
+  "ep": 36,
+  "vid": "9bkNjH61hRY",
+  "title": "The Most Common Pelvic Floor Fix Is Making It Worse",
+  "page": "/podcast/episode-36-well-balanced-pt",
+  "topic": "Fitness and strength",
+  "cause": "Mobility",
+  "start": 1384
+ },
+ {
+  "ep": 36,
+  "vid": "9bkNjH61hRY",
+  "title": "The Most Common Pelvic Floor Fix Is Making It Worse",
+  "page": "/podcast/episode-36-well-balanced-pt",
+  "topic": "Fitness and strength",
+  "cause": "Bone density",
+  "start": 1080
+ },
+ {
+  "ep": 36,
+  "vid": "9bkNjH61hRY",
+  "title": "The Most Common Pelvic Floor Fix Is Making It Worse",
+  "page": "/podcast/episode-36-well-balanced-pt",
+  "topic": "Pelvic floor",
+  "cause": "Bladder leaks",
+  "start": 346
+ },
+ {
+  "ep": 36,
+  "vid": "9bkNjH61hRY",
+  "title": "The Most Common Pelvic Floor Fix Is Making It Worse",
+  "page": "/podcast/episode-36-well-balanced-pt",
   "topic": "Pelvic floor",
   "cause": "Beyond Kegels",
-  "start": 102,
-  "page": "/podcast/episode-36-well-balanced-pt"
+  "start": 585
  },
  {
   "ep": 36,
   "vid": "9bkNjH61hRY",
   "title": "The Most Common Pelvic Floor Fix Is Making It Worse",
-  "topic": "Birth and postpartum",
+  "page": "/podcast/episode-36-well-balanced-pt",
+  "topic": "Pelvic floor",
   "cause": "Diastasis and postpartum",
-  "start": 923,
-  "page": "/podcast/episode-36-well-balanced-pt"
- },
- {
-  "ep": 36,
-  "vid": "9bkNjH61hRY",
-  "title": "The Most Common Pelvic Floor Fix Is Making It Worse",
-  "topic": "Fitness and strength",
-  "cause": "Lifting and bone density",
-  "start": 1719,
-  "page": "/podcast/episode-36-well-balanced-pt"
+  "start": 973
  },
  {
   "ep": 37,
   "vid": "-AdmSQF22yg",
   "title": "5 Things You Can Do Today to Heal Neuropathy At Home",
-  "topic": "Neuropathy and nerve health",
-  "cause": "At-home care",
-  "start": 92,
-  "page": "/podcast/episode-37-peripheral-neuropathy-part-ii"
- },
- {
-  "ep": 37,
-  "vid": "-AdmSQF22yg",
-  "title": "5 Things You Can Do Today to Heal Neuropathy At Home",
-  "topic": "Nutrition and supplements",
-  "cause": "Supplements for nerves",
-  "start": 2084,
-  "page": "/podcast/episode-37-peripheral-neuropathy-part-ii"
- },
- {
-  "ep": 37,
-  "vid": "-AdmSQF22yg",
-  "title": "5 Things You Can Do Today to Heal Neuropathy At Home",
+  "page": "/podcast/episode-37-peripheral-neuropathy-part-ii",
   "topic": "Cancer support",
-  "cause": "Chemo neuropathy",
-  "start": 1312,
-  "page": "/podcast/episode-37-peripheral-neuropathy-part-ii"
+  "cause": "During chemo",
+  "start": 1935
  },
  {
-  "ep": 38,
-  "vid": "KCGZgL0jDSI",
-  "title": "Not Eating Enough? Why So Many Women Need More Food",
+  "ep": 37,
+  "vid": "-AdmSQF22yg",
+  "title": "5 Things You Can Do Today to Heal Neuropathy At Home",
+  "page": "/podcast/episode-37-peripheral-neuropathy-part-ii",
+  "topic": "Cancer support",
+  "cause": "Nerve damage from chemo",
+  "start": 92
+ },
+ {
+  "ep": 37,
+  "vid": "-AdmSQF22yg",
+  "title": "5 Things You Can Do Today to Heal Neuropathy At Home",
+  "page": "/podcast/episode-37-peripheral-neuropathy-part-ii",
+  "topic": "Neuropathy and nerve health",
+  "cause": "Diabetes and blood sugar",
+  "start": 1641
+ },
+ {
+  "ep": 37,
+  "vid": "-AdmSQF22yg",
+  "title": "5 Things You Can Do Today to Heal Neuropathy At Home",
+  "page": "/podcast/episode-37-peripheral-neuropathy-part-ii",
+  "topic": "Neuropathy and nerve health",
+  "cause": "Nutrients and supplements",
+  "start": 1603
+ },
+ {
+  "ep": 37,
+  "vid": "-AdmSQF22yg",
+  "title": "5 Things You Can Do Today to Heal Neuropathy At Home",
+  "page": "/podcast/episode-37-peripheral-neuropathy-part-ii",
+  "topic": "Neuropathy and nerve health",
+  "cause": "At-home therapies",
+  "start": 262
+ },
+ {
+  "ep": 37,
+  "vid": "-AdmSQF22yg",
+  "title": "5 Things You Can Do Today to Heal Neuropathy At Home",
+  "page": "/podcast/episode-37-peripheral-neuropathy-part-ii",
+  "topic": "Neuropathy and nerve health",
+  "cause": "Medications",
+  "start": 388
+ },
+ {
+  "ep": 37,
+  "vid": "-AdmSQF22yg",
+  "title": "5 Things You Can Do Today to Heal Neuropathy At Home",
+  "page": "/podcast/episode-37-peripheral-neuropathy-part-ii",
+  "topic": "Neuropathy and nerve health",
+  "cause": "Chemo and nerve damage",
+  "start": 1935
+ },
+ {
+  "ep": 37,
+  "vid": "-AdmSQF22yg",
+  "title": "5 Things You Can Do Today to Heal Neuropathy At Home",
+  "page": "/podcast/episode-37-peripheral-neuropathy-part-ii",
   "topic": "Nutrition and supplements",
-  "cause": "Protein and fiber",
-  "start": 69,
-  "page": "/podcast/episode-38-high-protein-foods"
+  "cause": "Supplements",
+  "start": 2136
+ },
+ {
+  "ep": 37,
+  "vid": "-AdmSQF22yg",
+  "title": "5 Things You Can Do Today to Heal Neuropathy At Home",
+  "page": "/podcast/episode-37-peripheral-neuropathy-part-ii",
+  "topic": "Nutrition and supplements",
+  "cause": "B vitamins and MTHFR",
+  "start": 1603
+ },
+ {
+  "ep": 37,
+  "vid": "-AdmSQF22yg",
+  "title": "5 Things You Can Do Today to Heal Neuropathy At Home",
+  "page": "/podcast/episode-37-peripheral-neuropathy-part-ii",
+  "topic": "Peptides and IV therapy",
+  "cause": "NAD+",
+  "start": 2071
  },
  {
   "ep": 38,
   "vid": "KCGZgL0jDSI",
   "title": "Not Eating Enough? Why So Many Women Need More Food",
+  "page": "/podcast/episode-38-high-protein-foods",
+  "topic": "Nutrition and supplements",
+  "cause": "Protein",
+  "start": 154
+ },
+ {
+  "ep": 38,
+  "vid": "KCGZgL0jDSI",
+  "title": "Not Eating Enough? Why So Many Women Need More Food",
+  "page": "/podcast/episode-38-high-protein-foods",
+  "topic": "Nutrition and supplements",
+  "cause": "Fiber and gut",
+  "start": 438
+ },
+ {
+  "ep": 38,
+  "vid": "KCGZgL0jDSI",
+  "title": "Not Eating Enough? Why So Many Women Need More Food",
+  "page": "/podcast/episode-38-high-protein-foods",
+  "topic": "Nutrition and supplements",
+  "cause": "Supplements",
+  "start": 269
+ },
+ {
+  "ep": 38,
+  "vid": "KCGZgL0jDSI",
+  "title": "Not Eating Enough? Why So Many Women Need More Food",
+  "page": "/podcast/episode-38-high-protein-foods",
+  "topic": "Nutrition and supplements",
+  "cause": "Sugar and processed food",
+  "start": 2622
+ },
+ {
+  "ep": 38,
+  "vid": "KCGZgL0jDSI",
+  "title": "Not Eating Enough? Why So Many Women Need More Food",
+  "page": "/podcast/episode-38-high-protein-foods",
   "topic": "Weight and metabolism",
-  "cause": "Under-eating and weight",
-  "start": 1120,
-  "page": "/podcast/episode-38-high-protein-foods"
+  "cause": "GLP-1s",
+  "start": 735
  },
  {
   "ep": 38,
   "vid": "KCGZgL0jDSI",
   "title": "Not Eating Enough? Why So Many Women Need More Food",
+  "page": "/podcast/episode-38-high-protein-foods",
+  "topic": "Weight and metabolism",
+  "cause": "Muscle and protein",
+  "start": 154
+ },
+ {
+  "ep": 38,
+  "vid": "KCGZgL0jDSI",
+  "title": "Not Eating Enough? Why So Many Women Need More Food",
+  "page": "/podcast/episode-38-high-protein-foods",
   "topic": "Women's health",
-  "cause": "Women and food",
-  "start": 593,
-  "page": "/podcast/episode-38-high-protein-foods"
+  "cause": "Eating enough",
+  "start": 154
  },
  {
   "ep": 39,
   "vid": "ymq68HQjDJA",
   "title": "Stuck in Survival Mode? How to Make Your Body Feel Safe Again",
-  "topic": "Stress, burnout and nervous system",
-  "cause": "Survival mode",
-  "start": 743,
-  "page": "/podcast/episode-39-survival-mode-somatic-healing"
+  "page": "/podcast/episode-39-survival-mode-somatic-healing",
+  "topic": "Mental health and anxiety",
+  "cause": "Therapy options",
+  "start": 160
  },
  {
   "ep": 39,
   "vid": "ymq68HQjDJA",
   "title": "Stuck in Survival Mode? How to Make Your Body Feel Safe Again",
-  "topic": "Spiritual health",
-  "cause": "Somatic and spiritual healing",
-  "start": 400,
-  "page": "/podcast/episode-39-survival-mode-somatic-healing"
- },
- {
-  "ep": 39,
-  "vid": "ymq68HQjDJA",
-  "title": "Stuck in Survival Mode? How to Make Your Body Feel Safe Again",
+  "page": "/podcast/episode-39-survival-mode-somatic-healing",
   "topic": "Mental health and anxiety",
   "cause": "Trauma",
-  "start": 2285,
-  "page": "/podcast/episode-39-survival-mode-somatic-healing"
+  "start": 1660
+ },
+ {
+  "ep": 39,
+  "vid": "ymq68HQjDJA",
+  "title": "Stuck in Survival Mode? How to Make Your Body Feel Safe Again",
+  "page": "/podcast/episode-39-survival-mode-somatic-healing",
+  "topic": "Spiritual health",
+  "cause": "Faith and prayer",
+  "start": 400
+ },
+ {
+  "ep": 39,
+  "vid": "ymq68HQjDJA",
+  "title": "Stuck in Survival Mode? How to Make Your Body Feel Safe Again",
+  "page": "/podcast/episode-39-survival-mode-somatic-healing",
+  "topic": "Spiritual health",
+  "cause": "Energy work",
+  "start": 266
+ },
+ {
+  "ep": 39,
+  "vid": "ymq68HQjDJA",
+  "title": "Stuck in Survival Mode? How to Make Your Body Feel Safe Again",
+  "page": "/podcast/episode-39-survival-mode-somatic-healing",
+  "topic": "Spiritual health",
+  "cause": "Somatic healing",
+  "start": 157
+ },
+ {
+  "ep": 39,
+  "vid": "ymq68HQjDJA",
+  "title": "Stuck in Survival Mode? How to Make Your Body Feel Safe Again",
+  "page": "/podcast/episode-39-survival-mode-somatic-healing",
+  "topic": "Stress, burnout and nervous system",
+  "cause": "Nervous system reset",
+  "start": 1975
+ },
+ {
+  "ep": 39,
+  "vid": "ymq68HQjDJA",
+  "title": "Stuck in Survival Mode? How to Make Your Body Feel Safe Again",
+  "page": "/podcast/episode-39-survival-mode-somatic-healing",
+  "topic": "Stress, burnout and nervous system",
+  "cause": "Body-based healing",
+  "start": 2672
  },
  {
   "ep": 40,
   "vid": "5TurhVmEbQo",
   "title": "Tantrum vs Meltdown: What to Do When Your Child Loses It",
+  "page": "/podcast/episode-40-tantrum-vs-meltdown",
   "topic": "Babies and kids",
   "cause": "Tantrums and sensory",
-  "start": 73,
-  "page": "/podcast/episode-40-tantrum-vs-meltdown"
+  "start": 79
  },
  {
   "ep": 41,
   "vid": "E08O9wKDdTA",
   "title": "Healing With Horses: What a Horse Sees in You",
+  "page": "/podcast/episode-41-healing-with-horses",
   "topic": "Mental health and anxiety",
-  "cause": "Equine therapy",
-  "start": 228,
-  "page": "/podcast/episode-41-healing-with-horses"
+  "cause": "Anxiety and depression",
+  "start": 228
  },
  {
   "ep": 41,
   "vid": "E08O9wKDdTA",
   "title": "Healing With Horses: What a Horse Sees in You",
+  "page": "/podcast/episode-41-healing-with-horses",
+  "topic": "Mental health and anxiety",
+  "cause": "Therapy options",
+  "start": 400
+ },
+ {
+  "ep": 41,
+  "vid": "E08O9wKDdTA",
+  "title": "Healing With Horses: What a Horse Sees in You",
+  "page": "/podcast/episode-41-healing-with-horses",
   "topic": "Stress, burnout and nervous system",
-  "cause": "Calming the body",
-  "start": 972,
-  "page": "/podcast/episode-41-healing-with-horses"
+  "cause": "Body-based healing",
+  "start": 42
  },
  {
   "ep": 42,
   "vid": "knRrKVvqDoA",
   "title": "You Can't Yoga Your Way Out of Burnout",
+  "page": "/podcast/episode-42-burnout-emotional-intelligence",
+  "topic": "Mental health and anxiety",
+  "cause": "Anxiety and depression",
+  "start": 468
+ },
+ {
+  "ep": 42,
+  "vid": "knRrKVvqDoA",
+  "title": "You Can't Yoga Your Way Out of Burnout",
+  "page": "/podcast/episode-42-burnout-emotional-intelligence",
+  "topic": "Mental health and anxiety",
+  "cause": "Therapy options",
+  "start": 1431
+ },
+ {
+  "ep": 42,
+  "vid": "knRrKVvqDoA",
+  "title": "You Can't Yoga Your Way Out of Burnout",
+  "page": "/podcast/episode-42-burnout-emotional-intelligence",
+  "topic": "Mental health and anxiety",
+  "cause": "Trauma",
+  "start": 702
+ },
+ {
+  "ep": 42,
+  "vid": "knRrKVvqDoA",
+  "title": "You Can't Yoga Your Way Out of Burnout",
+  "page": "/podcast/episode-42-burnout-emotional-intelligence",
   "topic": "Stress, burnout and nervous system",
   "cause": "Burnout",
-  "start": 57,
-  "page": "/podcast/episode-42-burnout-emotional-intelligence"
+  "start": 57
  },
  {
   "ep": 42,
   "vid": "knRrKVvqDoA",
   "title": "You Can't Yoga Your Way Out of Burnout",
-  "topic": "Mental health and anxiety",
-  "cause": "Emotional intelligence",
-  "start": 1431,
-  "page": "/podcast/episode-42-burnout-emotional-intelligence"
+  "page": "/podcast/episode-42-burnout-emotional-intelligence",
+  "topic": "Stress, burnout and nervous system",
+  "cause": "Body-based healing",
+  "start": 1510
  },
  {
   "ep": 43,
   "vid": "-dJ59X0syH0",
   "title": "Is IV Therapy Worth It? What's Actually in the Bag",
+  "page": "/podcast/episode-43-iv-therapy",
+  "topic": "Nutrition and supplements",
+  "cause": "Supplements",
+  "start": 316
+ },
+ {
+  "ep": 43,
+  "vid": "-dJ59X0syH0",
+  "title": "Is IV Therapy Worth It? What's Actually in the Bag",
+  "page": "/podcast/episode-43-iv-therapy",
+  "topic": "Nutrition and supplements",
+  "cause": "B vitamins and MTHFR",
+  "start": 1786
+ },
+ {
+  "ep": 43,
+  "vid": "-dJ59X0syH0",
+  "title": "Is IV Therapy Worth It? What's Actually in the Bag",
+  "page": "/podcast/episode-43-iv-therapy",
+  "topic": "Peptides and IV therapy",
+  "cause": "Peptides",
+  "start": 2087
+ },
+ {
+  "ep": 43,
+  "vid": "-dJ59X0syH0",
+  "title": "Is IV Therapy Worth It? What's Actually in the Bag",
+  "page": "/podcast/episode-43-iv-therapy",
   "topic": "Peptides and IV therapy",
   "cause": "IV therapy",
-  "start": 78,
-  "page": "/podcast/episode-43-iv-therapy"
- },
- {
-  "ep": 43,
-  "vid": "-dJ59X0syH0",
-  "title": "Is IV Therapy Worth It? What's Actually in the Bag",
-  "topic": "Nutrition and supplements",
-  "cause": "IV vs oral vitamins",
-  "start": 1736,
-  "page": "/podcast/episode-43-iv-therapy"
+  "start": 70
  },
  {
   "ep": 44,
   "vid": "6j9c_aHWMwk",
   "title": "What Is the Lymphatic System? How to Get It Moving at Home",
-  "topic": "Pain, injury and recovery",
-  "cause": "Swelling and lymph",
-  "start": 59,
-  "page": "/podcast/episode-44-lymphatic-system"
- },
- {
-  "ep": 44,
-  "vid": "6j9c_aHWMwk",
-  "title": "What Is the Lymphatic System? How to Get It Moving at Home",
-  "topic": "Longevity and aging well",
-  "cause": "Daily lymph habits",
-  "start": 1839,
-  "page": "/podcast/episode-44-lymphatic-system"
- },
- {
-  "ep": 45,
-  "vid": "PCQfZIYoKfo",
-  "title": "Feeling Wired and Tired? Why Your Thyroid Might Be The Problem",
-  "topic": "Thyroid and gut health",
-  "cause": "Hashimoto's and gut",
-  "start": 84,
-  "page": "/podcast/episode-45-hashimotos"
- },
- {
-  "ep": 45,
-  "vid": "PCQfZIYoKfo",
-  "title": "Feeling Wired and Tired? Why Your Thyroid Might Be The Problem",
-  "topic": "Hormones and menopause",
-  "cause": "Thyroid hormones",
-  "start": 1005,
-  "page": "/podcast/episode-45-hashimotos"
- },
- {
-  "ep": 45,
-  "vid": "PCQfZIYoKfo",
-  "title": "Feeling Wired and Tired? Why Your Thyroid Might Be The Problem",
-  "topic": "Women's health",
-  "cause": "Thyroid in women",
-  "start": 1357,
-  "page": "/podcast/episode-45-hashimotos"
- },
- {
-  "ep": 45,
-  "vid": "PCQfZIYoKfo",
-  "title": "Feeling Wired and Tired? Why Your Thyroid Might Be The Problem",
-  "topic": "Nutrition and supplements",
-  "cause": "Food and thyroid",
-  "start": 1779,
-  "page": "/podcast/episode-45-hashimotos"
- },
- {
-  "ep": 46,
-  "vid": "-bwdDCpBOgo",
-  "title": "Natural Care During Chemo: What Helps and What to Skip",
+  "page": "/podcast/episode-44-lymphatic-system",
   "topic": "Cancer support",
-  "cause": "Integrative oncology",
-  "start": 128,
-  "page": "/podcast/episode-46-integrative-oncology"
+  "cause": "Lymph and swelling",
+  "start": 59
+ },
+ {
+  "ep": 44,
+  "vid": "6j9c_aHWMwk",
+  "title": "What Is the Lymphatic System? How to Get It Moving at Home",
+  "page": "/podcast/episode-44-lymphatic-system",
+  "topic": "Longevity and aging well",
+  "cause": "Strength with age",
+  "start": 1085
+ },
+ {
+  "ep": 44,
+  "vid": "6j9c_aHWMwk",
+  "title": "What Is the Lymphatic System? How to Get It Moving at Home",
+  "page": "/podcast/episode-44-lymphatic-system",
+  "topic": "Longevity and aging well",
+  "cause": "Lymph and circulation",
+  "start": 59
+ },
+ {
+  "ep": 44,
+  "vid": "6j9c_aHWMwk",
+  "title": "What Is the Lymphatic System? How to Get It Moving at Home",
+  "page": "/podcast/episode-44-lymphatic-system",
+  "topic": "Longevity and aging well",
+  "cause": "Bone health",
+  "start": 1060
+ },
+ {
+  "ep": 44,
+  "vid": "6j9c_aHWMwk",
+  "title": "What Is the Lymphatic System? How to Get It Moving at Home",
+  "page": "/podcast/episode-44-lymphatic-system",
+  "topic": "Pain, injury and recovery",
+  "cause": "Back and neck",
+  "start": 514
+ },
+ {
+  "ep": 44,
+  "vid": "6j9c_aHWMwk",
+  "title": "What Is the Lymphatic System? How to Get It Moving at Home",
+  "page": "/podcast/episode-44-lymphatic-system",
+  "topic": "Pain, injury and recovery",
+  "cause": "Injury and surgery recovery",
+  "start": 1209
+ },
+ {
+  "ep": 44,
+  "vid": "6j9c_aHWMwk",
+  "title": "What Is the Lymphatic System? How to Get It Moving at Home",
+  "page": "/podcast/episode-44-lymphatic-system",
+  "topic": "Pain, injury and recovery",
+  "cause": "Fascia and lymph",
+  "start": 59
+ },
+ {
+  "ep": 45,
+  "vid": "PCQfZIYoKfo",
+  "title": "Feeling Wired and Tired? Why Your Thyroid Might Be The Problem",
+  "page": "/podcast/episode-45-hashimotos",
+  "topic": "Hormones and menopause",
+  "cause": "Perimenopause and menopause",
+  "start": 431
+ },
+ {
+  "ep": 45,
+  "vid": "PCQfZIYoKfo",
+  "title": "Feeling Wired and Tired? Why Your Thyroid Might Be The Problem",
+  "page": "/podcast/episode-45-hashimotos",
+  "topic": "Hormones and menopause",
+  "cause": "Estrogen and progesterone",
+  "start": 1040
+ },
+ {
+  "ep": 45,
+  "vid": "PCQfZIYoKfo",
+  "title": "Feeling Wired and Tired? Why Your Thyroid Might Be The Problem",
+  "page": "/podcast/episode-45-hashimotos",
+  "topic": "Hormones and menopause",
+  "cause": "Thyroid",
+  "start": 84
+ },
+ {
+  "ep": 45,
+  "vid": "PCQfZIYoKfo",
+  "title": "Feeling Wired and Tired? Why Your Thyroid Might Be The Problem",
+  "page": "/podcast/episode-45-hashimotos",
+  "topic": "Hormones and menopause",
+  "cause": "Hormone testing",
+  "start": 669
+ },
+ {
+  "ep": 45,
+  "vid": "PCQfZIYoKfo",
+  "title": "Feeling Wired and Tired? Why Your Thyroid Might Be The Problem",
+  "page": "/podcast/episode-45-hashimotos",
+  "topic": "Nutrition and supplements",
+  "cause": "Protein",
+  "start": 1875
+ },
+ {
+  "ep": 45,
+  "vid": "PCQfZIYoKfo",
+  "title": "Feeling Wired and Tired? Why Your Thyroid Might Be The Problem",
+  "page": "/podcast/episode-45-hashimotos",
+  "topic": "Nutrition and supplements",
+  "cause": "Fiber and gut",
+  "start": 487
+ },
+ {
+  "ep": 45,
+  "vid": "PCQfZIYoKfo",
+  "title": "Feeling Wired and Tired? Why Your Thyroid Might Be The Problem",
+  "page": "/podcast/episode-45-hashimotos",
+  "topic": "Nutrition and supplements",
+  "cause": "Supplements",
+  "start": 150
+ },
+ {
+  "ep": 45,
+  "vid": "PCQfZIYoKfo",
+  "title": "Feeling Wired and Tired? Why Your Thyroid Might Be The Problem",
+  "page": "/podcast/episode-45-hashimotos",
+  "topic": "Nutrition and supplements",
+  "cause": "Sugar and processed food",
+  "start": 1638
+ },
+ {
+  "ep": 45,
+  "vid": "PCQfZIYoKfo",
+  "title": "Feeling Wired and Tired? Why Your Thyroid Might Be The Problem",
+  "page": "/podcast/episode-45-hashimotos",
+  "topic": "Thyroid and gut health",
+  "cause": "Hashimoto's and autoimmune",
+  "start": 84
+ },
+ {
+  "ep": 45,
+  "vid": "PCQfZIYoKfo",
+  "title": "Feeling Wired and Tired? Why Your Thyroid Might Be The Problem",
+  "page": "/podcast/episode-45-hashimotos",
+  "topic": "Thyroid and gut health",
+  "cause": "Thyroid testing",
+  "start": 218
+ },
+ {
+  "ep": 45,
+  "vid": "PCQfZIYoKfo",
+  "title": "Feeling Wired and Tired? Why Your Thyroid Might Be The Problem",
+  "page": "/podcast/episode-45-hashimotos",
+  "topic": "Thyroid and gut health",
+  "cause": "Gut health",
+  "start": 487
+ },
+ {
+  "ep": 45,
+  "vid": "PCQfZIYoKfo",
+  "title": "Feeling Wired and Tired? Why Your Thyroid Might Be The Problem",
+  "page": "/podcast/episode-45-hashimotos",
+  "topic": "Women's health",
+  "cause": "Hormone testing",
+  "start": 669
+ },
+ {
+  "ep": 45,
+  "vid": "PCQfZIYoKfo",
+  "title": "Feeling Wired and Tired? Why Your Thyroid Might Be The Problem",
+  "page": "/podcast/episode-45-hashimotos",
+  "topic": "Women's health",
+  "cause": "Eating enough",
+  "start": 1875
  },
  {
   "ep": 46,
   "vid": "-bwdDCpBOgo",
   "title": "Natural Care During Chemo: What Helps and What to Skip",
+  "page": "/podcast/episode-46-integrative-oncology",
+  "topic": "Cancer support",
+  "cause": "During chemo",
+  "start": 534
+ },
+ {
+  "ep": 46,
+  "vid": "-bwdDCpBOgo",
+  "title": "Natural Care During Chemo: What Helps and What to Skip",
+  "page": "/podcast/episode-46-integrative-oncology",
+  "topic": "Cancer support",
+  "cause": "After breast cancer",
+  "start": 473
+ },
+ {
+  "ep": 46,
+  "vid": "-bwdDCpBOgo",
+  "title": "Natural Care During Chemo: What Helps and What to Skip",
+  "page": "/podcast/episode-46-integrative-oncology",
   "topic": "Nutrition and supplements",
-  "cause": "Supplements during chemo",
-  "start": 1360,
-  "page": "/podcast/episode-46-integrative-oncology"
+  "cause": "Supplements",
+  "start": 620
+ },
+ {
+  "ep": 46,
+  "vid": "-bwdDCpBOgo",
+  "title": "Natural Care During Chemo: What Helps and What to Skip",
+  "page": "/podcast/episode-46-integrative-oncology",
+  "topic": "Nutrition and supplements",
+  "cause": "Sugar and processed food",
+  "start": 1707
  },
  {
   "ep": 47,
   "vid": "6sctfG63x2c",
   "title": "What Is Fascia? An OT on What TikTok Gets Right and Wrong",
+  "page": "/podcast/episode-47-myofascial-release",
   "topic": "Pain, injury and recovery",
-  "cause": "Fascia release",
-  "start": 73,
-  "page": "/podcast/episode-47-myofascial-release"
+  "cause": "Back and neck",
+  "start": 119
  },
  {
   "ep": 47,
   "vid": "6sctfG63x2c",
   "title": "What Is Fascia? An OT on What TikTok Gets Right and Wrong",
+  "page": "/podcast/episode-47-myofascial-release",
+  "topic": "Pain, injury and recovery",
+  "cause": "Dry needling and PT",
+  "start": 719
+ },
+ {
+  "ep": 47,
+  "vid": "6sctfG63x2c",
+  "title": "What Is Fascia? An OT on What TikTok Gets Right and Wrong",
+  "page": "/podcast/episode-47-myofascial-release",
+  "topic": "Pain, injury and recovery",
+  "cause": "Fascia and lymph",
+  "start": 57
+ },
+ {
+  "ep": 47,
+  "vid": "6sctfG63x2c",
+  "title": "What Is Fascia? An OT on What TikTok Gets Right and Wrong",
+  "page": "/podcast/episode-47-myofascial-release",
   "topic": "Stress, burnout and nervous system",
-  "cause": "Fascia and the nervous system",
-  "start": 248,
-  "page": "/podcast/episode-47-myofascial-release"
+  "cause": "Nervous system reset",
+  "start": 138
+ },
+ {
+  "ep": 47,
+  "vid": "6sctfG63x2c",
+  "title": "What Is Fascia? An OT on What TikTok Gets Right and Wrong",
+  "page": "/podcast/episode-47-myofascial-release",
+  "topic": "Stress, burnout and nervous system",
+  "cause": "Body-based healing",
+  "start": 57
  },
  {
   "ep": 48,
   "vid": "-QNagshjde0",
   "title": "What Is DMI Therapy? A Pediatric PT Explains",
+  "page": "/podcast/episode-48-pediatric-pt-options",
   "topic": "Babies and kids",
-  "cause": "Pediatric PT",
-  "start": 91,
-  "page": "/podcast/episode-48-pediatric-pt-options"
+  "cause": "Movement and therapy",
+  "start": 240
  },
  {
   "ep": 49,
   "vid": "55rBfoR3TMo",
   "title": "Holiday Weight Gain After 40? A Menopause Coach on What Helps",
-  "topic": "Weight and metabolism",
-  "cause": "Midlife weight",
-  "start": 70,
-  "page": "/podcast/episode-49-holiday-weight-gain-after-40"
- },
- {
-  "ep": 49,
-  "vid": "55rBfoR3TMo",
-  "title": "Holiday Weight Gain After 40? A Menopause Coach on What Helps",
-  "topic": "Nutrition and supplements",
-  "cause": "Holiday eating",
-  "start": 3207,
-  "page": "/podcast/episode-49-holiday-weight-gain-after-40"
- },
- {
-  "ep": 49,
-  "vid": "55rBfoR3TMo",
-  "title": "Holiday Weight Gain After 40? A Menopause Coach on What Helps",
+  "page": "/podcast/episode-49-holiday-weight-gain-after-40",
   "topic": "Hormones and menopause",
-  "cause": "Menopause",
-  "start": 376,
-  "page": "/podcast/episode-49-holiday-weight-gain-after-40"
+  "cause": "Perimenopause and menopause",
+  "start": 376
  },
  {
   "ep": 49,
   "vid": "55rBfoR3TMo",
   "title": "Holiday Weight Gain After 40? A Menopause Coach on What Helps",
+  "page": "/podcast/episode-49-holiday-weight-gain-after-40",
+  "topic": "Hormones and menopause",
+  "cause": "Cortisol and stress",
+  "start": 248
+ },
+ {
+  "ep": 49,
+  "vid": "55rBfoR3TMo",
+  "title": "Holiday Weight Gain After 40? A Menopause Coach on What Helps",
+  "page": "/podcast/episode-49-holiday-weight-gain-after-40",
+  "topic": "Nutrition and supplements",
+  "cause": "Protein",
+  "start": 1148
+ },
+ {
+  "ep": 49,
+  "vid": "55rBfoR3TMo",
+  "title": "Holiday Weight Gain After 40? A Menopause Coach on What Helps",
+  "page": "/podcast/episode-49-holiday-weight-gain-after-40",
+  "topic": "Nutrition and supplements",
+  "cause": "Fiber and gut",
+  "start": 3149
+ },
+ {
+  "ep": 49,
+  "vid": "55rBfoR3TMo",
+  "title": "Holiday Weight Gain After 40? A Menopause Coach on What Helps",
+  "page": "/podcast/episode-49-holiday-weight-gain-after-40",
+  "topic": "Nutrition and supplements",
+  "cause": "Sugar and processed food",
+  "start": 248
+ },
+ {
+  "ep": 49,
+  "vid": "55rBfoR3TMo",
+  "title": "Holiday Weight Gain After 40? A Menopause Coach on What Helps",
+  "page": "/podcast/episode-49-holiday-weight-gain-after-40",
   "topic": "Stress, burnout and nervous system",
-  "cause": "Holiday stress",
-  "start": 216,
-  "page": "/podcast/episode-49-holiday-weight-gain-after-40"
+  "cause": "Cortisol",
+  "start": 248
+ },
+ {
+  "ep": 49,
+  "vid": "55rBfoR3TMo",
+  "title": "Holiday Weight Gain After 40? A Menopause Coach on What Helps",
+  "page": "/podcast/episode-49-holiday-weight-gain-after-40",
+  "topic": "Stress, burnout and nervous system",
+  "cause": "Body-based healing",
+  "start": 491
+ },
+ {
+  "ep": 49,
+  "vid": "55rBfoR3TMo",
+  "title": "Holiday Weight Gain After 40? A Menopause Coach on What Helps",
+  "page": "/podcast/episode-49-holiday-weight-gain-after-40",
+  "topic": "Weight and metabolism",
+  "cause": "GLP-1s",
+  "start": 2232
+ },
+ {
+  "ep": 49,
+  "vid": "55rBfoR3TMo",
+  "title": "Holiday Weight Gain After 40? A Menopause Coach on What Helps",
+  "page": "/podcast/episode-49-holiday-weight-gain-after-40",
+  "topic": "Weight and metabolism",
+  "cause": "Insulin and blood sugar",
+  "start": 248
+ },
+ {
+  "ep": 49,
+  "vid": "55rBfoR3TMo",
+  "title": "Holiday Weight Gain After 40? A Menopause Coach on What Helps",
+  "page": "/podcast/episode-49-holiday-weight-gain-after-40",
+  "topic": "Weight and metabolism",
+  "cause": "Cortisol and stress",
+  "start": 248
+ },
+ {
+  "ep": 49,
+  "vid": "55rBfoR3TMo",
+  "title": "Holiday Weight Gain After 40? A Menopause Coach on What Helps",
+  "page": "/podcast/episode-49-holiday-weight-gain-after-40",
+  "topic": "Weight and metabolism",
+  "cause": "Muscle and protein",
+  "start": 1148
+ },
+ {
+  "ep": 49,
+  "vid": "55rBfoR3TMo",
+  "title": "Holiday Weight Gain After 40? A Menopause Coach on What Helps",
+  "page": "/podcast/episode-49-holiday-weight-gain-after-40",
+  "topic": "Weight and metabolism",
+  "cause": "Hormones and menopause",
+  "start": 376
  },
  {
   "ep": 50,
   "vid": "WlP02bxNsLk",
   "title": "Why Is My Baby So Fussy? A Pediatric OT Explains",
+  "page": "/podcast/episode-50-fussy-baby-colic",
   "topic": "Babies and kids",
   "cause": "Fussy babies and colic",
-  "start": 63,
-  "page": "/podcast/episode-50-fussy-baby-colic"
+  "start": 606
  },
  {
   "ep": 50,
   "vid": "WlP02bxNsLk",
   "title": "Why Is My Baby So Fussy? A Pediatric OT Explains",
+  "page": "/podcast/episode-50-fussy-baby-colic",
+  "topic": "Babies and kids",
+  "cause": "Feeding and tongue ties",
+  "start": 719
+ },
+ {
+  "ep": 50,
+  "vid": "WlP02bxNsLk",
+  "title": "Why Is My Baby So Fussy? A Pediatric OT Explains",
+  "page": "/podcast/episode-50-fussy-baby-colic",
+  "topic": "Babies and kids",
+  "cause": "Tantrums and sensory",
+  "start": 1531
+ },
+ {
+  "ep": 50,
+  "vid": "WlP02bxNsLk",
+  "title": "Why Is My Baby So Fussy? A Pediatric OT Explains",
+  "page": "/podcast/episode-50-fussy-baby-colic",
+  "topic": "Babies and kids",
+  "cause": "Movement and therapy",
+  "start": 1417
+ },
+ {
+  "ep": 50,
+  "vid": "WlP02bxNsLk",
+  "title": "Why Is My Baby So Fussy? A Pediatric OT Explains",
+  "page": "/podcast/episode-50-fussy-baby-colic",
   "topic": "Birth and postpartum",
-  "cause": "The fourth trimester",
-  "start": 112,
-  "page": "/podcast/episode-50-fussy-baby-colic"
+  "cause": "Newborn feeding and fussiness",
+  "start": 423
  }
 ]

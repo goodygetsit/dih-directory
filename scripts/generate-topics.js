@@ -101,7 +101,7 @@ h2{font-size:24px;font-weight:800;text-transform:uppercase;margin:0 0 14px}.sec{
 .chip[aria-pressed=true]{background:#111;color:#fff}
 .provs{display:grid;grid-template-columns:1fr;gap:10px}@media(min-width:760px){.provs{grid-template-columns:repeat(3,1fr)}}
 .prov{display:block;border:1px solid #E0E0E0;border-radius:8px;padding:14px;text-decoration:none;background:#F5F5F5}
-.prov b{display:block;font-size:14px;margin-bottom:4px}.prov span{display:block;font-size:12px;color:#333}.prov i{font-style:normal;font-size:11px;font-weight:800;color:#00A79C;text-transform:uppercase}
+.provs.short .prov.x{display:none!important}.prov b{display:block;font-size:14px;margin-bottom:4px}.prov span{display:block;font-size:12px;color:#333}.prov i{font-style:normal;font-size:11px;font-weight:800;color:#00A79C;text-transform:uppercase}
 .btn{display:block;text-align:center;border:2px solid #111;border-radius:6px;padding:13px;font-weight:800;text-transform:uppercase;font-size:13px;letter-spacing:1px;text-decoration:none;margin-top:14px}
 .tgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}@media(min-width:760px){.tgrid{grid-template-columns:repeat(4,1fr)}}
 .tcard{display:block;background:#F5F5F5;border:1px solid #E0E0E0;border-radius:8px;padding:14px;text-decoration:none;min-height:84px}
@@ -126,14 +126,18 @@ function topicPage(name, cats) {
   const rows = tags.filter((r) => r.topic === name);
   const causes = [];
   rows.forEach((r) => { let c = causes.find((x) => x.name === r.cause); if (!c) causes.push((c = { name: r.cause, eps: [] })); c.eps.push(r); });
+  causes.sort((a, b) => b.eps.length - a.eps.length);
+  const allEps = []; const seenEp = new Set();
+  rows.slice().sort((a, b) => b.ep - a.ep).forEach((r) => { if (!seenEp.has(r.ep)) { seenEp.add(r.ep); allEps.push(r); } });
+  causes.unshift({ name: "All episodes", eps: allEps });
   const seen = new Set();
   const epSet = new Set(rows.map((r) => r.ep));
-  const provs = providers.filter((p) => cats.includes(p.category_slug) || guestEps(p).some((e) => epSet.has(e))).filter((p) => (seen.has(p.slug) ? false : seen.add(p.slug))).sort((a, b) => rank(b, epSet) - rank(a, epSet)).slice(0, 9);
+  const provs = providers.filter((p) => cats.includes(p.category_slug) || guestEps(p).some((e) => epSet.has(e))).filter((p) => (seen.has(p.slug) ? false : seen.add(p.slug))).sort((a, b) => rank(b, epSet) - rank(a, epSet)).slice(0, 60);
   const epHtml = (r) => `<div class="ep"><div class="n">EP ${String(r.ep).padStart(2, "0")}</div><div><div class="t">${esc(r.title)}</div><div class="a">${r.start != null ? `<a class="w" href="https://www.youtube.com/watch?v=${esc(r.vid)}&amp;t=${r.start}s" target="_blank" rel="noopener">Watch from ${mmss(r.start)}</a>` : ""}<a href="${esc(r.page)}">Episode page</a></div></div></div>`;
   const panels = causes.map((c, i) => `<div class="panel" id="c${i}" ${i ? "hidden" : ""}><h3>${esc(c.name)}</h3>${c.eps.map(epHtml).join("")}</div>`).join("");
   const causeBtns = causes.map((c, i) => `<button class="cause" type="button" data-c="c${i}" aria-pressed="${i ? "false" : "true"}"><b>${esc(c.name)}</b><span>${c.eps.length} episode${c.eps.length > 1 ? "s" : ""}</span></button>`).join("");
   const provHtml = provs.length
-    ? provs.map((p) => `<a class="prov" href="${esc(providerUrl(p))}" data-m="${marketOf(p).join(" ")}"><i>${esc(guestEps(p).some((e) => epSet.has(e)) ? "Podcast guest" : p.master_category || "")}</i><b>${esc(p.name)}</b><span>${esc(marketLabel(p))}${isOnline(p) ? " · Online" : ""}</span></a>`).join("")
+    ? provs.map((p, i) => `<a class="prov${i >= 9 ? " x" : ""}" href="${esc(providerUrl(p))}" data-m="${marketOf(p).join(" ")}"><i>${esc(guestEps(p).some((e) => epSet.has(e)) ? "Podcast guest" : p.master_category || "")}</i><b>${esc(p.name)}</b><span>${esc(marketLabel(p))}${isOnline(p) ? " · Online" : ""}</span></a>`).join("")
     : `<p class="empty">Providers for this topic are coming soon.</p>`;
   const others = TOPICS.filter((t) => t[0] !== name).slice(0, 8).map((t) => `<a class="tcard" href="${BASE}/${slugify(t[0])}"><b>${esc(t[0])}</b><span>${countEps(t[0])} episodes</span></a>`).join("");
   const words = name.split(" ");
@@ -143,10 +147,10 @@ function topicPage(name, cats) {
 <div class="sec" style="padding-bottom:0"><div class="causes">${causeBtns}</div>${panels}</div></div></section>
 <section class="sec"><div class="wrap"><p class="k">The directory</p><h2>Find help</h2>
 <div class="chips"><button class="chip" data-f="all" aria-pressed="true">All</button><button class="chip" data-f="sf" aria-pressed="false">Sioux Falls</button><button class="chip" data-f="tc" aria-pressed="false">Twin Cities</button><button class="chip" data-f="online" aria-pressed="false">Online</button></div>
-<div class="provs">${provHtml}</div><a class="btn" href="${DIR_BASE}">Browse the directory</a></div></section>
+<div class="provs short">${provHtml}</div>${provs.length > 9 ? `<button class="btn more" type="button" style="width:100%;background:#fff;cursor:pointer;font:inherit;font-weight:800">Show all ${provs.length} providers</button>` : ""}<a class="btn" href="${DIR_BASE}">Browse the directory</a></div></section>
 <section class="sec" style="background:#F5F5F5"><div class="wrap"><p class="k">Keep exploring</p><h2>More topics</h2><div class="tgrid">${others}</div><a class="btn" href="${BASE}">See all topics</a></div></section>
 <script>(function(){var b=document.querySelectorAll('.cause');b.forEach(function(x){x.addEventListener('click',function(){b.forEach(function(y){y.setAttribute('aria-pressed','false');document.getElementById(y.dataset.c).hidden=true;});x.setAttribute('aria-pressed','true');var p=document.getElementById(x.dataset.c);p.hidden=false;});});
-var c=document.querySelectorAll('.chip');c.forEach(function(x){x.addEventListener('click',function(){c.forEach(function(y){y.setAttribute('aria-pressed','false')});x.setAttribute('aria-pressed','true');var f=x.dataset.f;document.querySelectorAll('.prov').forEach(function(p){p.style.display=(f==='all'||(' '+p.dataset.m+' ').indexOf(' '+f+' ')>-1)?'':'none';});});});})();</script>`;
+var m=document.querySelector('.more');if(m)m.addEventListener('click',function(){document.querySelector('.provs').classList.remove('short');m.remove();});var c=document.querySelectorAll('.chip');c.forEach(function(x){x.addEventListener('click',function(){c.forEach(function(y){y.setAttribute('aria-pressed','false')});x.setAttribute('aria-pressed','true');var f=x.dataset.f;document.querySelectorAll('.prov').forEach(function(p){document.querySelector('.provs').classList.remove('short');var mm=document.querySelector('.more');if(mm)mm.remove();p.style.display=(f==='all'||(' '+p.dataset.m+' ').indexOf(' '+f+' ')>-1)?'':'none';});});});})();</script>`;
   const url = `${BASE}/${slug}`;
   const schema = { "@context": "https://schema.org", "@graph": [
     { "@type": "CollectionPage", name: `${name} | Dialed In Health`, url: ORIGIN + url, about: name,
