@@ -120,7 +120,7 @@
       {
         "name": "Hormone Therapy",
         "slug": "hormone-therapy",
-        "count": 29,
+        "count": 30,
         "group": "Recovery & Regenerative"
       },
       {
@@ -11886,6 +11886,46 @@
       "description": "Maria Bossert is an occupational therapist and the owner of Happy & Healthy Therapy in Saint Paul. She has served children and families as an OT for 16 years and now focuses on babies and moms in the first year. She helps with feeding, tongue and lip ties, colic, tummy time, head turning preferences and development, using CranioSacral Therapy, movement and reflex integration. For moms she offers Birth of a Mother sessions, one on one, in groups and virtual. She sees families at home and in the office across the Twin Cities.",
       "markets": [
         "twin-cities"
+      ]
+    },
+    {
+      "name": "Thrive & Co.",
+      "slug": "thrive-and-co",
+      "master_category": "Hormone Therapy",
+      "category_slug": "hormone-therapy",
+      "blog_category": "Hormone Therapy",
+      "subcategory": "Peptide Therapy + Hormone Optimization",
+      "market": "Sioux Falls, SD",
+      "market_label": "Sioux Falls",
+      "additional_market_labels": [],
+      "service_area": "Sioux Falls and surrounding South Dakota communities.",
+      "address": "7520 S Grand Arbor Court, Suite 135, Sioux Falls, SD 57108",
+      "phone": "(605) 405-8747",
+      "website": "https://thriveandco.clinic",
+      "profile_url": "https://www.dialedin.health/directory/hormone-therapy/thrive-and-co",
+      "google_rating": null,
+      "reviews": null,
+      "tier": "Listed",
+      "is_featured": false,
+      "is_guest": true,
+      "service_tags": [
+        "peptide therapy",
+        "peptides",
+        "BPC-157",
+        "NAD+",
+        "GLP-1",
+        "medical weight loss",
+        "hormone optimization",
+        "IV therapy",
+        "vitamin injections",
+        "labs",
+        "aesthetics",
+        "longevity",
+        "Sioux Falls"
+      ],
+      "description": "Allie Oplinger, PA-C, is a physician assistant and the owner of Thrive & Co., a wellness clinic in Sioux Falls, South Dakota. She was a collegiate athlete, studied nutrition, then trained as a PA. Thrive & Co. offers peptide therapy, hormone optimization, medical weight loss, IV therapy, vitamin injections, labs and aesthetics. She screens each person's history and medications before starting a peptide and puts lifestyle first. Book online at thriveandco.janeapp.com or call or text (605) 405-8747.",
+      "markets": [
+        "sioux-falls"
       ]
     },
     {
