@@ -1,0 +1,939 @@
+<style>
+:root{--forest:#222222;--forest-dk:#1a1a1a;--forest-lt:rgba(0,191,178,.08);--forest-bd:rgba(0,191,178,.4);--lime:#00bfb2;--white:#fff;--bg:#f6f3ee;--border:#ddd7cd;--text:#1a1612;--muted:#6b6054;--dim:#a89880;}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}body{background:var(--bg);font-family:'DM Sans',sans-serif;color:var(--text);}a{text-decoration:none;color:inherit;}
+.ephero{background:var(--forest-dk);padding:60px 48px 52px;}
+.ephero-i{max-width:1100px;margin:0 auto;}
+.htag{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.24em;text-transform:uppercase;color:var(--lime);margin-bottom:18px;display:flex;align-items:center;gap:10px;}
+.htag::before{content:'';width:28px;height:1px;background:var(--lime);}
+.eph1{font-family:'Playfair Display',serif;font-size:clamp(28px,3.4vw,44px);color:#fff;line-height:1.1;margin-bottom:16px;letter-spacing:-.02em;}
+.eph1 em{font-style:italic;color:#a3d4bc;}
+.epsub{font-size:14px;color:rgba(255,255,255,.52);line-height:1.7;max-width:640px;margin-bottom:18px;}
+.eptags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px;}
+.tag{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--forest);padding:3px 9px;border-radius:3px;border:1px solid rgba(255,255,255,.18);}
+.epbyline{font-size:12px;color:rgba(255,255,255,.5);}
+.dih-pl{background:#fff;border-top:1px solid #ddd7cd;border-bottom:1px solid #ddd7cd;padding:22px 18px;display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center;justify-content:center;}
+.dih-pl-label{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#6b6054;font-weight:600;}
+.dih-pl-btns{display:flex;flex-wrap:wrap;gap:10px 12px;justify-content:center;}
+.dih-pl a{color:#1a1612;font-size:14px;font-weight:600;padding:9px 18px;border:1px solid #1a1612;border-radius:999px;}
+.dih-pl a:hover{background:#00bfb2;border-color:#00bfb2;color:#fff;}
+.body{max-width:1100px;margin:0 auto;padding:52px 48px 80px;display:grid;grid-template-columns:1fr 280px;gap:48px;align-items:start;}
+.sh{font-family:'Playfair Display',serif;font-size:22px;color:var(--text);margin:34px 0 18px;}.sh em{font-style:italic;color:var(--forest);}
+.sh:first-child{margin-top:0;}
+.answer{background:var(--forest-lt);border-left:3px solid var(--lime);border-radius:0 8px 8px 0;padding:20px 22px;font-size:15px;line-height:1.75;color:var(--text);margin-bottom:30px;}
+.vwrap{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:var(--forest-dk);margin-bottom:22px;}
+.vwrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
+.spot{border-radius:12px;overflow:hidden;margin-bottom:8px;}
+.chapters{list-style:none;display:grid;gap:2px;}
+.chapters li a{display:flex;gap:12px;padding:8px 10px;border-radius:6px;font-size:13.5px;color:var(--text);line-height:1.5;}
+.chapters li a:hover{background:var(--forest-lt);}
+.chapters .t{font-family:'DM Mono',monospace;font-size:11.5px;color:var(--forest);min-width:48px;font-weight:700;}
+.klist{list-style:none;display:grid;gap:10px;}
+.klist li{position:relative;padding-left:22px;font-size:14px;line-height:1.7;color:var(--text);}
+.klist li::before{content:'';position:absolute;left:0;top:9px;width:8px;height:8px;border-radius:2px;background:var(--lime);}
+.qa{background:var(--white);border:1.5px solid var(--border);border-radius:10px;padding:20px 22px;margin-bottom:12px;}
+.qa h3{font-family:'Playfair Display',serif;font-size:17px;color:var(--text);margin-bottom:8px;line-height:1.35;}
+.qa p{font-size:14px;color:var(--muted);line-height:1.72;}
+.myth{background:var(--white);border:1.5px solid var(--border);border-left:3px solid var(--lime);border-radius:0 10px 10px 0;padding:16px 20px;margin-bottom:10px;}
+.myth-q{font-size:13px;font-weight:700;color:var(--forest);margin-bottom:5px;}
+.myth-a{font-size:14px;color:var(--muted);line-height:1.7;}
+.prose p{font-size:14.5px;line-height:1.8;color:var(--text);margin-bottom:16px;}
+.prose h3{font-family:'Playfair Display',serif;font-size:18px;color:var(--text);margin:26px 0 10px;line-height:1.35;}
+.tr{background:var(--white);border:1.5px solid var(--border);border-radius:10px;padding:24px;max-height:620px;overflow-y:auto;}
+.tr p{font-size:13.5px;line-height:1.78;color:var(--muted);margin-bottom:14px;}
+.tr .ts{font-family:'DM Mono',monospace;font-size:11px;color:var(--forest);font-weight:700;margin-right:6px;}
+.crisis{background:var(--forest-lt);border:1.5px solid var(--forest-bd);border-radius:10px;padding:20px 22px;margin-top:26px;}
+.crisis p{font-size:13.5px;line-height:1.7;color:var(--text);margin-bottom:8px;}
+.disc{font-size:12px;color:var(--dim);line-height:1.7;margin-top:26px;font-style:italic;}
+.sb-card{background:var(--white);border:1.5px solid var(--border);border-radius:12px;padding:24px;margin-bottom:20px;}
+.sb-eyebrow{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);margin-bottom:8px;}
+.sb-h{font-family:'Playfair Display',serif;font-size:17px;color:var(--text);margin-bottom:8px;line-height:1.3;}
+.sb-p{font-size:12px;color:var(--muted);line-height:1.65;margin-bottom:14px;}
+.sb-btn{display:block;width:100%;padding:12px;background:var(--forest);color:#fff;border-radius:4px;text-align:center;font-size:12px;font-weight:700;}
+.email-in{width:100%;padding:10px 13px;border:1.5px solid var(--border);border-radius:4px;font-size:13px;background:var(--bg);margin-bottom:8px;display:block;}
+.prov-dark{background:var(--forest-dk);border:1.5px solid var(--forest);border-radius:12px;padding:24px;margin-bottom:20px;}
+.prov-tag{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:var(--lime);margin-bottom:10px;}
+.prov-h{font-family:'Playfair Display',serif;font-size:18px;color:#fff;margin-bottom:8px;}
+.prov-p{font-size:12px;color:rgba(255,255,255,.45);line-height:1.65;margin-bottom:16px;}
+.prov-btn{display:block;width:100%;padding:12px;background:var(--lime);color:var(--forest-dk);border-radius:4px;text-align:center;font-size:11.5px;font-weight:800;}
+.dir-card{background:var(--forest-lt);border:1.5px solid var(--forest-bd);border-radius:12px;padding:22px;margin-bottom:20px;}
+.dir-h{font-family:'Playfair Display',serif;font-size:17px;color:var(--forest);margin-bottom:6px;}
+.dir-p{font-size:12px;color:var(--muted);line-height:1.6;margin-bottom:14px;}
+.dir-btn{display:block;width:100%;padding:11px;background:var(--forest);color:#fff;border-radius:4px;text-align:center;font-size:11.5px;font-weight:700;}
+@media(max-width:860px){.body{grid-template-columns:1fr!important;padding:32px 20px 56px!important;}.ephero{padding:36px 20px!important;}.tr{max-height:none;}}
+html,body{overflow-x:hidden;}
+.bcrumb{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:20px;}
+.bcrumb a{color:var(--forest);font-weight:700;}
+.bcrumb span{color:var(--dim);margin:0 6px;}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "PodcastEpisode",
+ "@id": "https://dialedin.health/podcast/episode-51-peptides-explained#episode",
+ "url": "https://dialedin.health/podcast/episode-51-peptides-explained",
+ "name": "Peptides Explained: What's Safe, What's Hype",
+ "episodeNumber": 51,
+ "description": "Are peptides safe? A Sioux Falls PA explains peptides, BPC-157, GLP-1s, stacks and the red flags to watch for before you start.",
+ "datePublished": "2026-12-16",
+ "duration": "PT63M40S",
+ "inLanguage": "en-US",
+ "image": "https://img.youtube.com/vi/9kQVzXv_z7w/maxresdefault.jpg",
+ "thumbnailUrl": "https://img.youtube.com/vi/9kQVzXv_z7w/maxresdefault.jpg",
+ "associatedMedia": {
+  "@type": "AudioObject",
+  "contentUrl": "https://traffic.libsyn.com/secure/51d69b27-5ec5-4ebb-8595-fd5f6bbeae36/Thrive__Co_Main_Audio.mp3?dest-id=5338270",
+  "encodingFormat": "audio/mpeg",
+  "duration": "PT63M40S"
+ },
+ "audio": {
+  "@type": "AudioObject",
+  "contentUrl": "https://traffic.libsyn.com/secure/51d69b27-5ec5-4ebb-8595-fd5f6bbeae36/Thrive__Co_Main_Audio.mp3?dest-id=5338270",
+  "encodingFormat": "audio/mpeg",
+  "duration": "PT63M40S"
+ },
+ "author": {
+  "@id": "https://dialedin.health/#melissa-goodwin"
+ },
+ "actor": [
+  {
+   "@id": "https://dialedin.health/#allie-oplinger"
+  }
+ ],
+ "partOfSeries": {
+  "@type": "PodcastSeries",
+  "name": "Dialed In Health",
+  "url": "https://dialedin.health/podcast",
+  "author": {
+   "@id": "https://dialedin.health/#melissa-goodwin"
+  }
+ },
+ "about": [{"@type":"Thing","name":"Peptide therapy"},{"@type":"Thing","name":"GLP-1 receptor agonists"},{"@type":"Thing","name":"BPC-157"}]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "VideoObject",
+ "@id": "https://dialedin.health/podcast/episode-51-peptides-explained#video",
+ "name": "Peptides Explained: What's Safe, What's Hype",
+ "description": "Are peptides safe? A Sioux Falls PA explains peptides, BPC-157, GLP-1s, stacks and the red flags to watch for before you start.",
+ "thumbnailUrl": "https://img.youtube.com/vi/9kQVzXv_z7w/maxresdefault.jpg",
+ "uploadDate": "2026-12-16",
+ "duration": "PT63M40S",
+ "contentUrl": "https://www.youtube.com/watch?v=9kQVzXv_z7w",
+ "embedUrl": "https://www.youtube.com/embed/9kQVzXv_z7w",
+ "publisher": {
+  "@type": "Organization",
+  "name": "Dialed In Health",
+  "url": "https://dialedin.health"
+ },
+ "hasPart": [
+  {
+   "@type": "Clip",
+   "name": "Are peptides legal? Why everyone is confused",
+   "startOffset": 0,
+   "endOffset": 16,
+   "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w&t=0s"
+  },
+  {
+   "@type": "Clip",
+   "name": "Meet Allie Oplinger, PA-C, owner of Thrive & Co.",
+   "startOffset": 16,
+   "endOffset": 65,
+   "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w&t=16s"
+  },
+  {
+   "@type": "Clip",
+   "name": "From athlete and nutrition to PA: catching people sooner",
+   "startOffset": 65,
+   "endOffset": 260,
+   "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w&t=65s"
+  },
+  {
+   "@type": "Clip",
+   "name": "What Thrive & Co. offers",
+   "startOffset": 260,
+   "endOffset": 307,
+   "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w&t=260s"
+  },
+  {
+   "@type": "Clip",
+   "name": "What is a peptide? A messenger made of amino acids",
+   "startOffset": 307,
+   "endOffset": 349,
+   "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w&t=307s"
+  },
+  {
+   "@type": "Clip",
+   "name": "Brain fog after baby and how NAD+ got her started",
+   "startOffset": 349,
+   "endOffset": 475,
+   "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w&t=349s"
+  },
+  {
+   "@type": "Clip",
+   "name": "The peptides people ask for most",
+   "startOffset": 475,
+   "endOffset": 586,
+   "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w&t=475s"
+  },
+  {
+   "@type": "Clip",
+   "name": "Peptides vs hormones, supplements and prescriptions",
+   "startOffset": 586,
+   "endOffset": 672,
+   "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w&t=586s"
+  },
+  {
+   "@type": "Clip",
+   "name": "Why gut health changes what supplements do",
+   "startOffset": 672,
+   "endOffset": 746,
+   "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w&t=672s"
+  },
+  {
+   "@type": "Clip",
+   "name": "Why peptides are trending right now",
+   "startOffset": 746,
+   "endOffset": 836,
+   "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w&t=746s"
+  },
+  {
+   "@type": "Clip",
+   "name": "What a first peptide visit looks like",
+   "startOffset": 836,
+   "endOffset": 902,
+   "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w&t=836s"
+  },
+  {
+   "@type": "Clip",
+   "name": "Oral vs injectable peptides",
+   "startOffset": 902,
+   "endOffset": 953,
+   "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w&t=902s"
+  },
+  {
+   "@type": "Clip",
+   "name": "Who is not a good fit for peptides?",
+   "startOffset": 953,
+   "endOffset": 1079,
+   "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w&t=953s"
+  },
+  {
+   "@type": "Clip",
+   "name": "HGH peptides: tesamorelin, sermorelin, CJC-1295, ipamorelin",
+   "startOffset": 1079,
+   "endOffset": 1187,
+   "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w&t=1079s"
+  },
+  {
+   "@type": "Clip",
+   "name": "Peptides are not a cheat code: lifestyle first",
+   "startOffset": 1187,
+   "endOffset": 1330,
+   "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w&t=1187s"
+  },
+  {
+   "@type": "Clip",
+   "name": "Peptides for inflammation: BPC-157, TB-500, KPV",
+   "startOffset": 1330,
+   "endOffset": 1478,
+   "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w&t=1330s"
+  },
+  {
+   "@type": "Clip",
+   "name": "Peptide stacks and why you cycle",
+   "startOffset": 1478,
+   "endOffset": 1615,
+   "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w&t=1478s"
+  },
+  {
+   "@type": "Clip",
+   "name": "Do you need to cycle GLP-1s?",
+   "startOffset": 1615,
+   "endOffset": 1654,
+   "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w&t=1615s"
+  },
+  {
+   "@type": "Clip",
+   "name": "How to keep muscle on a GLP-1",
+   "startOffset": 1654,
+   "endOffset": 1808,
+   "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w&t=1654s"
+  },
+  {
+   "@type": "Clip",
+   "name": "Retatrutide: does it spare muscle?",
+   "startOffset": 1808,
+   "endOffset": 1958,
+   "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w&t=1808s"
+  },
+  {
+   "@type": "Clip",
+   "name": "Peptides for body recomposition",
+   "startOffset": 1958,
+   "endOffset": 2053,
+   "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w&t=1958s"
+  },
+  {
+   "@type": "Clip",
+   "name": "Perimenopause: hormones first, then peptides",
+   "startOffset": 2053,
+   "endOffset": 2168,
+   "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w&t=2053s"
+  },
+  {
+   "@type": "Clip",
+   "name": "Men in midlife: fatigue, sex drive, testosterone",
+   "startOffset": 2168,
+   "endOffset": 2330,
+   "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w&t=2168s"
+  },
+  {
+   "@type": "Clip",
+   "name": "Memory, cognition and where peptides come from",
+   "startOffset": 2330,
+   "endOffset": 2431,
+   "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w&t=2330s"
+  },
+  {
+   "@type": "Clip",
+   "name": "NAD+, MOTS-c and SS-31: the mitochondrial peptides",
+   "startOffset": 2431,
+   "endOffset": 2589,
+   "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w&t=2431s"
+  },
+  {
+   "@type": "Clip",
+   "name": "GHK-Cu, the copper peptide: skin, hair and nails",
+   "startOffset": 2589,
+   "endOffset": 2739,
+   "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w&t=2589s"
+  },
+  {
+   "@type": "Clip",
+   "name": "FDA categories: why the peptide rules keep changing",
+   "startOffset": 2739,
+   "endOffset": 2972,
+   "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w&t=2739s"
+  },
+  {
+   "@type": "Clip",
+   "name": "Research peptides online and mixing your own",
+   "startOffset": 2972,
+   "endOffset": 3120,
+   "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w&t=2972s"
+  },
+  {
+   "@type": "Clip",
+   "name": "Do you have to take peptides forever?",
+   "startOffset": 3120,
+   "endOffset": 3251,
+   "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w&t=3120s"
+  },
+  {
+   "@type": "Clip",
+   "name": "The biggest peptide misunderstanding",
+   "startOffset": 3251,
+   "endOffset": 3307,
+   "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w&t=3251s"
+  },
+  {
+   "@type": "Clip",
+   "name": "Injection myths she sees online",
+   "startOffset": 3307,
+   "endOffset": 3345,
+   "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w&t=3307s"
+  },
+  {
+   "@type": "Clip",
+   "name": "Red flags at a peptide clinic",
+   "startOffset": 3345,
+   "endOffset": 3497,
+   "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w&t=3345s"
+  },
+  {
+   "@type": "Clip",
+   "name": "Allie's billboard",
+   "startOffset": 3497,
+   "endOffset": 3548,
+   "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w&t=3497s"
+  },
+  {
+   "@type": "Clip",
+   "name": "How to find Thrive & Co.",
+   "startOffset": 3548,
+   "endOffset": 3616,
+   "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w&t=3548s"
+  },
+  {
+   "@type": "Clip",
+   "name": "Why this work matters to her",
+   "startOffset": 3616,
+   "endOffset": 3795,
+   "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w&t=3616s"
+  },
+  {
+   "@type": "Clip",
+   "name": "Closing",
+   "startOffset": 3795,
+   "endOffset": 3820,
+   "url": "https://www.youtube.com/watch?v=9kQVzXv_z7w&t=3795s"
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "@id": "https://dialedin.health/podcast/episode-51-peptides-explained#faq",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What is a peptide?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "A peptide is a chain of amino acids that acts as a messenger in the body, telling it to do something. Allie Oplinger, PA-C, of Thrive & Co. in Sioux Falls notes that some long used medicines, like insulin, are peptides too. Supplements are now often labeled peptides, which adds to the confusion."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Are peptides safe?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Not all peptides are equally safe, says Allie Oplinger, PA-C. Safety depends on the specific peptide, your health history, your medications and where the product is made. She screens for past cancer, kidney or liver issues and drug interactions, and she uses pharmacies that batch test and label each prescription for one person."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Who should not take peptides?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Anyone with a history of cancer, including skin cancer, is her number one no, because some peptides increase cell turnover. Other conditions, like kidney or liver impairment, and current medications are reviewed one person at a time. Talk with a licensed provider before starting any peptide."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Why are most peptides injected instead of taken by mouth?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Absorption. Some peptides, like NAD+, are not absorbed through the gut at all. Oral supplements also depend on gut health. Allie points to oral B12 as an example: only about 10 to 20% is absorbed, which is why oral doses run higher than injected doses."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do you have to cycle peptides?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Many peptides are cycled, with planned breaks, so the body's own signal is not muted. Not every peptide needs it. Allie cycles MOTS-c about twice a year at most and SS-31 over about a month, one to two times a year. GLP-1s technically do not need cycling."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do you keep muscle on a GLP-1?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Allie tracks body composition with an InBody scan, puts protein first at every meal, spreads food into smaller meals, and pairs the medication with strength training and sleep. If someone cannot eat on a GLP-1, she sees that as a sign the dose may need to come down."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What are red flags at a peptide clinic?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Clinic branded vials handed off a shelf, a pharmacy that never asks your name, birth date, allergies and medications, no licensed prescriber, and no follow-up. Allie says peptides are prescriptions and should be dispensed and monitored like any other prescription."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Where can I get peptide therapy in Sioux Falls, SD?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Thrive & Co., led by Allie Oplinger, PA-C, offers peptide therapy, hormone optimization, medical weight loss and IV therapy at 7520 S Grand Arbor Court, Suite 135, Sioux Falls, SD. Book at thriveandco.janeapp.com or call or text (605) 405-8747."
+   }
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "MedicalWebPage",
+ "@id": "https://dialedin.health/podcast/episode-51-peptides-explained#medical",
+ "url": "https://dialedin.health/podcast/episode-51-peptides-explained",
+ "name": "Peptides Explained: What's Safe, What's Hype",
+ "description": "Are peptides safe? A Sioux Falls PA explains peptides, BPC-157, GLP-1s, stacks and the red flags to watch for before you start.",
+ "lastReviewed": "2026-12-16",
+ "inLanguage": "en-US",
+ "specialty": {
+  "@type": "MedicalSpecialty",
+  "name": "Peptide therapy and hormone optimization"
+ },
+ "audience": {
+  "@type": "Audience",
+  "audienceType": "Adults considering peptide therapy"
+ },
+ "reviewedBy": {
+  "@id": "https://dialedin.health/#allie-oplinger"
+ },
+ "isPartOf": {
+  "@id": "https://dialedin.health/podcast/episode-51-peptides-explained#episode"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Person",
+ "@id": "https://dialedin.health/#melissa-goodwin",
+ "name": "Melissa Goodwin",
+ "jobTitle": "Host, Dialed In Health",
+ "url": "https://dialedin.health",
+ "sameAs": [
+  "https://www.youtube.com/@dialedinhealth"
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Person",
+ "@id": "https://dialedin.health/#allie-oplinger",
+ "name": "Allie Oplinger",
+ "honorificSuffix": "PA-C",
+ "jobTitle": "Physician Assistant, Owner",
+ "url": "https://thriveandco.clinic",
+ "worksFor": {
+  "@type": "MedicalClinic",
+  "name": "Thrive & Co.",
+  "url": "https://thriveandco.clinic",
+  "telephone": "+1-605-405-8747",
+  "email": "info@thriveandco.clinic",
+  "address": {
+   "@type": "PostalAddress",
+   "streetAddress": "7520 S Grand Arbor Court, Suite 135",
+   "addressLocality": "Sioux Falls",
+   "addressRegion": "SD",
+   "postalCode": "57108",
+   "addressCountry": "US"
+  },
+  "areaServed": [
+   "Sioux Falls, SD"
+  ]
+ },
+ "sameAs": [
+  "https://thriveandco.clinic"
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "@id": "https://dialedin.health/podcast/episode-51-peptides-explained#breadcrumb",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Dialed In Health",
+   "item": "https://dialedin.health"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Podcast",
+   "item": "https://dialedin.health/podcast"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Episode 51: Peptides Explained",
+   "item": "https://dialedin.health/podcast/episode-51-peptides-explained"
+  }
+ ]
+}
+</script>
+<script>
+(function(){
+  var T="Peptides Explained: What's Safe, What's Hype", D="Are peptides safe? A Sioux Falls PA explains peptides, BPC-157, GLP-1s, stacks and the red flags to watch for before you start.", U="https://dialedin.health/podcast/episode-51-peptides-explained", I="https://img.youtube.com/vi/9kQVzXv_z7w/maxresdefault.jpg";
+  try{ document.title = T; }catch(e){}
+  function meta(sel,attr,val,content){var m=document.querySelector(sel);if(!m){m=document.createElement('meta');m.setAttribute(attr,val);document.head.appendChild(m);}m.setAttribute('content',content);}
+  meta('meta[property="og:title"]','property','og:title',T);
+  meta('meta[property="og:description"]','property','og:description',D);
+  meta('meta[property="og:url"]','property','og:url',U);
+  meta('meta[property="og:image"]','property','og:image',I);
+  meta('meta[name="twitter:title"]','name','twitter:title',T);
+  meta('meta[name="twitter:description"]','name','twitter:description',D);
+  meta('meta[name="twitter:image"]','name','twitter:image',I);
+})();
+</script>
+<section class="ephero"><div class="ephero-i">
+  <div class="htag">Dialed In Health &middot; Episode 51</div>
+  <h1 class="eph1">Peptides Explained: <em>What&#x27;s Safe, What&#x27;s Hype</em></h1>
+  <p class="epsub">Allie Oplinger, PA-C, of Thrive &amp; Co. in Sioux Falls on peptides, GLP-1s, stacks and red flags. Full transcript.</p>
+  <div class="eptags"><span class="tag">Peptides</span><span class="tag">BPC-157</span><span class="tag">GLP-1</span><span class="tag">NAD+</span></div>
+  <div class="epbyline">December 16, 2026 &middot; 64 min &middot; Allie Oplinger &middot; PA-C, Thrive &amp; Co.</div>
+</div></section>
+<div class="body">
+<main>
+<div class="bcrumb"><a href="https://dialedin.health">Dialed In Health</a><span>/</span><a href="/podcast">Podcast</a><span>/</span>Episode 51</div>
+<div class="answer">Peptides are chains of amino acids that act as messengers in the body. Whether one is safe depends on the specific peptide, your health history and where it is made. <strong>Allie Oplinger, PA-C</strong>, owner of Thrive &amp; Co. in Sioux Falls, SD, is a physician assistant who prescribes peptides. She explains what peptides do, who should not take them, and the red flags to watch for.</div>
+<div class="vwrap" id="video"><iframe src="https://www.youtube.com/embed/9kQVzXv_z7w?enablejsapi=1" title="Peptides Explained: What's Safe, What's Hype" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<div class="dih-pl"><span class="dih-pl-label">Listen &amp; subscribe</span><div class="dih-pl-btns"><a href="https://www.youtube.com/watch?v=9kQVzXv_z7w" target="_blank" rel="noopener">YouTube</a><a href="https://open.spotify.com/episode/4BAd7ojrflXqa8iXlN5Bl4" target="_blank" rel="noopener">Spotify</a><a href="https://podcasts.apple.com/us/podcast/dialed-in-health/id1885383990" target="_blank" rel="noopener">Apple Podcasts</a><a href="https://www.iheart.com/podcast/263-dialed-in-health-326899524" target="_blank" rel="noopener">iHeartRadio</a></div></div>
+<div class="spot"><iframe src="https://open.spotify.com/embed/episode/4BAd7ojrflXqa8iXlN5Bl4?utm_source=generator" width="100%" height="152" frameborder="0" loading="lazy" title="Dialed In Health Episode 51 on Spotify" allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe></div>
+<div class="sh">Episode <em>Chapters</em></div>
+<ul class="chapters">
+<li><a href="#video" data-t="0"><span class="t">0:00</span> Are peptides legal? Why everyone is confused</a></li>
+<li><a href="#video" data-t="16"><span class="t">0:16</span> Meet Allie Oplinger, PA-C, owner of Thrive &amp; Co.</a></li>
+<li><a href="#video" data-t="65"><span class="t">1:05</span> From athlete and nutrition to PA: catching people sooner</a></li>
+<li><a href="#video" data-t="260"><span class="t">4:20</span> What Thrive &amp; Co. offers</a></li>
+<li><a href="#video" data-t="307"><span class="t">5:07</span> What is a peptide? A messenger made of amino acids</a></li>
+<li><a href="#video" data-t="349"><span class="t">5:49</span> Brain fog after baby and how NAD+ got her started</a></li>
+<li><a href="#video" data-t="475"><span class="t">7:55</span> The peptides people ask for most</a></li>
+<li><a href="#video" data-t="586"><span class="t">9:46</span> Peptides vs hormones, supplements and prescriptions</a></li>
+<li><a href="#video" data-t="672"><span class="t">11:12</span> Why gut health changes what supplements do</a></li>
+<li><a href="#video" data-t="746"><span class="t">12:26</span> Why peptides are trending right now</a></li>
+<li><a href="#video" data-t="836"><span class="t">13:56</span> What a first peptide visit looks like</a></li>
+<li><a href="#video" data-t="902"><span class="t">15:02</span> Oral vs injectable peptides</a></li>
+<li><a href="#video" data-t="953"><span class="t">15:53</span> Who is not a good fit for peptides?</a></li>
+<li><a href="#video" data-t="1079"><span class="t">17:59</span> HGH peptides: tesamorelin, sermorelin, CJC-1295, ipamorelin</a></li>
+<li><a href="#video" data-t="1187"><span class="t">19:47</span> Peptides are not a cheat code: lifestyle first</a></li>
+<li><a href="#video" data-t="1330"><span class="t">22:10</span> Peptides for inflammation: BPC-157, TB-500, KPV</a></li>
+<li><a href="#video" data-t="1478"><span class="t">24:38</span> Peptide stacks and why you cycle</a></li>
+<li><a href="#video" data-t="1615"><span class="t">26:55</span> Do you need to cycle GLP-1s?</a></li>
+<li><a href="#video" data-t="1654"><span class="t">27:34</span> How to keep muscle on a GLP-1</a></li>
+<li><a href="#video" data-t="1808"><span class="t">30:08</span> Retatrutide: does it spare muscle?</a></li>
+<li><a href="#video" data-t="1958"><span class="t">32:38</span> Peptides for body recomposition</a></li>
+<li><a href="#video" data-t="2053"><span class="t">34:13</span> Perimenopause: hormones first, then peptides</a></li>
+<li><a href="#video" data-t="2168"><span class="t">36:08</span> Men in midlife: fatigue, sex drive, testosterone</a></li>
+<li><a href="#video" data-t="2330"><span class="t">38:50</span> Memory, cognition and where peptides come from</a></li>
+<li><a href="#video" data-t="2431"><span class="t">40:31</span> NAD+, MOTS-c and SS-31: the mitochondrial peptides</a></li>
+<li><a href="#video" data-t="2589"><span class="t">43:09</span> GHK-Cu, the copper peptide: skin, hair and nails</a></li>
+<li><a href="#video" data-t="2739"><span class="t">45:39</span> FDA categories: why the peptide rules keep changing</a></li>
+<li><a href="#video" data-t="2972"><span class="t">49:32</span> Research peptides online and mixing your own</a></li>
+<li><a href="#video" data-t="3120"><span class="t">52:00</span> Do you have to take peptides forever?</a></li>
+<li><a href="#video" data-t="3251"><span class="t">54:11</span> The biggest peptide misunderstanding</a></li>
+<li><a href="#video" data-t="3307"><span class="t">55:07</span> Injection myths she sees online</a></li>
+<li><a href="#video" data-t="3345"><span class="t">55:45</span> Red flags at a peptide clinic</a></li>
+<li><a href="#video" data-t="3497"><span class="t">58:17</span> Allie&#x27;s billboard</a></li>
+<li><a href="#video" data-t="3548"><span class="t">59:08</span> How to find Thrive &amp; Co.</a></li>
+<li><a href="#video" data-t="3616"><span class="t">60:16</span> Why this work matters to her</a></li>
+<li><a href="#video" data-t="3795"><span class="t">63:15</span> Closing</a></li>
+</ul>
+<div class="sh">Key <em>Takeaways</em></div>
+<ul class="klist">
+<li>A peptide is an amino acid messenger. Insulin is one.</li>
+<li>Safety depends on the peptide, your history and the source.</li>
+<li>Any cancer history is the number one no.</li>
+<li>Some peptides, like NAD+, are not absorbed by mouth.</li>
+<li>Lifestyle comes first. Peptides are not a cheat code.</li>
+<li>Many peptides are cycled. Not every one needs it.</li>
+<li>Get peptides through a licensed prescriber and a pharmacy that labels each prescription for you.</li>
+</ul>
+<div class="sh">Questions <em>Answered</em></div>
+<div class="qa"><h3>What is a peptide?</h3><p>A peptide is a chain of amino acids that acts as a messenger in the body, telling it to do something. Allie Oplinger, PA-C, of Thrive &amp; Co. in Sioux Falls notes that some long used medicines, like insulin, are peptides too. Supplements are now often labeled peptides, which adds to the confusion.</p></div>
+<div class="qa"><h3>Are peptides safe?</h3><p>Not all peptides are equally safe, says Allie Oplinger, PA-C. Safety depends on the specific peptide, your health history, your medications and where the product is made. She screens for past cancer, kidney or liver issues and drug interactions, and she uses pharmacies that batch test and label each prescription for one person.</p></div>
+<div class="qa"><h3>Who should not take peptides?</h3><p>Anyone with a history of cancer, including skin cancer, is her number one no, because some peptides increase cell turnover. Other conditions, like kidney or liver impairment, and current medications are reviewed one person at a time. Talk with a licensed provider before starting any peptide.</p></div>
+<div class="qa"><h3>Why are most peptides injected instead of taken by mouth?</h3><p>Absorption. Some peptides, like NAD+, are not absorbed through the gut at all. Oral supplements also depend on gut health. Allie points to oral B12 as an example: only about 10 to 20% is absorbed, which is why oral doses run higher than injected doses.</p></div>
+<div class="qa"><h3>Do you have to cycle peptides?</h3><p>Many peptides are cycled, with planned breaks, so the body&#x27;s own signal is not muted. Not every peptide needs it. Allie cycles MOTS-c about twice a year at most and SS-31 over about a month, one to two times a year. GLP-1s technically do not need cycling.</p></div>
+<div class="qa"><h3>How do you keep muscle on a GLP-1?</h3><p>Allie tracks body composition with an InBody scan, puts protein first at every meal, spreads food into smaller meals, and pairs the medication with strength training and sleep. If someone cannot eat on a GLP-1, she sees that as a sign the dose may need to come down.</p></div>
+<div class="qa"><h3>What are red flags at a peptide clinic?</h3><p>Clinic branded vials handed off a shelf, a pharmacy that never asks your name, birth date, allergies and medications, no licensed prescriber, and no follow-up. Allie says peptides are prescriptions and should be dispensed and monitored like any other prescription.</p></div>
+<div class="qa"><h3>Where can I get peptide therapy in Sioux Falls, SD?</h3><p>Thrive &amp; Co., led by Allie Oplinger, PA-C, offers peptide therapy, hormone optimization, medical weight loss and IV therapy at 7520 S Grand Arbor Court, Suite 135, Sioux Falls, SD. Book at thriveandco.janeapp.com or call or text (605) 405-8747.</p></div>
+<div class="sh">Myth <em>Busters</em></div>
+<div class="myth"><div class="myth-q">Myth: all peptides are safe.</div><div class="myth-a">Allie calls this the biggest misunderstanding out there. Not all peptides are created equal and not all are equally safe. It depends on the peptide, your history and where it is made.</div></div>
+<div class="myth"><div class="myth-q">Myth: a peptide can make up for the basics.</div><div class="myth-a">Nothing is a cheat code. Allie has the lifestyle talk with every person: sleep, water, movement you enjoy and good food come first.</div></div>
+<div class="myth"><div class="myth-q">Myth: stacking more peptides works better.</div><div class="myth-a">Too much of a good thing is still too much. Stacks need a designated plan and planned breaks, and not every combination is stable when mixed.</div></div>
+<div class="myth"><div class="myth-q">Myth: every peptide has to be cycled.</div><div class="myth-a">Many are cycled so the body&#x27;s own signal is not muted, but not every one needs it. GLP-1s technically do not need cycling.</div></div>
+<div class="myth"><div class="myth-q">Myth: a GLP-1 works better in the back of the arm at 9 p.m.</div><div class="myth-a">Allie says that is not factual. Anywhere under the skin is acceptable, just not your neck.</div></div>
+<div class="myth"><div class="myth-q">Myth: once you know your dose, buying research peptides online is the same thing.</div><div class="myth-a">You cannot know the purity or the dose you are giving yourself, and Allie sees people who go that route circle back.</div></div>
+<div class="sh">About <em>This Episode</em></div>
+<div class="prose">
+<p>Allie Oplinger, PA-C, is a physician assistant and the owner of Thrive &amp; Co., a wellness clinic in Sioux Falls, South Dakota. She was a collegiate athlete, studied nutrition, then trained as a PA. Thrive &amp; Co. offers peptide therapy, hormone optimization, medical weight loss, IV therapy, vitamin injections, labs and aesthetics.</p>
+<h3>What is a peptide?</h3>
+<p>Allie Oplinger, PA-C, describes a peptide as an amino acid sequence that works like a messenger. It sends a signal that tells the body to do something. She points out that peptides are not new to medicine. Insulin is a peptide. What is new is the trend, and the word now shows up on supplement labels too.</p>
+<h3>How are peptides different from supplements and hormones?</h3>
+<p>Hormones and peptides are both signals the body responds to. Many supplements are precursors that rely on your gut to absorb and convert them. Allie uses NAD+ as an example: its oral precursor, NMN, depends on the body to convert it, while NAD+ itself is not absorbed through the gut and is given by injection. She calls gut health one of the most important factors in whether supplements do much at all.</p>
+<h3>Why is everyone taking peptides right now?</h3>
+<p>Allie sees three drivers. People care about their health more than ever and want to be proactive. Social media is full of peptide content. And there is money in it, with new pharmacies reaching out to her clinic several times a day.</p>
+<h3>Who should not take peptides?</h3>
+<p>Any history of cancer, including skin cancer, is her number one no, because some peptides increase cell turnover. She also reviews kidney and liver function and current medications. She is open about the unknown: a person may not know if something is already there.</p>
+<h3>The peptides people ask about</h3>
+<p>Melissa and Allie walk through the HGH peptides (tesamorelin, sermorelin, CJC-1295 and ipamorelin), BPC-157, TB-500 and KPV for inflammation, the GLP-1s including tirzepatide and retatrutide, the mitochondrial group of NAD+, MOTS-c and SS-31, and GHK-Cu, the copper peptide. Allie explains the mitochondrial group with a car: NAD+ is the gasoline, MOTS-c is the oil change, SS-31 is the new battery.</p>
+<h3>Peptides are not a cheat code</h3>
+<p>Allie has the lifestyle conversation with every person. Sleep, water, movement you enjoy and good food come first. On a GLP-1, she watches body composition, puts protein first and pairs the medication with strength training. If someone cannot eat, she sees that as a sign the dose may need to come down.</p>
+<h3>Stacks, cycling and the FDA</h3>
+<p>Allie says too much of a good thing is still too much. Stacks need a designated plan and planned breaks, and not every combination is stable when mixed. She explains why the rules feel like shifting sand: the FDA reviews a long list of substances and can move them between categories, and she relies on her pharmacists to tell her what can be compounded.</p>
+<h3>Red flags at a peptide clinic</h3>
+<p>Clinic branded vials handed off a shelf, a pharmacy that never asks for your name, birth date, allergies and medications, no licensed prescriber, and no follow-up. She also cautions against buying research peptides online and mixing your own, because you cannot know the purity or the dose you are giving yourself.</p>
+<h3>Thrive &amp; Co.</h3>
+<p>7520 S Grand Arbor Court, Suite 135, Sioux Falls, SD 57108<br>Phone and text: <a href="tel:+16054058747">(605) 405-8747</a><br>Email: <a href="mailto:info@thriveandco.clinic">info@thriveandco.clinic</a><br>Website: <a href="https://thriveandco.clinic" target="_blank" rel="noopener">thriveandco.clinic</a><br>Book: <a href="https://thriveandco.janeapp.com" target="_blank" rel="noopener">thriveandco.janeapp.com</a><br>Directory listing: <a href="https://dialedin.health/directory/hormone-therapy/thrive-and-co">Thrive &amp; Co. on Dialed In Health</a></p>
+</div>
+<div class="sh">Full <em>Transcript</em></div>
+<div class="tr">
+<p><span class="ts">[0:00]</span> Recently, the government opened the door on BPC-157, which is a peptide. The internet says peptides are legal. There&#x27;s all kinds of confusion. Many of us out there are confused as to what to buy, where to buy it, what the differences are. So I&#x27;m super excited.</p>
+<p><span class="ts">[0:16]</span> Today we are here at Thrive and Co. I&#x27;m going to be talking with Allie Oplinger. She is a physician assistant, the owner of Thrive and Co. here in Sioux Falls, and she&#x27;s going to tell us the real real on peptides. Allie, welcome to the show. Thank you. Thanks for having us.</p>
+<p><span class="ts">[0:32]</span> I&#x27;m so glad you&#x27;re here. It&#x27;s it&#x27;s one of those things where I feel like everybody&#x27;s a little bit afraid to talk about peptides because we don&#x27;t want to say something, you know, that could be misinterpreted. And the rules, the sand is shifting. The rules are changing all the time. First of all, you and your background.</p>
+<p><span class="ts">[0:49]</span> So you are a physician assistant, which is different. I mean, I I work with a lot of NPs. I run into people who are nurses. Tell me a little bit about your background. What brought you into, you know, what brought you to Thrive and Co? I know there&#x27;s a lot there, so start wherever you&#x27;d like to.</p>
+<p><span class="ts">[1:05]</span> Yeah, I&#x27;ve been in the health and wellness industry for a lot of years. I grew up an athlete, so by default, I loved working out. I loved eating healthy. I was a collegiate athlete, then kind of working my way into what do I want to study in college? My first thing was nutrition, so this goes perfectly with all my hobbies.</p>
+<p><span class="ts">[1:22]</span> I love learning about how we can fuel our bodies, how we can take care of ourselves. Then was like, okay, I&#x27;m really interested in medicine as well, so that&#x27;s where the PA role came in. But when I first started working in medicine, I was often feeling like I was catching people too late, like I&#x27;m seeing them when they&#x27;re already unhealthy, and then I&#x27;m prescribing something to treat a diagnosis or treat a condition.</p>
+<p><span class="ts">[1:45]</span> And so I kind of felt like there was always something missing there. Like I wanted to catch them before it was. Bad enough. Like, where is the conversation happening beforehand? And so that&#x27;s where I really dove into this wellness side of medicine, looking at the preventative side of medicine. How can I help people be healthier before it gets too late?</p>
+<p><span class="ts">[2:02]</span> How can I help people look and feel their best before we get down the road a ways and have to prescribe? Or on the reverse side, when the fun part is, how do we make people healthier and they can get off some of the medications that they&#x27;re currently taking by healing the body, by looking at the bigger picture?</p>
+<p><span class="ts">[2:18]</span> And I think too, in the regular medicine space, I shouldn&#x27;t say regular, but like more conventional medicine model, a lot of it is protocol defined. Like we see a patient with this condition, these are the set of labs, and I was feeling really stuck in a box.</p>
+<p><span class="ts">[2:34]</span> And what I love is really looking at the whole picture, what labs are really needed, what what other avenues can we explore rather than just What&#x27;s in the protocol? So that&#x27;s kind of where I got this idea of like bigger picture, holistic wellness side of medicine that I created Thrive and Co.</p>
+<p><span class="ts">[2:56]</span> So that&#x27;s really the story behind it and how I got here. So tell me when you say you were seeing people, you know, further along, where where&#x27;s the ideal place that somebody enters into, you know, meet you or Thrive and Co. Where where should when should they start?</p>
+<p><span class="ts">[3:11]</span> That&#x27;s a hard question because I think any time is a good time to start. Okay, if you&#x27;re dealing with X, Y, Z symptoms and you&#x27;re at your worst, come see me. If you&#x27;re just looking to enhance what you&#x27;re already doing, you feel good, you look good, you&#x27;re, you know, sleeping well, all the things, but want even more or more of like a preventative, how can I age in the most gracefully way possible and be the healthiest version and continue to be healthy because I just want to be.</p>
+<p><span class="ts">[3:37]</span> Self-aware and healthy. I love helping those people as well, but it&#x27;s also, I think, some of my more proud moments are the ones where I get to see the full transition, the full, I&#x27;m at my worst, we&#x27;re grabbing tissues at their initial consult because they&#x27;re miserable or they&#x27;re the most unhealthy they&#x27;ve ever been, and then seeing them full turn around that full 180 of like, I feel the best I&#x27;ve ever felt in years.</p>
+<p><span class="ts">[4:03]</span> That&#x27;s the most fun, I would say, but anytime is a good time. To care about your health, absolutely. And so you, we&#x27;re going to talk about peptides here in a minute, but you do all kinds of things here. Maybe just give us a little bit of when you help people live their healthiest life. What are some of the tools that you have in your toolbox?</p>
+<p><span class="ts">[4:20]</span> Yeah, I think that&#x27;s really good question because we do so much here, and it&#x27;s really just a conversation that I start with patients. I have them fill out a little intake form. It really it&#x27;s just diving into what areas do they want to improve, where are they really struggling, and then I develop a lab. Panel based on what their needs are.</p>
+<p><span class="ts">[4:36]</span> Maybe that&#x27;s looking at vitamin deficiencies, hormone imbalances, you know, weight loss may be part of the picture as well. Nutrition, lifestyle, we talk about all of that. And so that&#x27;s something that, so when it comes to my services, it&#x27;s it&#x27;s really all of those things.</p>
+<p><span class="ts">[4:52]</span> It&#x27;s hormone replacement, it&#x27;s peptides, it&#x27;s weight loss, it&#x27;s vitamins. We do some IV therapies, a little bit of aesthetics here and there if we&#x27;re just looking to enhance our outer beauty as well, but, So yeah, that&#x27;s kind of, and more to grow in the future. Yeah, absolutely.</p>
+<p><span class="ts">[5:07]</span> So, well, let&#x27;s dig into the peptides a little bit. What what drew you to peptides? What&#x27;s exciting to you about peptides? I love peptides because they&#x27;re naturally occurring in the body. So a peptide is an amino acid sequence that&#x27;s essentially a messenger.</p>
+<p><span class="ts">[5:23]</span> It&#x27;s telling the body to do something. It&#x27;s creating an information, a signal. And with that, we can do so many things. We can heal from the inside out. I think. A lot of what I look at in like regular or more conventional medicine is we are suppressing something or masking something or putting a band-aid on it, whereas peptides can truly be healing, and so that&#x27;s probably where I fell in love with it the most.</p>
+<p><span class="ts">[5:49]</span> What drew me specifically to peptides actually was a personal story. I was struggling postpartum. I was told, you know, we joke around about pregnancy brain all the time. It&#x27;s like, Oh, haha! Like brain fog, pregnancy, and then postpartum, I got told by all my friends who are moms, &quot;Well, that&#x27;ll never go away.</p>
+<p><span class="ts">[6:07]</span> You&#x27;re like, you&#x27;re gonna have brain fog forever.&quot; And me working as a PA, and I&#x27;m like, I&#x27;m writing prescriptions. I would have my nurse check on me all the time. Like, hey, you need to double check me. And so I began doing more research into how do I help this. Brain fog that I&#x27;m dealing with, and it actually was what led me to NAD plus, one of my favorite.</p>
+<p><span class="ts">[6:25]</span> It&#x27;s actually not defined as a peptide; it&#x27;s a coenzyme, but it gets grouped in the peptide family of things, and it&#x27;s completely changed my life. And so that was one of the things that really got me started. I was like, this this is real. This is real medicine. This can heal. This can solve a problem, and it can do so with.</p>
+<p><span class="ts">[6:45]</span> With doing something that my body naturally makes, just giving it more of it. So I think I like it for that reason. That&#x27;s what drew me to it. Yeah. So what did you notice? Like, what did you feel when that you said it changed your life? What happened? Yeah. I mean, as we&#x27;ve all, I mean, a lot of us have been moms or new moms, and like, you may get a good night of sleep and may not.</p>
+<p><span class="ts">[7:02]</span> I love that the second I take it, with not the second, but about 30 minutes to an hour in, I feel like a fog is lifted. You know, have you ever just like woken up and you kind of like got to get out the cobwebs? It&#x27;s like. You just gotta, yeah, you gotta like work out the kinks a little and like stretch and do all the things, and then and then it&#x27;s like, okay, I&#x27;m ready for my day.</p>
+<p><span class="ts">[7:19]</span> Well, that&#x27;s like what NAD is. It&#x27;s like lifting this fog off my chest, and I can think more clear. I can focus better. My mood is better. Inflammation is better. Like even like that kind of like sluggish feeling you might feel when you&#x27;re really like inflamed in a workout.</p>
+<p><span class="ts">[7:36]</span> So like my recovery is better. I feel better and like. More agile in workouts, if that&#x27;s a good word to say. So it&#x27;s been a lot of different facets of my life. I initially started it for more the focus and brain fog, but it has transpired into so much more for me. It&#x27;s been a lot of different avenues that I&#x27;ve noticed improvements.</p>
+<p><span class="ts">[7:55]</span> So, so you guys do more peptides than anybody in town. Yeah, you guys do a ton of peptides. What do people come in asking for the most? Ooh, that&#x27;s a really good question. I think a lot of times, like the popular ones, the trendy ones, BPC-157, Trzepatide, NAD plus is maybe up there, MotC.</p>
+<p><span class="ts">[8:15]</span> Those are probably the more trendy ones that are trending online, and so they read about it and they&#x27;re like, &quot;Oh, I think this might be a good fit for me.&quot; But I think that&#x27;s my favorite part is when I can really sit down and chat with someone and dive into that and be like, &quot;Oh, this is actually a better fit.&quot; You know, and why that&#x27;s a better fit, and really understanding the pathology behind it, and which way the peptides work, and the mechanism that sometimes isn&#x27;t always portrayed online.</p>
+<p><span class="ts">[8:40]</span> Sure, right? Because we think we might, oh, I have brain fog, I&#x27;ve got poor sleep, like this is probably what I need, but really, there might be something else could be better. What do you think they&#x27;re hoping for? Do they ever share that with you? Yeah, I mean, we talk about their goals. I always ask their goals.</p>
+<p><span class="ts">[8:56]</span> I think their goals are really important because if I don&#x27;t align with their goals, then I&#x27;m not going to give them the outcome they want. So I always talk about goals and what expectations are going forward. I think that&#x27;s always an important thing to look at too, like because people always ask, like, how long till I&#x27;m going to feel better, or when will I notice the difference, or is this really going to work for me?</p>
+<p><span class="ts">[9:14]</span> You know, they want those expectations are important to know going into it, I think. And you said you feel a difference in like 30 minutes, which is wild. I know it kicks in. I mean, and it&#x27;s an injection, so like injections do hit the bloodstream differently than something that&#x27;s absorbed or taken orally, right?</p>
+<p><span class="ts">[9:29]</span> So different supplements that we take orally might not have the same impact as something that&#x27;s injected into the body either. I&#x27;m curious for those that maybe are, you know, they&#x27;ve seen some things about peptides, but they&#x27;re not really sure, you know, what exactly it is. You&#x27;ve mentioned it&#x27;s an amino acid.</p>
+<p><span class="ts">[9:46]</span> How does it work, and how is it different than Hormones, supplements, steroids, other other types of injections or or pills. I think they&#x27;re similar in their in some ways. Like hormones are still signals that the body responds to, as are peptides.</p>
+<p><span class="ts">[10:03]</span> So I think those kind of they can be similar, seen as simpler, because actually insulin is a peptide. There&#x27;s actually a lot of different medications that are peptides too in medicine that we&#x27;ve been prescribing for. Many, many years. Like what would be an example of that? So, like insulin would be one. There&#x27;s a different blood pressure medication like lisinopril is another peptide.</p>
+<p><span class="ts">[10:21]</span> So, there&#x27;s a couple different medicines that we use in medicine and have been used for a long time that also are peptides. So, I think peptides just have gotten more trendy is like the term. Okay. And even like now, supplements are even being labeled as peptides. And I think that&#x27;s because. A lot of what I see on the supplement side would be like the precursors.</p>
+<p><span class="ts">[10:40]</span> For example, like for NAD plus, there&#x27;s a precursor called NMN, and that&#x27;s something that can be absorbed orally. So they put it in a supplement form, but that relies on the body&#x27;s natural ability to convert to the NAD, if that makes sense.</p>
+<p><span class="ts">[10:55]</span> And so for NAD, that&#x27;s an injectable. That couldn&#x27;t be absorbed orally, and we&#x27;re relying on a little bit more of what the body&#x27;s able to do. And I think that&#x27;s where I kind of put supplements. It&#x27;s a lot of them are oral. We rely on our body&#x27;s ability to digest and absorb, and we have to have the right chemistry going on there.</p>
+<p><span class="ts">[11:12]</span> I&#x27;d argue that gut health is probably one of the number one important things. If you&#x27;re going to be taking supplements, if you don&#x27;t have good gut health, probably not going to do a lot for you. Whereas I think the injections are we a little bit more guarantee out of what. We&#x27;re gonna get because it&#x27;s something that is directly absorbed through the soft tissue and into the bloodstream.</p>
+<p><span class="ts">[11:31]</span> Got it. Okay, so if you have bad gut health, you might see a better response from a peptide than you would from a supplement. Yeah, I think so. Just because if there&#x27;s already a lot of inflammation and such going on, then the body isn&#x27;t able to break it down and absorb it properly, or maybe we&#x27;re missing certain enzymes in the gut to break something down or absorb it properly.</p>
+<p><span class="ts">[11:50]</span> And I mean, that&#x27;s not really Something totally new. A lot of times, when oral supplementation, we&#x27;ll see a higher dose given in an oral supplementation, like B12, for example, thousand micrograms in a B12 oral supplement. We wouldn&#x27;t necessarily need to do that daily if we were doing that in an injection.</p>
+<p><span class="ts">[12:08]</span> But because only, you know, 10 to 20% is absorbed from an oral supplement, we take that every day. Whereas an injection, we wouldn&#x27;t necessarily need to do every day because that dose is the dosing is just different, if that makes sense. Yeah, yeah. So, what do you think has You know, really been behind all of this trendiness around peptides.</p>
+<p><span class="ts">[12:26]</span> Oh, I think there&#x27;s just been an uptick in health in general. I think people are starting to care more about their health than they ever have been before. People are wanting to be proactive. People are wanting to live longer. How do I be the best version of myself?</p>
+<p><span class="ts">[12:42]</span> I don&#x27;t know. I think that it&#x27;s just, I mean, social media has a lot to do with it, I think too. I mean, people on TikTok now are talking about peptides. Like, I&#x27;ve seen, I mean, my whole feed is that, obviously. Yeah. Your phone listens to what you talk about every day. So my whole feed is peptide this, peptide that, and what&#x27;s on the new and upcoming and research this, research that.</p>
+<p><span class="ts">[13:03]</span> So that&#x27;s my whole feed. And I know if you search one time one peptide, it&#x27;s like your whole feed just blows up with it. But there&#x27;s also been a lot of, I think, money in it. I mean, I&#x27;ve seen more and more pharmacies. I mean, we&#x27;ve had, gosh, probably five emails alone today of different pharmacies that are up and coming and trying to promote their peptide products.</p>
+<p><span class="ts">[13:23]</span> So I think a money thing too, probably. Sure. To some extent. Yeah. Well, I think for for the average population, it&#x27;s it&#x27;s really confusing. One, they have these crazy names like BPC-157 and MotC, and it&#x27;s like, what even it sounds like Star Wars, right?</p>
+<p><span class="ts">[13:40]</span> Yeah, it totally does. It&#x27;s hard to know what, like, what what even is this? Yeah. So, how would if somebody is interested in that, they want to feel better, maybe they&#x27;ve tried supplements and not had great results, and they&#x27;re curious about peptides. What does that first visit look like? A conversation.</p>
+<p><span class="ts">[13:56]</span> Okay, like I want someone to just come in and let&#x27;s talk, so they can understand. The one thing that I love, like, about with patients here and being able to kind of have my own schedule is I can set aside as much time as I possibly need with a patient, and I never want someone to leave here not understanding what they&#x27;re taking and why they&#x27;re taking it, because I think just what you said, we got all these weird acronyms and what do they all mean.</p>
+<p><span class="ts">[14:19]</span> I don&#x27;t necessarily think they have to memorize the acronym because those can be a lot, but I think if they understand what they&#x27;re taking and why they&#x27;re taking it and the expected outcomes and expected kind of things to look for, then the names don&#x27;t necessarily matter, I guess. But I think a conversation, I come have everyone come in, we might do labs depending on, You know, depending on what their symptoms are or what their goals are, I think labs are a really important piece of the puzzle.</p>
+<p><span class="ts">[14:45]</span> Some people are really hesitant to take labs. Maybe it&#x27;s a cost thing because labs can get expensive. So that&#x27;s the one thing with labs. But I think it&#x27;s just really a conversation that we start with and learning about their goals and what they. want to achieve with peptide therapy. So you mentioned there&#x27;s some that are oral and then some you inject.</p>
+<p><span class="ts">[15:02]</span> What is the difference? Why would you not want to take them orally? Why why do you need to inject them? I think just what we talked about before, you know, limited absorption, limited benefits when you know we&#x27;re we&#x27;re dealing with just gut health is just a huge issue that I see.</p>
+<p><span class="ts">[15:18]</span> A lot of people when we try to take something orally, it&#x27;s Really hit or miss, and I tell people that. I&#x27;m like, you know, I think unless gut health is in its prime, and you really are focused on when the timing of when you take something, you may not get as good a result as what you do with the injections.</p>
+<p><span class="ts">[15:37]</span> And some peptides, again, are not bioavailable through the gut. So, like NAD, for example, we talked about, isn&#x27;t able to be absorbed. Through the GI tract, so some of the peptides aren&#x27;t even offered orally because of that. So it has to do with the absorption and how it&#x27;s bioavailable.</p>
+<p><span class="ts">[15:53]</span> Is there anyone else that might not be a good fit for peptides? Yeah. So anyone with a history of cancer of any kind, whether that be skin cancer or any cancer, okay, just because obviously there are some peptides that can increase cell turnover, and if there were any remnants of a cancer cell still in the body.</p>
+<p><span class="ts">[16:14]</span> That could potentially cause replication of that cancer cell. So cancer is kind of the number one no-no. You know, other things it just depends on the peptide and the safety. You know, if they have other medications that might contraindicate what they&#x27;re taking. So those things are kind of more individualized based on the patient&#x27;s health history and what they&#x27;re maybe already taking, or if they have kidney or liver impairment.</p>
+<p><span class="ts">[16:36]</span> So if they&#x27;ve got some other underlying medical conditions, then we&#x27;d have to address those based on maybe what the peptide is that we&#x27;re looking at. One of the things I&#x27;m curious about, you know, if you&#x27;ve had cancer, obviously that makes sense, but what if you don&#x27;t know? Like, what if you&#x27;ve got something lurking in there? Yeah, yeah.</p>
+<p><span class="ts">[16:52]</span> If you take peptides, could that cause that to proliferate? Absolutely, potentially. If there&#x27;s a cancer cell already in the body somewhere, and we stimulate that cell turnover, absolutely, it could cause cell or a cancer cell to grow.</p>
+<p><span class="ts">[17:09]</span> That&#x27;s the hardest part about peptides, and that is a big concern. It&#x27;s one of the questions I get asked. Honestly, quite frequently. Sure. So from a safety perspective, too, I think that&#x27;s where a lot of the concern comes from as well. A lot of other things we&#x27;re exposed to in the environment, chemicals, things we ingest, alcohol, other things are probably far worse.</p>
+<p><span class="ts">[17:28]</span> I mean, peptides again are naturally occurring in the body, so I do feel that they are safer than a lot of things we&#x27;re exposed to. But again, there is that unknown, because we don&#x27;t truly know if there&#x27;s a possible cancer cell sitting there waiting to. Be replicated, we don&#x27;t.</p>
+<p><span class="ts">[17:44]</span> Yeah, so it&#x27;s something that you, as a as a consumer, need to be aware of and comfortable with that, whatever that risk may be. If you feel like that risk is low and and want to go ahead, yeah. And I would imagine that has to do with age too. As you get older, there might be more. Risk factors always go up with age, right?</p>
+<p><span class="ts">[17:59]</span> That&#x27;s kind of with everything in life, but yeah. Unfortunately, yeah. So let&#x27;s talk about a couple of these names. These names are crazy. So we&#x27;ve got tesamorelin, somerlin, CJC. Like, so tell me. Tell me a little bit about these common, more common peptides, the ones that you see all the time on on Tik, I don&#x27;t, you know, TikTok or wherever, Instagram, all the things.</p>
+<p><span class="ts">[18:22]</span> So the three you just mentioned are all in a similar family of medications or peptides that are HGH peptides. So human growth hormone secretagogues. So they are trying to stimulate our body&#x27;s natural production of human growth hormone. So with human growth hormone, it&#x27;s often referred to as an anti-aging hormone.</p>
+<p><span class="ts">[18:39]</span> It&#x27;s the hormone that&#x27;s produced. In deep wave sleep, and we also get a little surge of it post workout. And so, when we are looking at like tesamorelin, CJC 1295, ipamorelin, surmurelin, those are all the most popular HGH peptides.</p>
+<p><span class="ts">[18:56]</span> So, when choosing which one, it&#x27;s really patient specific. Some have a little bit better. Benefits to body composition and body fat loss. Others have a little bit better benefits for sleep. Others have benefits for inflammation, muscle tone, muscle recovery, better energy, better mood.</p>
+<p><span class="ts">[19:15]</span> So if you think about what happens deep sleep, it&#x27;s our body&#x27;s reset for the day. So that&#x27;s where our body&#x27;s resetting from the day, our brain is resetting for the day, and that&#x27;s where the those have become really popular in anti-aging and wellness space because of Well, everyone wants to sleep better.</p>
+<p><span class="ts">[19:32]</span> Sure, everyone wants more muscle. Everyone wants to feel less achy and sore. Everyone wants to think more clear. So it kind of catches a lot of different symptoms when we think about aging. So I think that&#x27;s where those have become really trendy and popular. But they&#x27;re all in the same family.</p>
+<p><span class="ts">[19:47]</span> They all do similar things. They just work a little bit differently. You&#x27;re super fit, right? So you&#x27;ve, you&#x27;ve, I can tell you&#x27;ve got some muscles, right? Thanks, no. Obviously, you&#x27;ve got a nutrition background, so you eat well. At what point do you say to somebody like, Okay, I can give you this peptide, but like, what you really need to do is get off the couch.</p>
+<p><span class="ts">[20:05]</span> Absolutely, I have that conversation more times than I can count. It&#x27;s every day, all day, every single patient, even if they&#x27;re already healthy and doing the right things. Nothing is foolproof. Nothing is a cheat code. Everything needs to be combined with the basics: getting good sleep, making sure we&#x27;re drinking enough water, making sure we are being active, and I&#x27;m not really.</p>
+<p><span class="ts">[20:27]</span> Biased one way or another on activity or what someone does. I always say just do what you love. Like if you don&#x27;t want to, if you hate the workouts that you&#x27;re doing, you&#x27;re probably not going to stick with it. So like let&#x27;s find something you enjoy, whether that&#x27;s a walk with your dog or a Pilates class with your best friend. Like do something that you love.</p>
+<p><span class="ts">[20:43]</span> Yeah. And then eat well. Like I mean, I&#x27;ve always said that, and I even said that today. I had someone asking me about some different supplements, you know, collagen or isverterol. It&#x27;s like, well, actually, if you eat Some mixed berries and have a good amount of protein in your diet. Then, if you eat colorful, you won&#x27;t need all these X Y Z supplements and have a pill, you know, a pill canister of 18 different things you&#x27;re taking every day.</p>
+<p><span class="ts">[21:08]</span> So I think we have that conversation with everything. When peptides have to be combined with the right ingredients, it has to be your meeting in the middle. In giving it the effort that you&#x27;re going to put in, I mean, you have to. That&#x27;s unpopular advice. I know. Everyone comes in and is like, &quot;Peptides are going to make me lose 10 pounds, and I&#x27;m going to lose it all right here.&quot; Yeah, and I&#x27;m going to sleep better, and I&#x27;m like, &quot;Yeah, but okay.&quot; So, like, here&#x27;s a perfect example, right?</p>
+<p><span class="ts">[21:33]</span> Like, my typical, you know. Middle-aged male who wants to see a little bit more results in the gym, but he also wants to go have beer with his buddies, and then like he drinks a beer, you know, watching the Thursday night football game, and then goes to bed and is like, &quot;Well, I slept crappy.&quot; Well, your peptides aren&#x27;t going to help you sleep better if we still have the beer on board, right?</p>
+<p><span class="ts">[21:53]</span> Like, I can&#x27;t come, we can&#x27;t cheat the system that much. We we gotta do the right things to put the right things in place. If you want to see the results that you really, really want, let&#x27;s talk about inflammation and pain. Yeah. So there&#x27;s a number of peptides for that too.</p>
+<p><span class="ts">[22:10]</span> Give us like the down low on the popular ones. Maybe is there any that we haven&#x27;t heard about that you really think are are good? Yeah. Give us the give us the real. Well, you mentioned BPC-157 earlier, and that&#x27;s one of the most Popular ones. It stands for body protective compound.</p>
+<p><span class="ts">[22:26]</span> So that one actually has a little logic to it. Okay, that one is a peptide that&#x27;s isolated from the gut. It&#x27;s designed at creating new blood flow. Whenever we&#x27;ve gotten like, if you think about you twisted your ankle, your ankle swells, right? That&#x27;s blood flow being sent to that area to try to heal something.</p>
+<p><span class="ts">[22:42]</span> So what BPC-157 does is it targets any area of inflammation in the body by sending new blood flow to that area. Blood flow will help heal something faster, so that&#x27;s a really popular one for maybe inflammation that&#x27;s injury specific.</p>
+<p><span class="ts">[22:59]</span> It&#x27;s also really good for gut inflammation, as it is a gut peptide. I mentioned NAD plus earlier. That one can have inflammatory benefits, as its focus is overall cellular health and cellular function. Obviously, we need cellular energy to combat inflammation.</p>
+<p><span class="ts">[23:15]</span> The HGH peptides are also really good with inflammation. Because of that deep sleep that we get capitalized on, sleep is where our body&#x27;s repairing for the day. It&#x27;s our repair system. So combating inflammation. One thing we maybe didn&#x27;t mention is diet.</p>
+<p><span class="ts">[23:32]</span> Okay, things about diet can be really important for inflammation as well. Things like gluten, dairy, processed sugars, alcohol. Those are all things that can create more inflammation in the body. The GLP-1s are actually really, really good with inflammation.</p>
+<p><span class="ts">[23:48]</span> So terazepatide being the strongest one for anti-inflammatory benefits, both in the gut, but also I&#x27;ve had plenty of people that start it for weight loss and they&#x27;re like, man. My knees don&#x27;t hurt as bad, or my shoulder doesn&#x27;t hurt as bad. I&#x27;m actually sleeping better at night.</p>
+<p><span class="ts">[24:04]</span> My brain fog is gone, so that&#x27;s actually a really powerful anti-inflammatory as well. There&#x27;s a couple other ones that go with BPC or kind of get grouped in the family with BPC of like TB500 is another one that&#x27;s really good, specifically for joint healing.</p>
+<p><span class="ts">[24:20]</span> KPV is another one that&#x27;s really good for gut inflammation and gut healing. Yeah, there&#x27;s there&#x27;s a lot of so many. So again, you have to probably have a conversation and yes, determine which. So the people are stacking them. Tell me about the stacks and like what&#x27;s what what&#x27;s your thought on the stacks?</p>
+<p><span class="ts">[24:38]</span> Yeah, all in moderation. I am someone who&#x27;s tried dinging every peptide out there, and I can tell you, too much of a good thing is still too much of a good thing. So sometimes when I&#x27;ve stacked multiple things, I don&#x27;t get as good of benefits when I do just one thing alone. And that is because I think sometimes too much is too much for a body.</p>
+<p><span class="ts">[24:56]</span> And I think when I see some of these biohackers that come to see me and they&#x27;re on eight different things, it&#x27;s like, okay, well, it&#x27;s not that it&#x27;s wrong; it just needs to be done correctly. So I think when someone&#x27;s stacking, they really need to have a designated protocol that they&#x27;re following and taking the appropriate breaks.</p>
+<p><span class="ts">[25:14]</span> So breaks are also really important when it comes to peptide therapies. We often hear the term cycle or cycling peptides. That is a very common practice in the peptide realm because of we can&#x27;t overload or the system. We can&#x27;t bombard the receptors with too much.</p>
+<p><span class="ts">[25:29]</span> Like again, too much of a good thing is too much of a good thing. Some pharmacies, you know, can&#x27;t promise the efficacy that they would promise. With like, for example, if you combine BPC and like what we call a glow stack. It&#x27;s a really popular, trendy one out there right now, but the purity can change with stacking different ones together.</p>
+<p><span class="ts">[25:49]</span> So you have to be really careful of which ones are getting stacked together because some play nice, others do not. And so that&#x27;s one thing I see with some of the online companies, they&#x27;ll just throw four things together, and those four things maybe actually aren&#x27;t meant to be together or aren&#x27;t stable when put together, if that makes sense.</p>
+<p><span class="ts">[26:07]</span> Yeah. So if if a peptide is an amino acid that your body already makes, maybe you&#x27;re maybe you make less of it over time or something, and you start injecting a peptide, let&#x27;s say it&#x27;s the BPC-157, will your body stop making it?</p>
+<p><span class="ts">[26:22]</span> Like I&#x27;ve heard this with different, you know, like maybe your body&#x27;s like, okay, I don&#x27;t need to do this anymore. I&#x27;m taking a break. Is that why you cycle? Absolutely, absolutely. I don&#x27;t, and I wouldn&#x27;t say that&#x27;s true with every peptide. Okay, but it is definitely a concern. We don&#x27;t want to shut down the natural process whatsoever.</p>
+<p><span class="ts">[26:37]</span> And most of the time with peptides, it&#x27;s signaling. So we still want, we&#x27;re just amplifying the signal that&#x27;s already there, but we don&#x27;t want to fully mute the signal that&#x27;s already there either. And so that&#x27;s also why it&#x27;s really important to take breaks. But again, you don&#x27;t have to cycle every single peptide. There&#x27;s certain ones you have to, and certain ones you don&#x27;t aren&#x27;t required.</p>
+<p><span class="ts">[26:55]</span> So it does depend on the peptide, yes. GLP-1s, do you need to cycle those? Technically, no. Okay. So those are ones that you do not have to cycle. Now, I would argue, is it safe for everyone to be on long term? That&#x27;s very case by case dependent and dependent on the patient&#x27;s medical conditions and what their goals are.</p>
+<p><span class="ts">[27:15]</span> How are what&#x27;s their nutrition like when they&#x27;re on the GLP-1? Are we eating enough? What&#x27;s their body fat percentage, body composition, things like that? So. Case by case dependent there. Okay, so I am really curious. How do you help people keep their muscle when they&#x27;re on?</p>
+<p><span class="ts">[27:34]</span> Because you get on a terazepatide or something, and you don&#x27;t really want to eat. And I&#x27;ve I have a lot of people in my age bracket who are like started it, still eat the same, lost some lost some weight. I don&#x27;t know. And so I hear a lot of that. How do you help them maintain muscle?</p>
+<p><span class="ts">[27:51]</span> So one of the things we&#x27;ve done now recently is starting to do in-body scale analysis. So we see their muscle at starting, and then we monitor that over time and make sure that we&#x27;re not losing muscle. But again, it&#x27;s a conversation and it&#x27;s education.</p>
+<p><span class="ts">[28:06]</span> So I think also what you mentioned there, where they can&#x27;t eat anything, that would be a red flag to me. Okay, as we need to lower the dose. I don&#x27;t want anyone to have their appetite so suppressed that they can&#x27;t eat something because I I have a nutrition background. I still want people eating all the things.</p>
+<p><span class="ts">[28:22]</span> I still want you to get a well well balanced nutrition. I really emphasize protein intake. Again, if you are getting fuller faster, protein should be the first thing we eat. Fill up with the rest of the good stuff if you can. Keeping portions smaller throughout the day so that we&#x27;re still able to get enough calories in.</p>
+<p><span class="ts">[28:40]</span> You might not be able to eat. Three large meals like you normally would because you&#x27;re going to be fuller quicker. But if you space it up and break it down and have a small snack here, a small snack here, you&#x27;re at least getting in enough calories than in your day. Strength training, really important.</p>
+<p><span class="ts">[28:55]</span> Adequate sleep, sleep, really important. You know, I think a lot of it just goes back to the basics, right? Like we got to do the lifestyle things. If you aren&#x27;t going to the gym. I mean, I you&#x27;ve seen it. Like we can, people can eat whatever they want on these and stop working out, and they&#x27;ll lose weight.</p>
+<p><span class="ts">[29:12]</span> Yeah, but they absolutely will lose muscle. It&#x27;s a very real side effect, and but that&#x27;s with anyone losing weight. The body&#x27;s not going to know which to pull from if we&#x27;re not prioritizing the good, the good things with it. So I have a few folks in my life that have they&#x27;ve lost a ton of weight, and now they&#x27;re trying to put muscle on while on the whatever it is.</p>
+<p><span class="ts">[29:32]</span> Yeah, what do they do? What what do you suggest there? Because they&#x27;re scared, they don&#x27;t want to put the weight back on. They don&#x27;t want to go off the thing. I think gradually declining the dose so that they can slowly increase caloric intake and be really strategic with it. It&#x27;s not just any calories; it has to be the right calories that they&#x27;re fueling their body with.</p>
+<p><span class="ts">[29:50]</span> It can&#x27;t just be let&#x27;s go, you know, eat a burger and French fries. It has to be the right calories that they&#x27;re getting because more food isn&#x27;t going to necessarily mean fat gain. It&#x27;s not that doesn&#x27;t always equate fat gain. Sometimes we can get a little bit of fat gain with muscle gain, but we have to be putting in the right ingredients.</p>
+<p><span class="ts">[30:08]</span> Again, that&#x27;s the protein intake, the good healthy carbs, and then combine that with resistance training. You can&#x27;t build muscle if you aren&#x27;t putting the muscles to work. Red A True Tide. Yeah, this is all over social media. Trendy, very trendy, and it&#x27;s like that&#x27;s the one where it&#x27;s like you don&#x27;t you won&#x27;t lose muscle on Red A True Tide.</p>
+<p><span class="ts">[30:25]</span> No, I don&#x27;t agree. I don&#x27;t agree. Tell me, yeah, tell me your thoughts on this one. I think it&#x27;s why it&#x27;s gotten really trendy. Bodybuilders started using it for cutting and things like that. But we have to remember they also have a lot of these people that have already started the Red A True Tide or the trend of it are people who are maybe already in the fitness realm who have a lot of body mass or or muscle mass.</p>
+<p><span class="ts">[30:45]</span> Yeah. The one thing that&#x27;s a little bit different than the others is that it. Doesn&#x27;t have quite as much appetite suppression as tirzepatide and semaglutide, and there&#x27;s less side effects involved. So people are able to eat a more or more calorie dense diet on the red a true tide, while still being able to lose weight because the third mechanism that&#x27;s added in would be the glucagon, which helps the body burn fat or target fat more readily for weight loss.</p>
+<p><span class="ts">[31:15]</span> So that&#x27;s why it&#x27;s getting trendy for the Preserved muscle, burning fat only, and that&#x27;s true. That that glucagon impact does help target fat specifically. But I would argue, if you&#x27;re still not working out or lifting weights, and you&#x27;re not eating any protein, and your diet&#x27;s crap, I mean, I still don&#x27;t think I still think the body is going to pull from whatever it&#x27;s going to pull from.</p>
+<p><span class="ts">[31:37]</span> And I&#x27;ve seen people lose muscle on any of the GLP ones. And that&#x27;s it&#x27;s all it&#x27;s still lifestyle. And I would say too, like we&#x27;ve gotten smarter, right? Ozempic was the first one, then you know, semaglutide, then tirzepatide, now redotruptide. We&#x27;re seeing what happened in the first go rounds, people losing muscle, and so now we&#x27;re like, whoa, whoa, whoa, we got to learn from that.</p>
+<p><span class="ts">[31:57]</span> And that&#x27;s where, you know, I think too, we&#x27;re just smarter when we&#x27;re talking about redotruptide because people have seen what we don&#x27;t want to happen, and now how do we correct that? So I would argue that some of the research is maybe a little bit skewed because. We&#x27;ve gotten smarter as people who are taking them, but also people who are prescribing them, having more conversations with patients.</p>
+<p><span class="ts">[32:17]</span> There&#x27;s way more education there that&#x27;s out there for patients who are taking GLP-1s. Even when you go to the grocery store, it&#x27;ll say GLP-1 friendly on a, you know, on a food label. So there&#x27;s way more out there that&#x27;s education for patients too. So I would say that there&#x27;s a combination of yes, the medication&#x27;s better, but also we&#x27;re just getting smarter in how we talk about things with patients too.</p>
+<p><span class="ts">[32:38]</span> So if someone says like, I really want, you know, to to do some body recomposition, and I want to, you know, I want the peptides that can help me do that. Yeah. What do you how how would you approach that conversation? Yeah. First and foremost, it&#x27;s lifestyle.</p>
+<p><span class="ts">[32:54]</span> Oh, it&#x27;s not what anyone wants to hear. I know, but I think it depends on what they&#x27;re struggling is. What are they struggling with too? If it&#x27;s a, I mean, for some people, it&#x27;s I have no motivation to get in the gym. Yeah. So then, how do we address that motivation? Maybe it&#x27;s we got to get better quality sleep. Yeah. Maybe we need to have more energy, a little more pep in our step.</p>
+<p><span class="ts">[33:11]</span> Or on the flip side, it&#x27;s man, I&#x27;m super motivated in the gym, but I just can&#x27;t put the sweets down. Right, so I think it kind of depends on what areas they struggle with the most. You know, a terzepatide is probably my favorite peptide for the craving control, getting rid of this the junk in the diet.</p>
+<p><span class="ts">[33:30]</span> It&#x27;s so good for helping with cravings and the food noise. So I love that for a diet control standpoint. If we&#x27;re really struggling with making healthy choices. That&#x27;s the one. Now, if we&#x27;re really wanting to get more motivation in the gym or see more muscle gains in the gym, I would go with an HGH peptide.</p>
+<p><span class="ts">[33:48]</span> There&#x27;s nothing better. Something like a CJC epimerolin is the best for muscle building, and fat loss to help with fat loss too and metabolism. So, but again, it kind of depends on what. Their areas of struggle are, and if they struggle with both, maybe a combination of both would be an appropriate situation too.</p>
+<p><span class="ts">[34:07]</span> And I often prescribe the two together because one helps preserve muscle and build lean muscle, while the other is going to help target the fat loss and the diet portion of things because maybe someone&#x27;s struggling with both, and that would be a good combination for them. So, for many women in your 40s, 50s, some even a little bit earlier than that, you lose estrogen, your skin starts to get dry, everything starts to dry out.</p>
+<p><span class="ts">[34:32]</span> Yeah. So you&#x27;ve got the hormone issues, you&#x27;ve got the weight gain issues. How do you balance like hormones, peptides, and you know, all of those things together, especially during a time where it&#x27;s really volatile? Yes.</p>
+<p><span class="ts">[34:47]</span> How do you help women through that? Or men, really. I suppose men have it. It&#x27;s actually really complex because, just what you said, their hormones in perimenopause are all across the board. Yeah. And you know, I think regular follow-up is number one. It&#x27;s key. I tell every one of my women and men, like, I&#x27;m here for you.</p>
+<p><span class="ts">[35:03]</span> I provide my phone number to all of my patients. They can contact me with anything. So, you know, with perimenopause, it&#x27;s hard. I don&#x27;t want to chase every little night sweat we have. We can&#x27;t dose adjust for one. Oh, I had one night of night sweats. But starting with hormones, getting hormones as Balanced as they can be, maybe we have a little estrogen support, a little progesterone support, maybe a little testosterone support, just to carry them through.</p>
+<p><span class="ts">[35:24]</span> Try to level the playing field as much as we can. Then we can add peptides in to address. I always start with hormones first. I think those are still the building blocks, still going to be the bread and butter, and then we can look at peptides for enhancement. But I think if you add in too many things all at once, Then it creates even more chaos, and with women going through already so much chaos, we can&#x27;t, we don&#x27;t want to introduce too much all at once because then that can just make them feel even worse.</p>
+<p><span class="ts">[35:52]</span> So it&#x27;s really, it&#x27;s really patient specific and it&#x27;s very conversational. Like all of my women that come in the doors, we have a Very personal relationship, and it&#x27;s we&#x27;re talking about hot flashes, we&#x27;re talking about sex drive, we&#x27;re talking about, yeah, what&#x27;s going on down there.</p>
+<p><span class="ts">[36:08]</span> We become very good friends in a hurry, yeah, because it does. I mean, things are changing week by week for them sometimes. Yeah. So, what about men? So, I&#x27;m sure they come in for testosterone, and then, you know, what what are some common things that men struggle with, kind of that midlife?</p>
+<p><span class="ts">[36:24]</span> Yeah, I think the number one thing is fatigue. Okay. They&#x27;re Just losing, they have that mid-afternoon slump. That&#x27;s usually the first one that gets them. Yep, mid-afternoon slump. They maybe feel a little more foggy. Sex drive will really get them in the door.</p>
+<p><span class="ts">[36:39]</span> If they lose that, that they usually have a lot of other things. And then if if the sex drive drops, then they&#x27;re walking in the door. Yep. Yeah. Once a guy loses that, they&#x27;re like, I got to do something. Yep. So that&#x27;s like the number one. Like if that&#x27;s gone, we got to talk about it. So.</p>
+<p><span class="ts">[36:54]</span> I joke around, but that&#x27;s actually really true. But yeah, I would say the same for men. I really focus on, okay, let&#x27;s make sure testosterone ranges are in good health for like in good balance first with estrogen, making sure vitamin levels are appropriate, and then we can look at enhancements with peptides.</p>
+<p><span class="ts">[37:12]</span> What are the most common? So there&#x27;s like glow stacks and stuff for women. What are the most common stacks for men that you see, or peptides in general? I I think HGH peptides. Okay. Surprisingly, terazepatide and redotruptide are becoming more and more popular in the men.</p>
+<p><span class="ts">[37:29]</span> I think for a while there was a little bit of a stigma, like women are the ones who only want to be thin. But I think with some of the inflammation benefits now that we&#x27;re that are becoming so much more widely talked about, men are more at ease to try it, or if they have a buddy that&#x27;s then tried it, then it&#x27;s okay for them.</p>
+<p><span class="ts">[37:48]</span> But for a while, it was just women that were like open to it. I think so. Men were kind of. More, I don&#x27;t know, just the stigma was different. Now I see a lot more men wanting to have conversations about terazepatide and redotruptide. Not so much the Ozempic.</p>
+<p><span class="ts">[38:03]</span> That one&#x27;s kind of been there, done that a little bit. We all got scared by Ozempic face. Yeah, that and the side effects. Yeah, just I mean, if you. If you can tolerate the side effects, I guess, but most people don&#x27;t want to live with that.</p>
+<p><span class="ts">[38:18]</span> Yeah, like the constipation and the things like that, or what are the other side effects? Yeah, the nausea, the heartburn. Oh yeah, I mean, those are big. I mean, some of the big ones, the hair loss with women was another one, really big one. But yeah, I would say the HGH peptides for men. BPC is really common in men too.</p>
+<p><span class="ts">[38:34]</span> The Wolverine blend, where it&#x27;s BPC and TB500. I see a lot of men with That are wanting those type of peptides to help with inflammation and recovery. They want to feel better in the gym and see more results in the gym, and body composition changes.</p>
+<p><span class="ts">[38:50]</span> But I&#x27;ve seen more and more gearing towards the GLP-1 side of things. Okay, okay. So we&#x27;re going to talk about the categorization here in a second, but I am curious because, so I&#x27;ve I&#x27;ve got family members with, you know, some, you know, my parents are getting older, so they&#x27;ve got some issues with memory and cognition.</p>
+<p><span class="ts">[39:09]</span> And if you Google any symptom, like there&#x27;s a peptide, like there&#x27;ll be a thousand companies that say this peptide will work, and it&#x27;s really tempting, especially when it feels like there&#x27;s no other options or no good options for you. Yeah, tell me a little bit. Are there the ones that we&#x27;ve talked about?</p>
+<p><span class="ts">[39:24]</span> Are there other peptides that have been deemed safe or that you can get from pharmacies that we haven&#x27;t talked about that are common? And then what about all these random ones that you find when you search specific conditions? Yeah, I think it would be really wise.</p>
+<p><span class="ts">[39:40]</span> This is where the provider comes into play, and this is where I have a lot of conversations with different pharmacies about the quality and the testing of it because it does matter. And like, there are a lot more that you can find online from these research-based sites versus what&#x27;s actually available from a pharmacy.</p>
+<p><span class="ts">[39:57]</span> So that&#x27;s really where I think we&#x27;d have to draw the line in the sand of like. Where are we getting it from? Where is it getting sourced from? Is it being tested from a standpoint, especially as someone who&#x27;s maybe looking for like cognitive thing, cognitive benefits, or someone who&#x27;s aging? We really have to be careful of where the sourcing is coming from.</p>
+<p><span class="ts">[40:14]</span> But some of the other ones that I love are SS31, MOTC. We didn&#x27;t really talk about that one. I maybe mentioned it briefly. The GHKCU, we talked a little bit about that one. Epitalon is another one that&#x27;s really popular in anti-aging space.</p>
+<p><span class="ts">[40:31]</span> Kiss peptid&#x27;s another one that&#x27;s there&#x27;s so many. I don&#x27;t know. What are these? What are those do? Yeah, they&#x27;re all so many things. So maybe I could explain. I&#x27;ll I&#x27;ll explain one of my favorite classes, the mitochondrial based peptides. So that&#x27;s the NAD plus, the MOTC and the SS31 get grouped together, but they all function differently.</p>
+<p><span class="ts">[40:53]</span> Okay. NAD plus I look at as the gasoline for the fuel tank. We need it every single one, every single day from You know, just like we need gasoline in our car to get from point A to point B, NAD plus is like the gasoline for our cells. Our cells need it to carry out their day-to-day functions.</p>
+<p><span class="ts">[41:10]</span> Okay. Now, every once in a while, we have to take the car in for an oil change, right? So we take the car in for an oil change. That&#x27;s MOTC. We&#x27;re getting a quick little tune-up, and MOTC also has a little bit of added benefits for insulin sensitivity and metabolism that NAD plus doesn&#x27;t.</p>
+<p><span class="ts">[41:28]</span> Carry, but it also helps with mitochondrial reset. So, the powerhouse of the cell, the energy producers of the cell, that&#x27;s where MOTC comes into play. So it&#x27;s like we&#x27;re taking the car in for an oil change. You don&#x27;t need it all the time. Don&#x27;t need it all the time. It&#x27;s meant to be cycled.</p>
+<p><span class="ts">[41:43]</span> We maybe only do two cycles max in a year. It&#x27;s not like just like you would get an oil change twice a year, right? So it&#x27;s not something you do long term. NAD plus you could continue to take, right? We still need gasoline in the tank, but every once in a while. We gotta go in for the oil change.</p>
+<p><span class="ts">[42:00]</span> Now SS31 is a step further. That&#x27;s where my engine check engine light&#x27;s on, or we gotta start using the cable cords to reset the battery. We need a new battery. That&#x27;s SS31. Again, not something that&#x27;s meant to be done long term.</p>
+<p><span class="ts">[42:15]</span> It&#x27;s often cycled in about a month span where we do it. That one again, usually one to two times a year where you would need to do or could do that one. So. That&#x27;s the whole mitochondrial-based peptides, the ones that focus on cellular health, cellular energy, cellular aging.</p>
+<p><span class="ts">[42:32]</span> Those are probably three of my favorite peptides. But to kind of break down what the differences are and how we prescribe them, and that&#x27;s very individualized too, of like where do we start? You know, if someone&#x27;s never been on any of the peptides and they&#x27;ve maybe are a little bit older patient population, I&#x27;d probably start with the full-blown reset.</p>
+<p><span class="ts">[42:51]</span> Start with SS31, and then work our way into the MOTC and then the NAD. Because sometimes, you know, or if it&#x27;s been someone who&#x27;s tried maybe a peptide before and it didn&#x27;t work well, whether that be any kind of peptide, I would kick back to one of the like an SS31 or a MOTC to help with cellular repair.</p>
+<p><span class="ts">[43:09]</span> Because if they&#x27;re not responding to a signal, usually has to do with cellular function being somewhat limited, or maybe they have too much inflammation going on for their body to respond to the signal. That&#x27;s getting really nitty gritty. No, I think that&#x27;s great. Well, GHKCU is a popular one. Yes, the skin peptide, the copper copper peptide.</p>
+<p><span class="ts">[43:26]</span> What&#x27;s real? What&#x27;s hype? Like, does it make your skin amazing? Like, have you? I&#x27;m sure you&#x27;ve tried it. I have. I take it. I love it. Yes. All right. Tell me. I have pictures. That&#x27;s what I always tell patients. Take pictures because I like I don&#x27;t have. Horrible skin to begin with, so I&#x27;m probably not like the most wow factor patient for this.</p>
+<p><span class="ts">[43:46]</span> But hair, skin, nails, I&#x27;ve also found benefits with my gut health. Collagen&#x27;s everywhere in the body, so even you know I don&#x27;t have a lot of joint pain, but even someone who is really struggling with joint pain could benefit from it because we do need collagen within our joints too, and our tissues and ligaments, right?</p>
+<p><span class="ts">[44:03]</span> So those are the maybe the unseen ones. Yeah. But I always encourage patients to take pictures. I&#x27;ve Noticed so much new hair growth. I mean, Tiffany and I, we were just talking about how like we&#x27;ve got all these flyaways because of I&#x27;ve noticed shoot at the front because we&#x27;re, you know, or your hairdresser is a good person to ask.</p>
+<p><span class="ts">[44:21]</span> Like they know your hair better than anyone, and they might notice, hey, like your hair is growing faster. Actually, one of the things that I first noticed was. My re, I kind of have like a recurring like 12 week appointment with my hair gal, and that&#x27;s just like I&#x27;m like just keep me on the schedule, and we&#x27;ll just keep doing this.</p>
+<p><span class="ts">[44:37]</span> You do have amazing hair. So it was funny because I called her, and it was like I was like, hey, I don&#x27;t, I&#x27;m not seeing an upcoming appointment on my calendar. She goes, Ali, it&#x27;s only been eight weeks, and I was like, but my hair growth, like where my color was. Oh, sure. I was like, I got, I got, I need a touch up already.</p>
+<p><span class="ts">[44:52]</span> So my hair was growing faster than when it had been prior, where 12 weeks was normally really. Reasonable for me, where I had enough growth where I could get my color touched up again. Whereas now it&#x27;s like eight weeks, it&#x27;s gonna get expensive. Yeah, I don&#x27;t have time.</p>
+<p><span class="ts">[45:08]</span> I don&#x27;t have time or money to do this eight weeks. Well, that&#x27;s a common thing that happens again with a lot of women as you get older, thinning hair. So that&#x27;s a good, good to know that that&#x27;s available. Men too. Oh, sure. We have a couple male patients. Okay, especially ones that are on testosterone, because testosterone sometimes can cause increase.</p>
+<p><span class="ts">[45:24]</span> It just Expedites the life cycle of a hair, okay, follicle, and so like male pattern baldness, we all like we&#x27;ve seen it, right? And I have a few men that have had awesome results. So with GHKCU, yes, okay, yes, they&#x27;ve sent me pictures.</p>
+<p><span class="ts">[45:39]</span> It&#x27;s fun to see. That&#x27;s very cool. All right, let&#x27;s talk a little bit about the recategorization. I say that right? Yes, I had to work work on that word a second. So it&#x27;s The landscape is like it feels like shifting sand. Like this is safe, it&#x27;s not safe. Buy this here, don&#x27;t buy this here.</p>
+<p><span class="ts">[45:55]</span> This is on the list, this isn&#x27;t on the list. For a consumer, it&#x27;s super confusing. And again, you go on the internets or the TikToks and you find all kinds of information that&#x27;s, you know, contradictory. It&#x27;s hard to know what to do. How do you help people navigate this?</p>
+<p><span class="ts">[46:12]</span> Because and the other thing is the cost, right? So it&#x27;s like, hey, I could buy this for 40 bucks. Yep. And I know plenty of people who&#x27;ve like. All of a sudden, they&#x27;re like, Amazon doesn&#x27;t sell reconstituted. What is not backwater? Yeah, the water, whatever it is, bacteriostatic water.</p>
+<p><span class="ts">[46:27]</span> Yes, can&#x27;t get it on Amazon anymore. I&#x27;m like, what are you doing with all of that? So, how do you help people navigate that? It&#x27;s really confusing. It is. It&#x27;s been confusing. So, I&#x27;ve been in this industry now for four and a half years, and even when I first started, I remember one of the first peptides I had tried was BPC-157, and I&#x27;m like, I fell in love.</p>
+<p><span class="ts">[46:46]</span> It cured my Achilles injury. And then within two months, it was FDA recategorized it, and they took it off the, you know, approved list from a 503a standpoint. So could no longer prescribe it. They found since found loopholes in pentadeca, another salt of it basically, but.</p>
+<p><span class="ts">[47:04]</span> The changes have been every other month, every other year, and they just recently revoted. And a lot of it has to do with the categorization. So category one versus category two, and that&#x27;s where the FDA ranks like on a safety profile.</p>
+<p><span class="ts">[47:19]</span> Okay. This list is crazy though. The list that the FDA is constantly looking at, things that we you wouldn&#x27;t even think of are on there, like B12, like vitamin B12 is on this list. It&#x27;s there&#x27;s a list of Hundreds of different vitamins, peptides that are on this list that the FDA is constantly reviewing and looking at.</p>
+<p><span class="ts">[47:37]</span> So at any point in time, anything on that reviewed or to be reviewed list could pop from a category one to a category two. And so as providers or clinicians, it&#x27;s really, it&#x27;s honestly kind of hard to keep up with. And a lot of it, I rely on my my pharmacists to notify me of when something&#x27;s.</p>
+<p><span class="ts">[47:56]</span> Not being available anymore, or when it has become available again, they&#x27;re the ones that obviously know firsthand. They&#x27;re the ones making the prescriptions, and so like I just got a call yesterday from one of my pharmacists who said, &quot;Hey, this pharmacy is no longer going to be able to make XYZ peptides, but here&#x27;s what we are still able to make,&quot; and that changes, unfortunately, far too often.</p>
+<p><span class="ts">[48:19]</span> Yeah, well, and it&#x27;s hard because like, what if you get attached to something and then all of a sudden it&#x27;s not available? What do you do then? There&#x27;s often been loopholes around it, which I don&#x27;t know if it&#x27;s a good or bad thing. But let&#x27;s say, for example, this BPC-157 was off the market or unable to be compounded for a while.</p>
+<p><span class="ts">[48:38]</span> They came out, so BPC-157 is pentadeca acetate. They came out with pentadeca arginate. It&#x27;s another salt of it. And essentially the same thing, equally bioavailable, does exactly the same thing. Administered, dosed exactly the same, but the pharmacy, because they just made it a different salt, was able to continue compounding it.</p>
+<p><span class="ts">[48:58]</span> Okay. Sometimes the pharmacists will work, Maybe on a loophole. Okay. Okay. So it might still be available. You just have to kind of make sure you work with your provider to understand. Yes. Might look a little different.</p>
+<p><span class="ts">[49:14]</span> Yes. I know that happens with my estrogen patches a lot. Like all of a sudden, it&#x27;s like, we don&#x27;t have that one. Oh, we can&#x27;t get it. Oh, we can get you this one, and it looks looks different, but they say it&#x27;s the same thing, and I&#x27;m just like, all right, I&#x27;ll take it. That&#x27;s a perfect example of it, and it&#x27;s like, you know, like patients on thyroid medications are like, the last time it was a blue pill, this time it&#x27;s a pink pill.</p>
+<p><span class="ts">[49:32]</span> Why is that? A lot of that has to do. Well, that could be supply things too, but I mean, it&#x27;s that&#x27;s a very good example of that. So, yeah, the compounding pharmacies do the same things. What about the folks that they get a peptide online, and they say, &quot;Well, it&#x27;s a lot cheaper.&quot; It says there&#x27;s a report.</p>
+<p><span class="ts">[49:50]</span> It says it&#x27;s, you know, I can get a report that says everything&#x27;s clean. What do you tell those folks? I&#x27;d ask them, &quot;How are you dosing it? Who&#x27;s managing it? What are you looking at from a lab standpoint? Do have you gotten labs done?&quot; I&#x27;ve had even friends of mine show up in my clinic and say, &quot;Here&#x27;s my, you know, bacteriostatic water.</p>
+<p><span class="ts">[50:10]</span> Here&#x27;s my powder. Can you mix this for me?&quot; I think there&#x27;s a lot. The answer is no. Always no. Anyone out there? No. So you can&#x27;t guarantee the purity and the efficacy when you&#x27;re mixing it yourself.</p>
+<p><span class="ts">[50:27]</span> So one thing that the pharmacy does for us always is they do the batch testing prior to after it&#x27;s been mixed, prior to it ever leaving the pharmacy. So we get that guarantee right off the bat. There&#x27;s no guesswork involved. I&#x27;ve had a lot of patients that, you know, are guessing which how many.</p>
+<p><span class="ts">[50:45]</span> Milliliters do I reconstitute with it, and that&#x27;s scary because if you don&#x27;t know what you&#x27;re reconstituting it with or what the amount is, then you truly don&#x27;t know what dose you&#x27;re giving yourself. And when it comes to an injection medication, we&#x27;ve just talked about absorption and how the injectables are way better absorbed than orals.</p>
+<p><span class="ts">[51:02]</span> You&#x27;re injecting something into your body that you might be. Is guesswork, right? And so I think that&#x27;s where the scary part is. And I&#x27;ll tell you firsthand, some of the peptides, like if you go look at Reddit or ask ChatGPT, what&#x27;s the appropriate dose for this?</p>
+<p><span class="ts">[51:18]</span> Some of the doses that are listed are insanely high, and that would never be something that you would want to start yourself off with, especially if this was one research based, two, you know, not being monitored by a provider, you&#x27;re just going to go willy nilly and inject yourself with the Chat GPT recommended dose, or the dose that worked for someone else on Reddit.</p>
+<p><span class="ts">[51:39]</span> How do you know that that&#x27;s the dose that&#x27;s appropriate for you and your body and your metabolism? And maybe you haven&#x27;t gotten labs done. There&#x27;s just too much what if involved in my mind, especially when you&#x27;re talking about injections. It&#x27;s different in the oral supplement world, right? Like a lot of those things, again, they&#x27;re not regulated by the FDA, but absorption isn&#x27;t what it is with injections.</p>
+<p><span class="ts">[52:00]</span> So injections, I mean. Should be used with caution and with monitoring. I think that&#x27;s a great point. I&#x27;m curious, how long does it last? Like, do you have to take peptides? Whether that&#x27;s, you know, GLP-1s, maybe a little bit different conversation, but or BP-157, is BPC.</p>
+<p><span class="ts">[52:19]</span> All these names are crazy to remember, but do you have to take them forever? Like, well, or do they stop? Like, what happens? Yeah, what happens next? I think a lot of it depends on lifestyle. I think that if we&#x27;re chronically stressed, if we&#x27;re Chronically not getting good sleep. If we&#x27;re not taking good care of ourselves, it may always be something that we benefit from or need.</p>
+<p><span class="ts">[52:39]</span> I think, you know, if we can utilize a lot of times, you know, I look at some of those situations that I see, and it&#x27;s getting people out of the rut that they&#x27;re in. Maybe they need to just feel a little better, have a little bit more energy to get themselves back motivated into working out or taking better care of themselves.</p>
+<p><span class="ts">[52:57]</span> And I think for a lot of people, once they start to feel good. Then it becomes fun. It&#x27;s addicting. They&#x27;re like, &quot;Oh, I feel good,&quot; and now I want to keep this up. And then they may not need the peptide forever. They may always want, they may always like it because they feel even better.</p>
+<p><span class="ts">[53:12]</span> But I think sometimes it&#x27;s just getting people over the hump of the slump that they&#x27;re in, maybe, and the rut that they&#x27;re in, or maybe they&#x27;re dealing with a lot of personal stress. And once that stress has subsided, they can kind of get themselves back on track. But And I think it depends again on the yeah the type of peptide too and what they&#x27;re you know with some of the injury ones like PPC I mean I&#x27;ve had numerous cases where we heal the injury and that injury doesn&#x27;t come back that&#x27;s amazing yeah so I mean for myself personally I&#x27;d been battling an Achilles injury for six years I&#x27;d done dry needling chiropractor shoe inserts you name it I took PPC 157 for five days and Continued to run, and I haven&#x27;t had pain since.</p>
+<p><span class="ts">[53:55]</span> I used to like have to wear special shoes because my Achilles hurt so bad, and now I I haven&#x27;t had pain since. So I don&#x27;t take BPC-157 for that anymore. I&#x27;m going to read you a few things, and I&#x27;m curious what your responses are. Because these are, you know, the biggest.</p>
+<p><span class="ts">[54:11]</span> What is the biggest misunderstanding that you think is out there with regards to peptides? Probably some of what we said earlier that all peptides are safe. I think that&#x27;s probably the biggest one. Oh, I can just, I mean, I can&#x27;t tell you how many times I&#x27;ve even seen patients of mine come in and they might start peptide therapy with me, and then they go online and go do it for themselves.</p>
+<p><span class="ts">[54:34]</span> Because now, with the guidance of me, they know what dose to take, they know how often to take it, how to cycle it. They&#x27;ve been working with me for two years, and then they go online and buy it themselves. And usually things circle back.</p>
+<p><span class="ts">[54:50]</span> They&#x27;re back, and I think there&#x27;s a reason for that. Not all peptides are created equal. Not all peptides are equally safe. What do you see online that makes you cringe? Ooh, you said you&#x27;ve got all your socials filled with peptide stuff now. So what do you see where you&#x27;re just like, you have to fight yourself to not rage type?</p>
+<p><span class="ts">[55:07]</span> I don&#x27;t know about rage type. I&#x27;m not a rage typer. I just, I just keep scrolling. We just, we don&#x27;t, we don&#x27;t waste our time with some of that. That&#x27;s good. I don&#x27;t know. I&#x27;ve seen some of these. People, I mean, I feel like I see it a lot with like the GLP ones of like, they&#x27;re convinced that the injection site, like, if I put it in the back of the arm and I do it 9 p.m., I get better results.</p>
+<p><span class="ts">[55:26]</span> That&#x27;s not factual. That&#x27;s a whole like, you got to do it in the back of your arm, right about here, and this is the technique that you do it. And then I&#x27;ve seen, I&#x27;ve seen all sorts of crazy places for injections, and I think that makes me giggle the most. I&#x27;m like, really? That&#x27;s anywhere underneath the skin is acceptable.</p>
+<p><span class="ts">[55:45]</span> Just not your neck. No. Yeah. No. No. These girls are so silly. They will really convince you that like this is the time of day you got to do it. You got to do. Yes. No. Yes. Okay. What are some red flags? Like we&#x27;ve kind of talked a little bit earlier.</p>
+<p><span class="ts">[56:00]</span> There&#x27;s a lot of I don&#x27;t know if it&#x27;s like hormone. I wouldn&#x27;t say hormone clinics are in vogue, but you see them. A lot of them are popping up now, and I think part of it is there&#x27;s a huge need, and women are finally getting served something that they&#x27;ve needed for a long time. But there are also a lot of them, right?</p>
+<p><span class="ts">[56:17]</span> And so, what are some red flags that you would say if you go somewhere, you should probably pay attention to these things if this is happening? Yes, and I&#x27;ve actually seen this because patients have, you know, patients travel between clinics. Clinic branded peptides, actually, because those are almost always coming from a research branded site.</p>
+<p><span class="ts">[56:39]</span> I just told you, I mean, Jack and I get approached. Five plus times a day by different research sites that want us to start selling their peptides, and they offer us this fancy deal. You can put the Thrive and Co label on it, and then prescribe prescribe these for a patient.</p>
+<p><span class="ts">[56:57]</span> If you don&#x27;t have a pharmacy that is requiring name, date of birth, allergies, medication list, that&#x27;s a huge issue. All of the peptides should be regulated by a A pharmacist, because that that&#x27;s just like anywhere else you go in a pharmacy, right?</p>
+<p><span class="ts">[57:13]</span> You have to have patient information, patient data. Each prescription needs to be designated for that patient. If someone&#x27;s just handing it off the shelf to you and it&#x27;s clinic labeled with their logo and their brand, huge red flag.</p>
+<p><span class="ts">[57:28]</span> Okay. Any others? Yeah, if you&#x27;re not having to see a provider, so I&#x27;ve seen some clinics that, yeah, you can go in, have a consult with a You know, non licensed PA, NP, someone who doesn&#x27;t have a prescription license, that&#x27;s a huge issue.</p>
+<p><span class="ts">[57:44]</span> These are prescriptions, and they shouldn&#x27;t be just handed off a shelf to someone. Monitoring too, I think, is really important. But some people won&#x27;t care about that. They&#x27;ll lost a follow up. They&#x27;ll take their peptide and go on their merry way. But if the clinic isn&#x27;t calling them or reaching out, I think that&#x27;s a red flag too.</p>
+<p><span class="ts">[58:01]</span> Well, the monitoring piece, I think, is important. I think there&#x27;s a lot of you, you know, whether it&#x27;s a tirzepatide or another peptide. You start to see little results, and you&#x27;re like, okay, things are going great. You know, we talked about earlier, there&#x27;s the body composition issues that if you&#x27;re not paying attention, you might be losing muscle.</p>
+<p><span class="ts">[58:17]</span> You might be, you know, all kinds of things that might be happening if you&#x27;re not having a provider sort of oversee your progress, see how those things are going. I&#x27;m curious if you had a billboard that you could put up. I&#x27;m going to give you a billboard right in the middle of town or on the interstate somewhere.</p>
+<p><span class="ts">[58:34]</span> What would you want it to say? I don&#x27;t do a lot of marketing, honestly. It&#x27;s good that you don&#x27;t have to. That&#x27;s great. Yeah, patients speak for themselves. Is there a is there a phrase that you tell people over and over again? My, I guess one of my like initial like slogans or what I was thinking of when I created Thrive and Co.</p>
+<p><span class="ts">[58:52]</span> was &quot;Your Wellness, Your Way,&quot; but I almost think that that&#x27;s like too broad now. I think looking for The best version of you in the most individualized way, or something. Yeah, I don&#x27;t know. Okay, maybe. Well, we can come back to that if you think of another, if you think of another one. This is where Jack comes into.</p>
+<p><span class="ts">[59:08]</span> Yeah, we have we have teams for that to help help people figure that out. Lastly, you you have the most peptides in town, or you prescribe some of the most peptides in town. For those that haven&#x27;t connected with you yet, how do they find you? Phone call.</p>
+<p><span class="ts">[59:24]</span> Email, website. Our website has all of our contact information on it, and that&#x27;s as simple as sending us a text. Even our phone number has the capability of text, and I feel like that&#x27;s probably the easiest way for most people to connect because they don&#x27;t want to have to pick up a phone and actually talk to someone.</p>
+<p><span class="ts">[59:41]</span> But they can also book directly online. Okay. Or they can send us an email to get booked too. So there&#x27;s a lot of different ways that they can. They can show up inside. We&#x27;ve actually had people just walk on in. And it&#x27;s Thrive and Co. Yeah, Thrive and Co. dot clinic. Okay, dot clinic. Yeah. So if you&#x27;re watching on YouTube, we&#x27;ll make sure to connect all of your and your social media, I&#x27;m sure as well.</p>
+<p><span class="ts">[60:00]</span> You have the socials. Yep, we&#x27;re on Facebook and TikTok. Okay, you are on the TikTok. All right, we&#x27;ll look for you there. So we&#x27;ll make sure to link all of Allie and Thrive and Co&#x27;s assets in the description. So if you&#x27;re watching on YouTube, click the description and you can connect with her there. Thank you so much.</p>
+<p><span class="ts">[60:16]</span> This was such a great conversation. I learned a ton, and I&#x27;m so glad that you were here to help demystify all of this because it is such a confusing landscape right now. But it&#x27;s also amazing that people are feeling so good and that they can like literally change their lives, which I&#x27;m sure you&#x27;ve seen.</p>
+<p><span class="ts">[60:34]</span> Truly, the most rewarding part of my job is like seeing the turnaround. I&#x27;ve cried over this. It&#x27;s It&#x27;s truly. I&#x27;ve done so many things in medicine, but this is by far the most rewarding. Like it has brought me to tears multiple times, and I I love seeing it.</p>
+<p><span class="ts">[60:50]</span> So, well, why don&#x27;t you close us out with maybe one of the stories of a client who&#x27;s transformed their lives? Yeah. So, I kind of brought up the conversation of tissues before, but, I specifically remember this woman. She actually came in and was quite.</p>
+<p><span class="ts">[61:06]</span> Angry, something about the online form. It wasn&#x27;t her deal. She couldn&#x27;t get it alone. She was quite angry, and I thinking to myself, wondering what&#x27;s going on here.&quot; Come to find out, she&#x27;s been dealing with sleeplessness. She hasn&#x27;t slept in months.</p>
+<p><span class="ts">[61:22]</span> She&#x27;s losing her relationship with her husband, her kids. She&#x27;s finding herself. Just raw or more irritable, on edge with her kids, and losing her way at her job. And I&#x27;m pulling out tissue after tissue in the middle of this conversation, and my heart&#x27;s just breaking for her.</p>
+<p><span class="ts">[61:38]</span> It started when she walked in, and she was already a little bit on edge. And then finally got her to just open up to me fully. We got her labs, sat her down, we came up with a plan, and within two months, she walked in this door and. I&#x27;m not kidding you. Like the staff, we were like, &quot;Is that the same person?&quot; Oh wow!</p>
+<p><span class="ts">[61:55]</span> I mean, it was just night and day difference. Her chin was lifted. Her smile was back. A few months later, actually, this is what brought me to tears is I actually got a call from her husband and was like, I don&#x27;t know what it is that you&#x27;ve done or what you&#x27;re doing, but he&#x27;s like, I have my best friend back.</p>
+<p><span class="ts">[62:12]</span> Oh, that&#x27;s amazing! And I thought maybe you got another client. No, no, not another client. Actually, he is not. He&#x27;s not a patient. Not yet. He simply, he simply just called to say thank you for his best friend back. And like, I remember at that moment, I was like, that is truly and like just something that gives you goosebumps because like obviously she was.</p>
+<p><span class="ts">[62:34]</span> At her worst, and to have someone that loves her dearly feel the need to reach out, like that&#x27;s how impactful it was, like in her day to day. Because I don&#x27;t live in everyone&#x27;s day to day, right? Like they&#x27;re only seen them for a brief moment, but for someone who loves them and cares about them to point it out and feel so inclined to like reach out about it, it&#x27;s just truly like the most rewarding feeling when you&#x27;re making a difference in that way.</p>
+<p><span class="ts">[62:58]</span> It&#x27;s not always what people think when they think of health. It&#x27;s like, oh, like they&#x27;ve lost 100 pounds or whatever, but this one was. Different for me, I think, because it was, it was so much more personal. I love that. Thank you so much. Well, thank you, Allie. Again, thank you for being on the show. Thank you for demystifying all things peptides.</p>
+<p><span class="ts">[63:15]</span> And again, if you want to connect with Allie, she&#x27;s at Thrive and Co. in Sioux Falls. Thanks for having me. Absolutely, thank you. That&#x27;s our show for today. If someone came to mind while you were listening, please send it to them. You never know when a little piece of information might change someone&#x27;s life. Make sure to subscribe so you don&#x27;t miss the next one as well.</p>
+<p><span class="ts">[63:34]</span> I&#x27;m Melissa Goodwin. Thank you so much for listening. And for now, the line is open.</p>
+</div>
+<div class="crisis"><p><strong>Before you change anything about your care</strong></p>
+<p>Allie Oplinger is a licensed physician assistant who prescribes peptides at her own clinic, and what she shares here is general education, not a plan for you. Peptides are prescriptions. Peptide rules change often, and she relies on her pharmacists for what can be compounded. Talk with a licensed provider about your history, including any cancer history, kidney or liver issues and current medications, before you start, stop or combine anything.</p>
+<p><strong>If you are in crisis</strong>, call or text 988 in the United States. For treatment referrals, the SAMHSA national helpline is 1-800-662-4357, free and confidential, 24 hours a day.</p></div>
+<p class="disc">This episode is educational and informational only. It is not medical advice and it is not a substitute for evaluation, diagnosis, or treatment by a licensed provider.</p>
+</main>
+<aside>
+  <div class="prov-dark">
+    <div class="prov-tag">Featured Provider</div>
+    <div class="prov-h">Thrive &amp; Co.</div>
+    <p class="prov-p">Peptide therapy, hormone optimization, medical weight loss and IV therapy in Sioux Falls, led by Allie Oplinger, PA-C.</p>
+    <a class="prov-btn" href="https://dialedin.health/directory/hormone-therapy/thrive-and-co">View the listing</a>
+  </div>
+  <div class="dir-card">
+    <div class="dir-h">Find a provider like Allie</div>
+    <p class="dir-p">Every provider in the Dialed In Health directory has been on the show. Search by what you actually need.</p>
+    <a class="dir-btn" href="/the-directory">Search the Directory</a>
+  </div>
+  <div class="sb-card">
+    <div class="sb-eyebrow">Free Newsletter</div>
+    <div class="sb-h">Get new episodes</div>
+    <p class="sb-p">Health and wellness news, provider spotlights, and insights.</p>
+    <input type="email" class="email-in" placeholder="your@email.com">
+    <a href="https://dialedinhealth.kit.com/bc70e0bc47" target="_blank" rel="noopener" class="sb-btn">Subscribe Free</a>
+  </div>
+  <div class="sb-card">
+    <div class="sb-eyebrow">More Episodes</div>
+    <div class="sb-h">Keep listening</div>
+    <p class="sb-p">Fifty one conversations with the providers you can actually book.</p>
+    <a href="/podcast" class="sb-btn">All Episodes</a>
+  </div>
+  <div class="prov-dark">
+    <div class="prov-tag">Are you a provider?</div>
+    <div class="prov-h">One conversation. Months of people finding you.</div>
+    <p class="prov-p">Every guest gets an episode page, transcript, directory listing, and clips, built and distributed for you.</p>
+    <a href="https://dialedinhealth.kit.com/39b0bb5dc1" target="_blank" rel="noopener" class="prov-btn">Apply to Be a Guest &rarr;</a>
+  </div>
+</aside>
+</div>
+<script>
+(function(){
+  var f=document.querySelector('.vwrap iframe'); if(!f) return;
+  document.querySelectorAll('.chapters a[data-t]').forEach(function(a){
+    a.addEventListener('click',function(){
+      var t=parseInt(a.getAttribute('data-t'),10)||0;
+      try{
+        f.contentWindow.postMessage(JSON.stringify({event:'command',func:'seekTo',args:[t,true]}),'*');
+        f.contentWindow.postMessage(JSON.stringify({event:'command',func:'playVideo',args:[]}),'*');
+      }catch(err){}
+    });
+  });
+})();
+</script>
