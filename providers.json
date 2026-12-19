@@ -150,7 +150,7 @@
       {
         "name": "Massage & Bodywork",
         "slug": "massage",
-        "count": 10,
+        "count": 11,
         "group": "Other"
       },
       {
@@ -13012,6 +13012,47 @@
         "twin-cities"
       ],
       "description": "Sanctuary Float Spa is based in Minnetonka, MN. Private float suites with Epsom-salt water, now paired with peptide therapy consultations."
+    },
+    {
+      "name": "RAPID Pain and Performance",
+      "slug": "rapid-pain-and-performance",
+      "master_category": "Massage & Bodywork",
+      "category_slug": "massage",
+      "blog_category": "Spa & Massage",
+      "subcategory": "RAPID NeuroFascial Reset + Therapeutic Massage",
+      "market": "Sioux Falls, SD",
+      "market_label": "Sioux Falls",
+      "additional_market_labels": [],
+      "service_area": "Sioux Falls and surrounding South Dakota communities.",
+      "address": "707 E 41st St, Ste 116, Sioux Falls, SD 57105",
+      "phone": "(605) 610-5142",
+      "website": "https://www.rapidpainandperformance.com",
+      "profile_url": "https://www.dialedin.health/directory/massage/rapid-pain-and-performance",
+      "google_rating": 5.0,
+      "reviews": 15,
+      "tier": "Listed",
+      "is_featured": false,
+      "is_guest": true,
+      "service_tags": [
+        "RAPID NFR",
+        "RAPID NeuroFascial Reset",
+        "fascia",
+        "headaches",
+        "TMJ",
+        "jaw pain",
+        "knee pain",
+        "sciatica",
+        "low back pain",
+        "plantar fasciitis",
+        "frozen shoulder",
+        "cupping",
+        "prenatal massage",
+        "Sioux Falls"
+      ],
+      "description": "Jessica Schnider, LMT, is a licensed massage therapist in Sioux Falls, South Dakota, licensed since 2011, and the owner of RAPID Pain and Performance at The Bodywork Co-op. She offers RAPID NeuroFascial Reset (RAPID NFR), a hands-on technique done over clothing while the client moves, designed to calm an overreactive nervous system and ease tight fascia. Clients often come to her for headaches, jaw and TMJ tension, knee pain, low back pain and sciatica, plantar fasciitis and frozen shoulder. She also offers customized, cupping and prenatal massage. Book online at rapidpainandperformance.com or call (605) 610-5142.",
+      "markets": [
+        "sioux-falls"
+      ]
     },
     {
       "name": "The Brost Clinic",
