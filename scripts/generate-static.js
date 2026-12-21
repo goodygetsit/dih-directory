@@ -120,7 +120,7 @@ const OLD_CATEGORY_ALIASES = {
   "spiritual-wellness": "spiritual-health-sacred-wellness",
 };
 const CATEGORY_META = {
-  "chiropractic-care": { name: "Chiropractic Care", icon: "🙌", description: "Find trusted chiropractors and spinal health specialists in Sioux Falls." },
+  "chiropractic-care": { name: "Chiropractic Care", icon: "🙌", description: "Find trusted chiropractors and spinal health specialists." },
   "physical-therapy": { name: "Physical Therapy & Rehabilitation", icon: "🏃", description: "Physical therapists, rehab clinics, and movement specialists." },
   "sports-medicine": { name: "Sports Medicine & Performance", icon: "⚡", description: "Sports medicine providers, athletic trainers, and performance coaches." },
   "mental-health": { name: "Mental Health & Counseling", icon: "🧠", description: "Therapists, counselors, and mental health professionals." },
@@ -375,7 +375,7 @@ function tierOf(provider, categorySlug) {
 
 function renderDirectoryIndex() {
   const title = "The Directory";
-  const description = `Find vetted health & wellness providers in Sioux Falls and surrounding areas. ${providers.length} providers across ${categories.length} categories.`;
+  const description = `Find vetted health & wellness providers in Sioux Falls, Minneapolis / St. Paul and online. ${providers.length} providers across ${categories.length} categories.`;
   const itemList = {
     "@context": "https://schema.org",
     "@type": "ItemList",
@@ -668,14 +668,68 @@ function renderCategoryPage(category) {
       </div>
       <div class="hub-body">
         <div class="hub-body-inner">
+          ${renderAreaPicker(category)}
           <div class="hub-summary"><strong>${category.providers.length}</strong> provider${category.providers.length === 1 ? "" : "s"}</div>
           <div class="hub-results">
             ${category.providers.map((p) => renderProviderCard(p, category.slug)).join("\n")}
           </div>
         </div>
       </div>
+      ${renderAreaScript()}
     `,
   });
+}
+
+// Which areas a provider serves, for the "Where?" picker on category pages.
+function areasOf(p) {
+  const loc = [p.market, p.market_label, ...(p.additional_market_labels || []), ...(p.markets || [])]
+    .filter(Boolean).join(" ").toLowerCase();
+  const more = [p.subcategory, p.service_area, p.description].filter(Boolean).join(" ").toLowerCase();
+  const out = [];
+  if (/sioux[ -]falls/.test(loc)) out.push("sxf");
+  if (/twin[ -]cities|minneapolis/.test(loc)) out.push("msp");
+  if (/virtual|remote|nationwide|online/.test(loc) || /\b(telehealth|virtual)\b/.test(more)) out.push("remote");
+  return out;
+}
+
+function renderAreaPicker(category) {
+  const total = category.providers.length;
+  const AREAS = [["sxf", "Sioux Falls"], ["msp", "Minneapolis / St. Paul"], ["remote", "Remote"]];
+  const buttons = AREAS.map(([key, label]) => {
+    const n = category.providers.filter((p) => areasOf(p).includes(key)).length;
+    return `<button type="button" class="area-btn" data-area="${key}" aria-pressed="false"${n ? "" : " disabled"}>${esc(label)} <span>${n}</span></button>`;
+  }).join("");
+  return `
+    <div class="area-picker" role="group" aria-label="Where do you want care?">
+      <p class="area-q">Where?</p>
+      <button type="button" class="area-btn on" data-area="" aria-pressed="true">All <span>${total}</span></button>${buttons}
+    </div>`;
+}
+
+function renderAreaScript() {
+  return `
+    <script>
+    (function(){
+      var btns=[].slice.call(document.querySelectorAll('.area-btn'));
+      var cards=[].slice.call(document.querySelectorAll('.hub-results .hub-result-card'));
+      var sum=document.querySelector('.hub-summary');
+      var names={sxf:' in Sioux Falls',msp:' in Minneapolis / St. Paul',remote:' (remote)'};
+      function pick(a,save){
+        var n=0;
+        cards.forEach(function(c){
+          var ok=!a||(' '+(c.getAttribute('data-areas')||'')+' ').indexOf(' '+a+' ')!==-1;
+          c.style.display=ok?'':'none'; if(ok) n++;
+        });
+        btns.forEach(function(b){var on=b.getAttribute('data-area')===a;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on?'true':'false');});
+        sum.innerHTML='<strong>'+n+'</strong> provider'+(n===1?'':'s')+(names[a]||'');
+        if(save){try{history.replaceState(null,'',a?'?area='+a:location.pathname);}catch(e){}
+          if(window.dataLayer) window.dataLayer.push({event:'dih_area_click',area:a||'all'});}
+      }
+      btns.forEach(function(b){b.addEventListener('click',function(){pick(b.getAttribute('data-area'),true);});});
+      var m=location.search.match(/[?&]area=(sxf|msp|remote)\\b/);
+      if(m&&btns.some(function(b){return b.getAttribute('data-area')===m[1]&&!b.disabled;})) pick(m[1],false);
+    })();
+    </script>`;
 }
 
 function renderProviderSection() { return ""; }
@@ -686,7 +740,7 @@ function renderProviderCard(provider, categorySlug) {
     : tier === "select" ? '<span class="hub-badge select">Select</span>' : "";
   const reviews = provider.reviews ? ` <span>(${esc(String(provider.reviews))})</span>` : "";
   return `
-    <a class="hub-result-card${tier === "featured" ? " is-featured" : ""}" href="${esc(providerPath(provider))}">
+    <a class="hub-result-card${tier === "featured" ? " is-featured" : ""}" data-areas="${areasOf(provider).join(" ")}" href="${esc(providerPath(provider))}">
       ${badge}
       <div class="hub-result-name">${esc(provider.name)}</div>
       ${locationLine(provider) ? `<div class="hub-result-meta">${esc(locationLine(provider))}</div>` : ""}
@@ -1011,6 +1065,13 @@ function renderDihCss() {
 .dih-hub .hub-results { display:grid; grid-template-columns:repeat(auto-fill, minmax(340px, 1fr)); gap:1.25rem; }
 .dih-hub .hub-result-card { display:flex; flex-direction:column; padding:1.75rem 1.75rem 1.5rem; background:#fff; border:1px solid #e5e1d8; border-radius:8px; text-decoration:none !important; color:#0e0e0e !important; position:relative; min-height:180px; transition:border-color .2s, transform .2s; }
 .dih-hub .hub-result-card:hover { border-color:var(--teal); transform:translateY(-2px); }
+.dih-hub .area-picker { display:flex; flex-wrap:wrap; align-items:center; gap:.6rem; margin:0 0 2rem; }
+.dih-hub .area-q { margin:0 .5rem 0 0; font-family:'DM Sans',sans-serif; font-weight:700; font-size:1.05rem; }
+.dih-hub .area-btn { background:#fff; color:#102321; border:1.5px solid #102321; border-radius:4px; padding:.7rem 1.1rem; font:600 .95rem 'DM Sans',sans-serif; cursor:pointer; }
+.dih-hub .area-btn span { opacity:.65; font-weight:500; margin-left:.25rem; }
+.dih-hub .area-btn:hover { border-color:var(--teal); }
+.dih-hub .area-btn.on { background:var(--teal); border-color:var(--teal); }
+.dih-hub .area-btn:disabled { opacity:.35; cursor:default; }
 .dih-hub .hub-result-card.is-featured { border-left:2px solid var(--teal); }
 .dih-hub .hub-badge { display:inline-block; font-family:'DM Sans',sans-serif; font-size:.68rem; font-weight:600; text-transform:uppercase; letter-spacing:.14em; padding:.3rem .65rem; margin-bottom:.875rem; align-self:flex-start; border-radius:4px; }
 .dih-hub .hub-badge.featured { background:var(--teal); color:#fff; }
