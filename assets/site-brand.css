@@ -90,3 +90,4 @@ body,body *:not(svg):not(svg *){font-family:Montserrat,Arial,sans-serif!importan
 .dih-hub .dih-fp .breadcrumb,.dih-hub .dih-fp .hero{margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);background:#102321}
 .dih-hub .dih-fp .breadcrumb a{color:#8FA9A5!important}
 .dih-hub .dih-fp .hero em,.dih-hub .dih-fp .hero i,.dih-hub .dih-fp .hero p{font-style:normal!important}
+.dih-hub .dih-fp .breadcrumb-inner,.dih-hub .dih-fp .hero-inner{max-width:1132px}
