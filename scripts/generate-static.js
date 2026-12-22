@@ -222,7 +222,7 @@ fs.mkdirSync(path.join(OUT_DIR, "site"), { recursive: true });
 const categories = buildCategories();
 const manifest = [];
 
-writeKey(`${DIRECTORY_BASE}/assets/style.css`, renderDihCss(), "text/css; charset=utf-8");
+writeKey(`${DIRECTORY_BASE}/assets/style.css`, renderDihCss() + "\n" + (readOptionalText(path.join(__dirname, "..", "assets", "site-brand.css")) || ""), "text/css; charset=utf-8");
 writeKey(DIRECTORY_BASE, renderDirectoryIndex(), "text/html; charset=utf-8");
 
 for (const category of categories) {
@@ -924,13 +924,14 @@ function layout({ title, description, canonicalPath, body, schema = [], ogImage 
   ${ogImage ? `<meta property="og:image" content="${esc(ogImage)}">` : ""}
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Instrument+Serif:ital,wght@0,400;1,400&family=Newsreader:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="${DIRECTORY_BASE}/assets/style.css">
   ${schemaBlocks}
 </head>
 <body>
   ${renderNav()}
   <div class="dih-hub">${body}</div>
+  ${renderFooter()}
 </body>
 </html>`;
 }
@@ -947,39 +948,12 @@ function renderAboutSection(paragraphs) {
 
 function renderNav() {
   return `
-  <nav class="vgl-nav">
-    <div class="vgl-nav-inner">
-      <a href="/" class="vgl-nav-logo">
-        <span class="vgl-nav-logo-text">Dialed In <em>Health</em></span>
-      </a>
-      <button class="vgl-nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-          <line x1="3" y1="6" x2="21" y2="6"></line>
-          <line x1="3" y1="12" x2="21" y2="12"></line>
-          <line x1="3" y1="18" x2="21" y2="18"></line>
-        </svg>
-      </button>
-      <div class="vgl-nav-menu">
-        <ul class="vgl-nav-links">
-          <li><a href="/">Podcast</a></li>
-          <li><a href="${DIRECTORY_BASE}/" class="nav-directory-link">The Directory</a></li>
-          <li><a href="/be-a-guest">Be a Guest</a></li>
-          <li><a href="/guides">Guides</a></li>
-        </ul>
-      </div>
-    </div>
-  </nav>
-  <script>
-  (function(){
-    var toggle = document.querySelector('.vgl-nav-toggle');
-    var menu = document.querySelector('.vgl-nav-menu');
-    if (!toggle || !menu) return;
-    toggle.addEventListener('click', function(){
-      var active = menu.classList.toggle('active');
-      toggle.setAttribute('aria-expanded', active ? 'true' : 'false');
-    });
-  })();
-  </script>`;
+  <header id="dihg-h"><div class="wrap row"><a href="/podcast" aria-label="Dialed In Health home"><span class="dx-wm" role="img" aria-label="Dialed In Health"></span></a><nav aria-label="Main"><a href="/podcast">Podcast</a><a href="/the-directory" class="on">Directory</a><a href="/podcast#dx-topics">Topics</a><a href="/guides">Guides</a><a href="/newsletter">Newsletter</a><a href="/advertise">Advertise</a></nav><div class="soc"><a href="https://www.youtube.com/@dialedinhealth" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" style="fill:#fff"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1c.4-1.6.5-3.2.5-4.8s-.1-3.2-.5-4.8zM9.7 15.1V8.9l5.8 3.1-5.8 3.1z"/></svg></a><a href="https://www.instagram.com/dialedin_health" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" style="fill:none;stroke:#fff;stroke-width:2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" style="fill:#fff;stroke:none"/></svg></a></div><a class="btn" href="https://dialedinhealth.kit.com/39b0bb5dc1" target="_blank" rel="noopener">Be a Guest</a><a class="btn dih-sub" href="/newsletter">Subscribe</a><button class="burger" type="button" aria-label="Menu" onclick="this.closest('#dihg-h').classList.toggle('open')"><span></span></button></div><div class="menu"><a href="/podcast">Podcast</a><a href="/the-directory" class="on">Directory</a><a href="/podcast#dx-topics">Topics</a><a href="/guides">Guides</a><a href="/newsletter">Newsletter</a><a href="/advertise">Advertise</a><a href="/melissa-goodwin">Meet the Host</a><a class="btn" href="https://dialedinhealth.kit.com/39b0bb5dc1" target="_blank" rel="noopener">Be a Guest</a><a class="btn dih-sub" href="/newsletter">Subscribe</a></div></header>`;
+}
+
+function renderFooter() {
+  return `
+  <footer id="dihg-f"><div class="wrap"><div class="top"><div><span class="dx-wm" role="img" aria-label="Dialed In Health"></span><div class="mission">Making health and wellness accessible to everyone.</div><div class="sign">The line is open.</div></div><div class="col"><h5>Podcast</h5><a href="/podcast">Latest episodes</a><a href="/podcast#dx-topics">Topics</a><a href="/guides">Guides</a></div><div class="col"><h5>Directory</h5><a href="/the-directory">Search the directory</a><a href="/podcast#dx-featured">Featured Providers</a></div><div class="col"><h5>About</h5><a href="/melissa-goodwin">Meet the host</a><a href="/about">About</a><a href="https://dialedinhealth.kit.com/39b0bb5dc1" target="_blank" rel="noopener">Be a guest</a><a href="/newsletter">Newsletter</a><a href="/advertise">Advertise with us</a><a href="/privacy">Privacy</a></div></div><div class="bottom"><span>&copy; 2026 Dialed In Health. Produced by <a href="https://www.vitalitygrowthlabs.com" target="_blank" rel="noopener">Vitality Growth Labs</a>.</span><div class="soc"><a href="https://www.youtube.com/@dialedinhealth" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" style="fill:#fff"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1c.4-1.6.5-3.2.5-4.8s-.1-3.2-.5-4.8zM9.7 15.1V8.9l5.8 3.1-5.8 3.1z"/></svg></a><a href="https://www.instagram.com/dialedin_health" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" style="fill:none;stroke:#fff;stroke-width:2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" style="fill:#fff;stroke:none"/></svg></a></div></div></div></footer>`;
 }
 
 function renderCss() {
