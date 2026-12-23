@@ -718,6 +718,7 @@
     }
   },
   "midwest-hyperbarics": {
+    "episode_top": true,
     "name": "Midwest Hyperbarics",
     "slug": "midwest-hyperbarics",
     "category_name": "Hyperbaric Therapy",
