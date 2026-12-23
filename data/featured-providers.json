@@ -719,6 +719,8 @@
   },
   "midwest-hyperbarics": {
     "episode_top": true,
+    "team_photo": "https://cdn.jsdelivr.net/gh/goodygetsit/dih-directory@main/images/providers/midwest-hyperbarics/team.jpg",
+    "team_photo_alt": "The Midwest Hyperbarics team: Dr. Dan Todd, Nicole Todd, Kara Feistner and staff in the chamber room",
     "name": "Midwest Hyperbarics",
     "slug": "midwest-hyperbarics",
     "category_name": "Hyperbaric Therapy",
