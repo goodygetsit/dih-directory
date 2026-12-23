@@ -733,103 +733,130 @@
     "rating": 5.0,
     "reviews": 24,
     "practitioner": {
-      "name": "Jada Hieb",
-      "credential": "NP"
+      "name": "Dr. Dan Todd",
+      "credential": "MD, FACS"
     },
     "tags": [
-      "Hyperbaric Specialist",
+      "Surgeon-Led",
       "Hyperbaric Oxygen Therapy",
+      "Medical-Grade Chambers",
       "Wound Healing",
-      "Concussion Recovery",
-      "Inflammation",
-      "Hyperbaric Medicine"
+      "Radiation Injury",
+      "Sudden Hearing Loss",
+      "Surgery Recovery",
+      "Home Chamber Guidance"
     ],
     "about": [
-      "Midwest Hyperbarics is Sioux Falls' first dedicated HBOT specialty clinic. Under the guidance of Jada Hieb, NP, the clinic brings hard-shell hyperbaric oxygen therapy protocols to the region for recovery, chronic conditions, and performance optimization.",
-      "HBOT is one of the most exciting frontiers in regenerative medicine, with applications ranging from wound healing and concussion recovery to anti-aging and athletic performance optimization. Hard-shell hyperbaric chambers deliver treatments at 1.5-3.0 ATA (atmospheres absolute), providing significantly greater oxygen delivery than soft-shell or mild chambers, with protocols tailored to each patient's condition.",
-      "Oxygen is the body's primary healing agent. By dramatically increasing tissue oxygen levels, HBOT activates over 8,000 genes involved in healing, growth, and repair, making it one of the most powerful regenerative therapies available. Emerging research shows HBOT benefits for neurological conditions, autoimmune disorders, Lyme disease, chronic fatigue syndrome, and age-related cognitive decline. Athletes use HBOT to accelerate recovery between training sessions.",
-      "New patients at Midwest Hyperbarics will find a professional, patient-centered environment designed to put you at ease from the moment you walk in. The team takes time to listen to your concerns, answer your questions, and explain recommended approaches to care."
+      "Midwest Hyperbarics is a surgeon-led, medical-grade hyperbaric oxygen therapy clinic in Sioux Falls, South Dakota. It is co-owned by Dr. Dan Todd, MD, FACS, an ENT surgeon, and Nicole Todd. Kara Feistner, MSN, FNP-C, a family nurse practitioner, is part of the care team.",
+      "Hyperbaric oxygen therapy uses pressure to push oxygen into the fluid in your body, so it can reach tissue with poor blood flow and help it heal. Dr. Todd says the strongest uses today are radiation injury, wounds that won't heal and sudden hearing loss. It also helps with carbon monoxide exposure and certain severe infections.",
+      "The clinic's medical chambers are built and stamped for human occupancy and run up to 3 atmospheres. That includes a multi-place walk-in chamber. The chambers are filled with filtered room air, and you breathe 100% oxygen through a mask.",
+      "Brain uses such as concussion are still being studied, and the clinic keeps those uses labeled that way. The team also helps people who want a chamber at home choose and set one up safely."
     ],
     "services": [
-      "Hard-Shell HBOT Chamber Sessions",
-      "Protocol-Based Treatment Plans",
-      "Post-Surgery and Injury Recovery",
-      "Athletic Recovery and Performance",
-      "Chronic Condition Support Protocols",
-      "Consultation and Suitability Evaluation"
+      "Medical-Grade Hyperbaric Oxygen Therapy (up to 3 atmospheres)",
+      "Multi-Place Walk-In Chamber",
+      "Wound Healing, Including Diabetic Foot Wounds",
+      "Late Radiation Injury (Head, Neck and Pelvis)",
+      "Sudden Hearing Loss",
+      "Support Before and After Surgery",
+      "Home Chamber Guidance",
+      "Insurance Review for Covered Uses"
     ],
     "service_details": {
       "location": "6300 S Lyncrest Ave, Sioux Falls, SD 57108",
-      "focus_areas": "Wound healing, concussion and TBI recovery, inflammatory and autoimmune support, athletic recovery, longevity protocols",
-      "specialties": "Hard-shell chamber HBOT at 1.5-3.0 ATA, protocol-based treatment plans, suitability evaluation",
-      "approach": "Medical-grade hard-shell chambers, individualized protocols, patient-centered care"
+      "focus_areas": "Wounds that won't heal, late radiation injury, sudden hearing loss, carbon monoxide exposure, recovery after surgery",
+      "specialties": "Medical chambers up to 3 atmospheres, multi-place walk-in chamber, 100% oxygen by mask with room-air compression",
+      "approach": "Surgeon-led care with an ENT surgeon and a nurse practitioner. Plans start at 10 to 20 sessions, then the team evaluates."
     },
     "videos": [
       {
+        "youtube_id": "VpCjlIhV_OA",
+        "title": "Hyperbaric Oxygen Therapy: What It Treats and What It Doesn't",
+        "badge": "DIALED IN HEALTH · EP 52",
+        "description": "Dr. Dan Todd, MD, FACS, and Kara Feistner, MSN, FNP-C, on what hyperbaric treats, home vs medical chambers, session length and insurance.",
+        "watch_url": "https://www.youtube.com/watch?v=VpCjlIhV_OA",
+        "episode_url": "https://www.dialedin.health/podcast/episode-52-hyperbaric-oxygen-therapy"
+      },
+      {
         "youtube_id": "JCfdU-lgM7c",
-        "title": "What Hyperbaric Oxygen Therapy Actually Does \u2014 and Who It's Really For",
-        "badge": "DIALED IN HEALTH \u00b7 EP 01",
-        "description": "Jada Hieb on hard-shell vs soft-shell chambers, what HBOT can and can't do, and who actually benefits.",
+        "title": "Can HBOT Heal Herniated Discs, Anxiety & Addiction?",
+        "badge": "DIALED IN HEALTH · EP 01",
+        "description": "Dr. Dan Todd on how hyperbaric oxygen therapy works, why pressure matters, and how soft and hard chambers compare.",
         "watch_url": "https://www.youtube.com/watch?v=JCfdU-lgM7c",
         "episode_url": "https://www.dialedin.health/podcast/episode-01-midwest-hyperbarics"
       }
     ],
     "related_on_dih": [
       {
+        "kicker": "Podcast Episode 52",
+        "title": "Hyperbaric Oxygen Therapy: What It Treats",
+        "description": "Dr. Dan Todd and Kara Feistner on what hyperbaric treats and how home chambers compare to medical ones.",
+        "url": "https://www.dialedin.health/podcast/episode-52-hyperbaric-oxygen-therapy"
+      },
+      {
         "kicker": "Podcast Episode 01",
         "title": "What Hyperbaric Oxygen Therapy Actually Does",
-        "description": "Jada Hieb, NP on hard-shell vs soft-shell chambers and who actually benefits from HBOT.",
+        "description": "Dr. Dan Todd on how hyperbaric works, why pressure matters, and soft vs hard chambers.",
         "url": "https://www.dialedin.health/podcast/episode-01-midwest-hyperbarics"
+      },
+      {
+        "kicker": "Free Download",
+        "title": "Hyperbaric Cheat Sheet",
+        "description": "Home vs medical chambers, session length, clearing your ears and when to ask about hyperbaric.",
+        "url": "https://dialedinhealth.kit.com/88a662dc5c"
       },
       {
         "kicker": "Browse Category",
         "title": "Hyperbaric Therapy in Sioux Falls",
         "description": "All hyperbaric therapy providers in the Dialed In Health directory.",
-        "url": "https://www.dialedin.health/providers/hyperbaric-therapy"
-      },
-      {
-        "kicker": "Podcast Episode 04",
-        "title": "Peptide Therapy: What It Is and What It Isn't",
-        "description": "Companion topic \u2014 emerging regenerative therapies and how they fit alongside HBOT.",
-        "url": "https://www.dialedin.health/podcast/episode-04-peptide-therapy"
+        "url": "https://www.dialedin.health/directory/hyperbaric-therapy"
       }
     ],
     "articles": [],
     "faqs": [
       {
-        "question": "What is hyperbaric oxygen therapy (HBOT)?",
-        "answer": "Hyperbaric oxygen therapy involves breathing pure oxygen inside a pressurized chamber. The increased pressure allows your lungs to take in significantly more oxygen, which supports healing, reduces inflammation, and drives cellular repair."
+        "question": "What does hyperbaric oxygen therapy treat?",
+        "answer": "Hyperbaric oxygen therapy is best known for radiation injury, wounds that won't heal, and sudden hearing loss. Dr. Dan Todd, an ENT surgeon at Midwest Hyperbarics, says pressure pushes oxygen into tissue with poor blood flow so it can heal. Brain uses such as concussion are still being studied."
       },
       {
-        "question": "What's the difference between hard-shell and soft-shell HBOT chambers?",
-        "answer": "Hard-shell chambers operate at higher pressures (up to 2.0 ATA or more) and deliver medical-grade protocols. Soft-shell chambers operate at lower pressures (typically 1.3 ATA). Midwest Hyperbarics is a dedicated hard-shell specialty clinic."
+        "question": "Is a home hyperbaric chamber the same as a medical chamber?",
+        "answer": "No. Soft home chambers usually reach about 1.5 atmospheres, and many hard home chambers reach about 2. Medical chambers at Midwest Hyperbarics run up to 3 atmospheres. Dr. Todd says anyone going above two atmospheres should be monitored."
       },
       {
-        "question": "What conditions can HBOT help with?",
-        "answer": "HBOT supports recovery from post-surgical healing, traumatic brain injury, stroke recovery, chronic wounds, inflammatory conditions, persistent fatigue, athletic recovery, and general performance optimization."
+        "question": "How long is a hyperbaric session?",
+        "answer": "Insurance-covered sessions run 2 hours and 20 minutes in the chamber, including pressurizing and coming back up. Sessions for other uses run about 90 minutes."
       },
       {
-        "question": "How long is a typical HBOT session?",
-        "answer": "A single session runs 60 to 90 minutes, plus pressurization and depressurization time. Most protocols involve 10 to 40 sessions over several weeks."
+        "question": "How many sessions do you need?",
+        "answer": "Plan on 10 to 20 sessions to get started, then evaluate. The team recommends three to five sessions a week at the start. For sudden hearing loss, Dr. Todd often sees a turn around 12 to 14 sessions."
       },
       {
-        "question": "Does insurance cover HBOT?",
-        "answer": "Coverage varies by condition and carrier. Some FDA-approved indications may be covered, but most wellness and optimization protocols are self-pay. Contact the clinic for details."
+        "question": "Does insurance cover hyperbaric oxygen therapy in South Dakota?",
+        "answer": "For certain uses, yes. Private insurers cover sudden hearing loss, while Medicare does not yet. Wounds that meet criteria and late radiation injury to the head, neck or pelvis are also covered."
       },
       {
-        "question": "Do I need a referral to start HBOT?",
-        "answer": "No referral is required. New clients begin with a suitability evaluation to determine whether HBOT is a good fit."
+        "question": "Do I need a referral?",
+        "answer": "No referral is needed. For insurance cases, the team likes to talk with the provider already caring for you, such as a wound care team, podiatrist or vascular surgeon."
+      },
+      {
+        "question": "How do you clear your ears in a chamber?",
+        "answer": "Yawn, swallow, or plug your nose and gently blow while pressure changes. Once you reach pressure, you no longer need to clear."
+      },
+      {
+        "question": "Are hyperbaric chambers safe?",
+        "answer": "Midwest Hyperbarics fills its chambers with filtered room air and gives 100% oxygen through a mask, keeping the air inside under 27% oxygen. Dr. Todd says the reported incidents happened in chambers filled with 100% oxygen."
       }
     ],
     "contact": {
       "phone": "(605) 743-0402",
       "address": "6300 S Lyncrest Ave, Sioux Falls, SD 57108",
       "website": "https://midwesthyperbarics.com",
-      "hours": "Monday \u2013 Friday, 8:00 AM \u2013 5:00 PM",
+      "hours": "Monday to Friday, 8:00 AM to 5:00 PM",
       "booking_url": "https://midwesthyperbarics.com",
       "quiz_url": "",
       "new_patients": "Accepting"
-    }
+    },
+    "tagline": "Surgeon-led, medical-grade hyperbaric oxygen therapy in Sioux Falls"
   },
   "kore-cares": {
     "name": "Kore Cares",
