@@ -9033,48 +9033,44 @@
       "description": "Sioux Falls' first dedicated hyperbaric oxygen therapy (HBOT) specialty clinic."
     },
     "practice": {
-      "description": "Midwest Hyperbarics is Sioux Falls' first dedicated hyperbaric oxygen therapy specialty clinic, family-founded in 2024 by Nurse Practitioner Jada Hieb. The entire practice is built around hard-shell chamber protocols, client evaluation, and ongoing protocol management.",
+      "description": "Midwest Hyperbarics is a surgeon-led, medical-grade hyperbaric oxygen therapy clinic in Sioux Falls, co-owned by Dr. Dan Todd, MD, FACS, an ENT surgeon, and Nicole Todd.",
       "newPatients": true,
       "about": [
-        "HBOT is one of the most exciting frontiers in regenerative medicine, with applications ranging from wound healing and concussion recovery to anti-aging and athletic performance optimization. Sioux Falls has dedicated HBOT specialty clinics.",
-        "Midwest Hyperbarics is a hyperbaric therapy (hbot) provider serving the Sioux Falls, SD community. Located at 6300 S Lyncrest Ave in Sioux Falls, they offer convenient access for clients throughout the area. Under the guidance of Jada Hieb, NP, Midwest Hyperbarics brings specialized expertise and a client-first approach to every interaction. Clients can reach Midwest Hyperbarics by phone at (605) 743-0402 to schedule appointments or learn more about available services.",
-        "Midwest Hyperbarics specializes in Hyperbaric Specialist, Hyperbaric Oxygen Therapy, Wound Healing, with additional expertise in Concussion, Inflammation, Hyperbaric Medicine. These specializations reflect a focused approach to care that allows Midwest Hyperbarics to deliver targeted, expert-level services to their clients. Each area of specialty represents dedicated training, clinical experience, and a commitment to staying current with the latest research and best practices in the field.",
-        "Emerging research shows HBOT benefits for neurological conditions, autoimmune disorders, Lyme disease, chronic fatigue syndrome, and age-related cognitive decline. Athletes use HBOT to accelerate recovery between training sessions.",
-        "Hard-shell hyperbaric chambers deliver treatments at 1.5-3.0 ATA (atmospheres absolute), providing significantly greater oxygen delivery than soft-shell or mild chambers, with protocols tailored to each client's condition.",
-        "Oxygen is the body's primary healing agent. By dramatically increasing tissue oxygen levels, HBOT activates over 8,000 genes involved in healing, growth, and repair, making it one of the most powerful regenerative therapies available.",
-        "New clients at Midwest Hyperbarics will find a professional, client-centered environment designed to put you at ease from the moment you walk in. The team takes time to listen to your concerns, answer your questions, and explain recommended approaches to care. Whether this is your first visit to a hyperbaric therapy (hbot) provider or you're transitioning from another practice, Midwest Hyperbarics is committed to making the experience as smooth and comfortable as possible.",
-        "Midwest Hyperbarics welcomes new clients and encourages those interested in scheduling an appointment to reach out by phone or visit their website. Insurance coverage varies by provider and plan, so contacting Midwest Hyperbarics directly is the best way to confirm accepted insurance, out-of-pocket costs, and scheduling availability. Many clients find that investing in quality hyperbaric therapy (hbot) care delivers lasting value for their health.",
-        "Midwest Hyperbarics maintains an impressive 5-star Google rating with 24 reviews, reflecting a dedication to quality service and positive client outcomes. Community members consistently praise the care and attention they receive.",
-        "Midwest Hyperbarics serves the Sioux Falls, SD community and surrounding areas including Brandon, Harrisburg, Tea, Dell Rapids, and Canton. The Sioux Falls metro area has become a regional hub for healthcare excellence, attracting top providers and offering residents access to services that were previously only available in larger metropolitan areas. As the community continues to grow, providers like Midwest Hyperbarics play a vital role in maintaining the health and wellness infrastructure that makes Sioux Falls an exceptional place to live.",
-        "Finding the right hyperbaric therapy (hbot) provider is a personal decision that depends on your specific health needs, preferences, and goals. Midwest Hyperbarics is listed in the Dialed In Health Directory as a recognized provider in the Sioux Falls area. We recommend reaching out directly to learn more about their approach, availability, and whether they accept your insurance or preferred payment method.",
-        "Jada Hieb is the founder and lead clinician at Midwest Hyperbarics, Sioux Falls' first dedicated HBOT specialty clinic. A family Nurse Practitioner, Jada founded the practice in 2024 to bring hard-shell chamber HBOT protocols to the region."
+        "Midwest Hyperbarics is a surgeon-led, medical-grade hyperbaric oxygen therapy clinic in Sioux Falls, South Dakota. It is co-owned by Dr. Dan Todd, MD, FACS, an ENT surgeon, and Nicole Todd. Kara Feistner, MSN, FNP-C, a family nurse practitioner, is part of the care team.",
+        "Hyperbaric oxygen therapy uses pressure to push oxygen into the fluid in your body, so it can reach tissue with poor blood flow and help it heal. Dr. Todd says the strongest uses today are radiation injury, wounds that won't heal and sudden hearing loss. It also helps with carbon monoxide exposure and certain severe infections.",
+        "The clinic's medical chambers are built and stamped for human occupancy and run up to 3 atmospheres. That includes a multi-place walk-in chamber. The chambers are filled with filtered room air, and you breathe 100% oxygen through a mask.",
+        "Brain uses such as concussion are still being studied, and the clinic keeps those uses labeled that way. The team also helps people who want a chamber at home choose and set one up safely."
       ]
     },
     "specialtyTags": [
-      "Hyperbaric Specialist",
+      "Surgeon-Led",
       "Hyperbaric Oxygen Therapy",
+      "Medical-Grade Chambers",
       "Wound Healing",
-      "Concussion",
-      "Inflammation",
-      "Hyperbaric Medicine"
+      "Radiation Injury",
+      "Sudden Hearing Loss",
+      "Surgery Recovery",
+      "Home Chamber Guidance"
     ],
     "services": [
-      "Hard-Shell HBOT Chamber Sessions",
-      "Protocol-Based Treatment Plans",
-      "Post-Surgery & Injury Recovery",
-      "Athletic Recovery & Performance",
-      "Chronic Condition Support Protocols",
-      "Consultation & Suitability Evaluation"
+      "Medical-Grade Hyperbaric Oxygen Therapy (up to 3 atmospheres)",
+      "Multi-Place Walk-In Chamber",
+      "Wound Healing, Including Diabetic Foot Wounds",
+      "Late Radiation Injury (Head, Neck and Pelvis)",
+      "Sudden Hearing Loss",
+      "Support Before and After Surgery",
+      "Home Chamber Guidance",
+      "Insurance Review for Covered Uses"
     ],
     "provider": {
-      "name": "Jada Hieb",
-      "title": "Nurse Practitioner",
-      "credential": "NP"
+      "name": "Dr. Dan Todd",
+      "title": "ENT Surgeon",
+      "credential": "MD, FACS"
     },
     "episode": {
-      "slug": "episode-01-midwest-hyperbarics",
-      "title": "What Hyperbaric Oxygen Therapy Actually Does, and Who It's Really For",
-      "youtubeId": "JCfdU-lgM7c"
+      "slug": "episode-52-hyperbaric-oxygen-therapy",
+      "title": "Hyperbaric Oxygen Therapy: What It Treats and What It Doesn't",
+      "youtubeId": "VpCjlIhV_OA"
     },
     "contact": {
       "phone": null,
