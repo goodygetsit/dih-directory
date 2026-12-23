@@ -60,6 +60,22 @@
   // ============ Two-column layout starts ============
   H += '<div class="layout"><div class="main">';
 
+  // ---------- Latest episode at top (opt-in with P.episode_top) ----------
+  var topEp = P.episode_top && (P.as_heard_on || (P.videos && P.videos[0]));
+  if (topEp && topEp.youtube_id) {
+    var topWatch = topEp.watch_url || ("https://www.youtube.com/watch?v=" + topEp.youtube_id);
+    H += '<style>.top-episode .te{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:26px;align-items:center}.top-episode .te-thumb{display:block;position:relative;border-radius:10px;overflow:hidden;aspect-ratio:16/9;background:#000}.top-episode .te-thumb img{width:100%;height:100%;object-fit:cover;display:block}.top-episode .te-play{position:absolute;left:14px;bottom:14px;display:flex}.top-episode .te-play span{width:48px;height:48px;border-radius:50%;background:rgba(0,191,178,.95);color:#071818;display:flex;align-items:center;justify-content:center;font-size:18px;padding-left:3px}.top-episode h3{margin:6px 0 10px;font-size:22px;line-height:1.25}.top-episode .te-desc{margin:0 0 16px}.top-episode .te-btns{display:flex;flex-wrap:wrap;gap:10px}@media(max-width:760px){.top-episode .te{grid-template-columns:1fr}}</style>';
+    H += '<section class="block top-episode"><h2>Latest Episode</h2><div class="te">';
+    H += '<a class="te-thumb" href="' + esc(topWatch) + '" target="_blank" rel="noopener" data-dih-event="video_click" data-dih-video="' + esc(topEp.youtube_id) + '"><img src="https://img.youtube.com/vi/' + esc(topEp.youtube_id) + '/hqdefault.jpg" alt="' + esc(topEp.title || 'Episode') + '"><span class="te-play"><span>&#9654;</span></span></a>';
+    H += '<div class="te-body">';
+    if (topEp.badge) H += '<div class="badge-line">' + esc(topEp.badge) + '</div>';
+    H += '<h3 data-video-yt="' + esc(topEp.youtube_id) + '">' + esc(topEp.title || '') + '</h3>';
+    if (topEp.description) H += '<p class="te-desc">' + esc(topEp.description) + '</p>';
+    H += '<div class="te-btns"><a class="btn btn-teal" href="' + esc(topWatch) + '" target="_blank" rel="noopener" data-dih-event="video_click">&#9654; Watch the Episode</a>';
+    if (topEp.episode_url) H += '<a class="btn btn-ghost" href="' + esc(topEp.episode_url) + '">Episode Page &rsaquo;</a>';
+    H += '</div></div></div></section>';
+  }
+
   // ---------- About ----------
   if (P.about && P.about.length) {
     H += '<section class="block"><h2>About</h2>';
@@ -264,7 +280,7 @@
 
   // As Heard On — rich card with YouTube thumbnail (uses first video, or P.as_heard_on override)
   var leadEp = P.as_heard_on || (P.videos && P.videos[0]);
-  if (leadEp && leadEp.youtube_id) {
+  if (leadEp && leadEp.youtube_id && !P.episode_top) {
     var thumbUrl = "https://img.youtube.com/vi/" + esc(leadEp.youtube_id) + "/hqdefault.jpg";
     var watch = leadEp.watch_url || ("https://www.youtube.com/watch?v=" + leadEp.youtube_id);
     H += '<div class="sb-episode">';
