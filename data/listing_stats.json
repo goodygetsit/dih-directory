@@ -1,0 +1,36 @@
+{
+  "updated": "2026-12-27T12:57:04.032663Z",
+  "window_days": 7,
+  "listings": {
+    "origin-health": {
+      "name": "Origin Health, Chiropractic and Wellness",
+      "tier": "Listed",
+      "views": 1,
+      "visitors": 1
+    },
+    "avera-medical-group-pulmonary-sleep": {
+      "name": "Avera Medical Group Pulmonary & Sleep",
+      "tier": "Listed",
+      "views": 1,
+      "visitors": 1
+    },
+    "live-hydration-spa": {
+      "name": "LIVE Hydration Spa",
+      "tier": "Listed",
+      "views": 1,
+      "visitors": 1
+    },
+    "liv-med-spa": {
+      "name": "Liv Med Spa",
+      "tier": "Listed",
+      "views": 2,
+      "visitors": 2
+    },
+    "baker-audiology-hearing-aids": {
+      "name": "Baker Audiology & Hearing Aids",
+      "tier": "Listed",
+      "views": 1,
+      "visitors": 1
+    }
+  }
+}
