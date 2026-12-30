@@ -8087,55 +8087,57 @@
     "location": {
       "city": "Sioux Falls",
       "state": "SD",
-      "zip": "",
+      "zip": "57104",
       "virtual": false
     },
     "google": {
       "rating": 4.8,
       "reviewCount": 0,
-      "description": "Envive Chiropractic. specializing in Chiropractic. in the Functional, Integrative & Naturopathic Medicine category. located at Sioux Falls. Pain management focus"
+      "description": "Envive Chiropractic has offices in downtown Sioux Falls and Brandon. Built around fast, affordable visits, with walk-ins welcome and same-day visits the norm. Since 1999."
     },
     "practice": {
-      "description": "Envive Chiropractic. specializing in Chiropractic. in the Functional, Integrative & Naturopathic Medicine category. located at Sioux Falls. Pain management focus",
+      "description": "Envive Chiropractic has offices in downtown Sioux Falls and Brandon. Built around fast, affordable visits, with walk-ins welcome and same-day visits the norm. Since 1999.",
       "newPatients": true,
       "about": [
-        "Spinal health is the foundation of overall well-being, and chiropractic care offers a natural, non-invasive approach to managing pain, improving mobility, and supporting the body's ability to heal itself. Sioux Falls has a strong community of skilled chiropractors.",
-        "Envive Chiropractic is a chiropractic care provider serving the Sioux Falls, SD community. Located at 412 S 1st Ave in Sioux Falls, they offer convenient access for clients throughout the area.",
-        "Envive Chiropractic specializes in Chiropractor, Spinal Adjustment, Chiropractic Manipulation, with additional expertise in Back Pain, Neck Pain, Sciatica. These specializations reflect a focused approach to care that allows Envive Chiropractic to deliver targeted, expert-level services to their clients. Each area of specialty represents dedicated training, clinical experience, and a commitment to staying current with the latest research and best practices in the field.",
-        "Chiropractic treatment modalities often include spinal manipulation, soft tissue therapy, rehabilitation exercises, ergonomic counseling, and lifestyle recommendations that address the root cause of musculoskeletal complaints.",
-        "Beyond pain management, chiropractic care supports athletic performance, prenatal comfort, pediatric development, and workplace ergonomics, making it a versatile healthcare discipline for clients of all ages.",
-        "Back pain is the leading cause of disability worldwide, and neck pain affects nearly 30% of adults annually. Chiropractic care provides a proven, drug-free alternative that addresses the source of pain rather than masking symptoms.",
-        "New clients at Envive Chiropractic will find a professional, client-centered environment designed to put you at ease from the moment you walk in. The team takes time to listen to your concerns, answer your questions, and explain recommended approaches to care. Whether this is your first visit to a chiropractic care provider or you're transitioning from another practice, Envive Chiropractic is committed to making the experience as smooth and comfortable as possible.",
-        "Envive Chiropractic welcomes new clients and encourages those interested in scheduling an appointment to reach out by phone or visit their website. Insurance coverage varies by provider and plan, so contacting Envive Chiropractic directly is the best way to confirm accepted insurance, out-of-pocket costs, and scheduling availability. Many clients find that investing in quality chiropractic care care delivers lasting value for their health.",
-        "Envive Chiropractic serves the Sioux Falls, SD community and surrounding areas including Brandon, Harrisburg, Tea, Dell Rapids, and Canton. The Sioux Falls metro area has become a regional hub for healthcare excellence, attracting top providers and offering residents access to services that were previously only available in larger metropolitan areas. As the community continues to grow, providers like Envive Chiropractic play a vital role in maintaining the health and wellness infrastructure that makes Sioux Falls an exceptional place to live.",
-        "Finding the right chiropractic care provider is a personal decision that depends on your specific health needs, preferences, and goals. Envive Chiropractic is listed in the Dialed In Health Directory as a recognized provider in the Sioux Falls area. We recommend reaching out directly to learn more about their approach, availability, and whether they accept your insurance or preferred payment method."
+        "Built around fast, affordable visits, with walk-ins welcome and same-day visits the norm. Since 1999.",
+        "Chiropractors: Dr. Cole Snyder, DC (Sioux Falls) · Dr. Myles Dixon, DC and Dr. Eden Mrozek, DC (Brandon).",
+        "Offers spinal decompression, shockwave therapy and Activator adjusting, plus care for pregnancy, kids and sports injuries.",
+        "Located at 412 S 1st Ave in Sioux Falls, with a second office at 220 E Holly Blvd in Brandon."
       ]
     },
     "specialtyTags": [
       "Chiropractor",
-      "Spinal Adjustment",
-      "Chiropractic Manipulation",
-      "Back Pain",
-      "Neck Pain",
-      "Sciatica"
+      "Walk-ins",
+      "Spinal decompression",
+      "Shockwave therapy",
+      "Activator Method",
+      "Prenatal chiropractic",
+      "Pediatric chiropractic",
+      "Sports chiropractic"
     ],
-    "services": [],
+    "services": [
+      "Chiropractic adjustment",
+      "Walk-in visits",
+      "Spinal decompression",
+      "Shockwave therapy",
+      "Activator adjusting"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
-      "phone": null,
+      "phone": "(605) 336-1188",
       "website": "https://www.enviveonline.com/",
       "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/envive-chiropractic"
     },
     "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/envive-chiropractic",
     "_enrichment": {
-      "status": "matched",
+      "status": "manual",
       "source": "vgl-enriched_providers",
       "matchType": "slug",
       "sourceSlug": "envive-chiropractic",
       "generatedAt": "2026-06-16T15:54:20.259Z",
-      "aboutSource": "vgl-provider-page",
-      "aboutSyncedAt": "2026-06-17T15:53:41.752Z"
+      "aboutSource": "dih-chiropractor-guide-2027-research",
+      "aboutSyncedAt": "2026-12-30T23:30:00.000Z"
     }
   },
   "foot-surgical-center": {
@@ -18915,67 +18917,6 @@
       "aboutSyncedAt": "2026-06-17T15:53:44.807Z"
     }
   },
-  "envive": {
-    "name": "Envive",
-    "slug": "envive",
-    "tier": "listed",
-    "category": "chiropractic-care",
-    "categoryName": "Chiropractic Care",
-    "location": {
-      "city": "Sioux Falls",
-      "state": "SD",
-      "zip": "57104",
-      "virtual": false
-    },
-    "google": {
-      "rating": 0,
-      "reviewCount": 0,
-      "description": "Envive is a multidisciplinary chiropractic and physical rehabilitation practice in Sioux Falls, SD, offering chiropractic care, physical therapy, acupuncture, and nutrition services."
-    },
-    "practice": {
-      "description": "Envive is a multidisciplinary practice in Sioux Falls offering chiropractic care, physical therapy, acupuncture, and nutrition services. Established in 1999, the practice integrates multiple healing disciplines to address musculoskeletal and wellness needs.",
-      "newPatients": true,
-      "about": [
-        "Envive has been serving the Sioux Falls community since 1999, combining chiropractic care with physical therapy, acupuncture, and nutrition services under one roof.",
-        "The practice takes a multidisciplinary approach, drawing on expertise across chiropractic adjustment, physical rehabilitation, traditional acupuncture, and nutritional counseling.",
-        "Located at 412 S 1st Ave in Sioux Falls, Envive is accessible for clients seeking integrated care for pain, injury recovery, and wellness."
-      ]
-    },
-    "specialtyTags": [
-      "Chiropractor",
-      "Physical Therapy",
-      "Acupuncture",
-      "Nutrition",
-      "Spinal Adjustment",
-      "Multidisciplinary Care",
-      "Physical Rehabilitation"
-    ],
-    "services": [
-      "Chiropractic adjustment",
-      "Physical therapy",
-      "Acupuncture",
-      "Nutritional counseling"
-    ],
-    "provider": null,
-    "episode": null,
-    "contact": {
-      "phone": "(605) 336-1188",
-      "website": null,
-      "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/envive"
-    },
-    "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/envive",
-    "_enrichment": {
-      "status": "claude_generated",
-      "source": "claude-provider-facts-no-google-api",
-      "matchType": "slug",
-      "sourceSlug": "envive",
-      "generatedAt": "2026-12-09T02:19:17.462Z",
-      "model": "claude-haiku-4-5-20251001",
-      "previousStatus": "matched",
-      "aboutSource": "claude-provider-facts-no-google-api",
-      "aboutSyncedAt": "2026-12-09T02:19:17.462Z"
-    }
-  },
   "functional-kids-pediatric-therapy": {
     "name": "Functional Kids Pediatric Therapy",
     "slug": "functional-kids-pediatric-therapy",
@@ -20493,50 +20434,50 @@
     "google": {
       "rating": 4.7,
       "reviewCount": 210,
-      "description": "Sioux Falls Chiropractic. specializing in Chiropractic + Acupuncture + Shockwave. in the Physical Rehabilitation & Movement category. located at 830 E 41st St, Sioux Falls, SD 57105. Phone: (605) 338-5511. 210 reviews"
+      "description": "Sioux Falls Chiropractic is a two-doctor clinic on E 41st St in Sioux Falls. Two chiropractors with weekday hours until 6:30 pm, plus acupuncture, nutrition counseling, orthotics and DOT physicals."
     },
     "practice": {
-      "description": "Sioux Falls Chiropractic. specializing in Chiropractic + Acupuncture + Shockwave. in the Physical Rehabilitation & Movement category. located at 830 E 41st St, Sioux Falls, SD 57105. Phone: (605) 338-5511. 210 reviews",
+      "description": "Sioux Falls Chiropractic is a two-doctor clinic on E 41st St in Sioux Falls. Two chiropractors with weekday hours until 6:30 pm, plus acupuncture, nutrition counseling, orthotics and DOT physicals.",
       "newPatients": true,
       "about": [
-        "Spinal health is the foundation of overall well-being, and chiropractic care offers a natural, non-invasive approach to managing pain, improving mobility, and supporting the body's ability to heal itself. Sioux Falls has a strong community of skilled chiropractors.",
-        "Sioux Falls Chiropractic is a chiropractic care provider serving the Sioux Falls, SD community. Located at 830 E 41st St in Sioux Falls, they offer convenient access for clients throughout the area.",
-        "Sioux Falls Chiropractic specializes in Chiropractor, Acupuncturist, Spinal Adjustment, with additional expertise in Acupuncture, Shockwave Therapy, Back Pain. These specializations reflect a focused approach to care that allows Sioux Falls Chiropractic to deliver targeted, expert-level services to their clients. Each area of specialty represents dedicated training, clinical experience, and a commitment to staying current with the latest research and best practices in the field.",
-        "Chiropractic treatment modalities often include spinal manipulation, soft tissue therapy, rehabilitation exercises, ergonomic counseling, and lifestyle recommendations that address the root cause of musculoskeletal complaints.",
-        "Beyond pain management, chiropractic care supports athletic performance, prenatal comfort, pediatric development, and workplace ergonomics, making it a versatile healthcare discipline for clients of all ages.",
-        "Back pain is the leading cause of disability worldwide, and neck pain affects nearly 30% of adults annually. Chiropractic care provides a proven, drug-free alternative that addresses the source of pain rather than masking symptoms.",
-        "New clients at Sioux Falls Chiropractic will find a professional, client-centered environment designed to put you at ease from the moment you walk in. The team takes time to listen to your concerns, answer your questions, and explain recommended approaches to care. Whether this is your first visit to a chiropractic care provider or you're transitioning from another practice, Sioux Falls Chiropractic is committed to making the experience as smooth and comfortable as possible.",
-        "Sioux Falls Chiropractic welcomes new clients and encourages those interested in scheduling an appointment to reach out by phone or visit their website. Insurance coverage varies by provider and plan, so contacting Sioux Falls Chiropractic directly is the best way to confirm accepted insurance, out-of-pocket costs, and scheduling availability. Many clients find that investing in quality chiropractic care care delivers lasting value for their health.",
-        "With a 4.7-star rating based on 210 Google reviews, Sioux Falls Chiropractic has established a strong reputation for quality care and client satisfaction. This level of consistent positive feedback reflects a commitment to excellence that sets them apart in the local healthcare landscape. Clients consistently highlight the professionalism, expertise, and genuine care they experience at Sioux Falls Chiropractic.",
-        "Conveniently located in Sioux Falls, SD, Sioux Falls Chiropractic is accessible to clients throughout the Sioux Empire region. Sioux Falls has emerged as a leader in health and wellness in the Upper Midwest, with a diverse network of providers committed to evidence-based care and community wellness. Whether you live in central Sioux Falls, the growing southern suburbs, or the surrounding communities, Sioux Falls Chiropractic offers convenient access to quality care.",
-        "Finding the right chiropractic care provider is a personal decision that depends on your specific health needs, preferences, and goals. Sioux Falls Chiropractic is listed in the Dialed In Health Directory as a recognized provider in the Sioux Falls area. We recommend reaching out directly to learn more about their approach, availability, and whether they accept your insurance or preferred payment method."
+        "Two chiropractors with weekday hours until 6:30 pm, plus acupuncture, nutrition counseling, orthotics and DOT physicals.",
+        "Chiropractors: Dr. Robert Joyce, DC · Dr. Matt Brandner, DC.",
+        "Sees kids, pregnant clients and athletes, and takes insurance.",
+        "Located at 830 E 41st St, Sioux Falls, SD 57105. Phone (605) 338-5511."
       ]
     },
     "specialtyTags": [
       "Chiropractor",
-      "Acupuncturist",
-      "Spinal Adjustment",
       "Acupuncture",
-      "Shockwave Therapy",
-      "Back Pain"
+      "Prenatal chiropractic",
+      "Pediatric chiropractic",
+      "Sports chiropractic",
+      "DOT physicals",
+      "Orthotics"
     ],
-    "services": [],
+    "services": [
+      "Chiropractic adjustment",
+      "Acupuncture",
+      "Nutrition counseling",
+      "Custom orthotics",
+      "DOT physicals"
+    ],
     "provider": null,
     "episode": null,
     "contact": {
       "phone": "(605) 338-5511",
-      "website": "siouxfallschiro.com",
+      "website": "https://www.siouxfallschiro.com",
       "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/sioux-falls-chiropractic"
     },
     "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/sioux-falls-chiropractic",
     "_enrichment": {
-      "status": "matched",
+      "status": "manual",
       "source": "vgl-enriched_providers",
       "matchType": "slug",
       "sourceSlug": "sioux-falls-chiropractic",
       "generatedAt": "2026-06-16T15:54:20.259Z",
-      "aboutSource": "vgl-provider-page",
-      "aboutSyncedAt": "2026-06-17T15:53:45.287Z"
+      "aboutSource": "dih-chiropractor-guide-2027-research",
+      "aboutSyncedAt": "2026-12-30T23:30:00.000Z"
     }
   },
   "sioux-falls-foot-specialist": {
@@ -29994,6 +29935,1090 @@
       "generatedAt": "2026-12-09T02:19:17.462Z",
       "aboutSource": "claude-provider-facts-no-google-api",
       "aboutSyncedAt": "2026-12-09T02:19:17.462Z"
+    }
+  },
+  "accident-and-injury-center": {
+    "name": "Accident & Injury Center (Doctor Sara)",
+    "slug": "accident-and-injury-center",
+    "tier": "listed",
+    "category": "chiropractic-care",
+    "categoryName": "Chiropractic Care",
+    "location": {
+      "city": "Sioux Falls",
+      "state": "SD",
+      "zip": "",
+      "virtual": false
+    },
+    "google": {
+      "rating": 0,
+      "reviewCount": 0,
+      "description": "Accident & Injury Center (Doctor Sara) is a chiropractic clinic in Sioux Falls, SD. Chiropractic for the whole family with a focus on auto accident injuries, plus prenatal, pediatric and veterans' care."
+    },
+    "practice": {
+      "description": "Accident & Injury Center (Doctor Sara) is a chiropractic clinic in Sioux Falls, SD. Chiropractic for the whole family with a focus on auto accident injuries, plus prenatal, pediatric and veterans' care.",
+      "newPatients": true,
+      "about": [
+        "Chiropractic for the whole family with a focus on auto accident injuries, plus prenatal, pediatric and veterans' care.",
+        "Chiropractic care from Dr. Sara Malchow, DC.",
+        "A good fit if you were hurt in a car accident or want family care in one office.",
+        "Located at 2121 W 63rd Pl Ste 300 in Sioux Falls."
+      ]
+    },
+    "specialtyTags": [
+      "Chiropractor",
+      "Prenatal chiropractic",
+      "Pediatric chiropractic"
+    ],
+    "services": [
+      "Chiropractic adjustment",
+      "Prenatal care",
+      "Care for kids"
+    ],
+    "provider": null,
+    "episode": null,
+    "contact": {
+      "phone": null,
+      "website": "https://doctorsara.com",
+      "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/accident-and-injury-center"
+    },
+    "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/accident-and-injury-center",
+    "_enrichment": {
+      "status": "manual",
+      "source": "dih-chiropractor-guide-2027-research",
+      "generatedAt": "2026-12-30T23:30:00.000Z"
+    }
+  },
+  "active-faith-chiropractic": {
+    "name": "Active Faith Chiropractic",
+    "slug": "active-faith-chiropractic",
+    "tier": "listed",
+    "category": "chiropractic-care",
+    "categoryName": "Chiropractic Care",
+    "location": {
+      "city": "Sioux Falls",
+      "state": "SD",
+      "zip": "",
+      "virtual": false
+    },
+    "google": {
+      "rating": 0,
+      "reviewCount": 0,
+      "description": "Active Faith Chiropractic is a chiropractic clinic in Sioux Falls, SD. Pairs adjustments with soft tissue work (ART, FAKTR), movement screening, cold laser and rehab exercise."
+    },
+    "practice": {
+      "description": "Active Faith Chiropractic is a chiropractic clinic in Sioux Falls, SD. Pairs adjustments with soft tissue work (ART, FAKTR), movement screening, cold laser and rehab exercise.",
+      "newPatients": true,
+      "about": [
+        "Pairs adjustments with soft tissue work (ART, FAKTR), movement screening, cold laser and rehab exercise.",
+        "Chiropractic care from Dr. Haley Luond, DC · Dr. Bryce Brandt, DC · massage therapist on staff.",
+        "A good fit if you are active and want adjustments plus soft tissue and movement work.",
+        "Located at 4900 E 57th St Ste B in Sioux Falls."
+      ]
+    },
+    "specialtyTags": [
+      "Chiropractor",
+      "Sports chiropractic",
+      "Massage",
+      "Rehab exercise",
+      "Laser therapy",
+      "Prenatal chiropractic",
+      "Pediatric chiropractic",
+      "Evening or Saturday hours"
+    ],
+    "services": [
+      "Chiropractic adjustment",
+      "Massage",
+      "Rehab exercise",
+      "Cold laser therapy",
+      "Prenatal care",
+      "Care for kids"
+    ],
+    "provider": null,
+    "episode": null,
+    "contact": {
+      "phone": null,
+      "website": "https://www.activefaithchiropractic.com",
+      "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/active-faith-chiropractic"
+    },
+    "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/active-faith-chiropractic",
+    "_enrichment": {
+      "status": "manual",
+      "source": "dih-chiropractor-guide-2027-research",
+      "generatedAt": "2026-12-30T23:30:00.000Z"
+    }
+  },
+  "axiom-chiropractic-and-neuropathy": {
+    "name": "Axiom Chiropractic & Neuropathy",
+    "slug": "axiom-chiropractic-and-neuropathy",
+    "tier": "listed",
+    "category": "chiropractic-care",
+    "categoryName": "Chiropractic Care",
+    "location": {
+      "city": "Sioux Falls",
+      "state": "SD",
+      "zip": "",
+      "virtual": false
+    },
+    "google": {
+      "rating": 0,
+      "reviewCount": 0,
+      "description": "Axiom Chiropractic & Neuropathy is a chiropractic clinic in Sioux Falls, SD. Focused on peripheral neuropathy, with non-invasive, drug-free care and free nerve damage screenings."
+    },
+    "practice": {
+      "description": "Axiom Chiropractic & Neuropathy is a chiropractic clinic in Sioux Falls, SD. Focused on peripheral neuropathy, with non-invasive, drug-free care and free nerve damage screenings.",
+      "newPatients": true,
+      "about": [
+        "Focused on peripheral neuropathy, with non-invasive, drug-free care and free nerve damage screenings.",
+        "Chiropractic care from Dr. Randy Morthland, DC · Dr. Justin Wubben, DC.",
+        "A good fit if you have numbness, tingling, burning or balance problems from neuropathy.",
+        "Located at 5111 S Sycamore Ave in Sioux Falls."
+      ]
+    },
+    "specialtyTags": [
+      "Chiropractor"
+    ],
+    "services": [
+      "Chiropractic adjustment"
+    ],
+    "provider": null,
+    "episode": null,
+    "contact": {
+      "phone": null,
+      "website": "https://www.axiominstitute.com",
+      "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/axiom-chiropractic-and-neuropathy"
+    },
+    "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/axiom-chiropractic-and-neuropathy",
+    "_enrichment": {
+      "status": "manual",
+      "source": "dih-chiropractor-guide-2027-research",
+      "generatedAt": "2026-12-30T23:30:00.000Z"
+    }
+  },
+  "back-in-balance-family-chiropractic": {
+    "name": "Back in Balance Family Chiropractic",
+    "slug": "back-in-balance-family-chiropractic",
+    "tier": "listed",
+    "category": "chiropractic-care",
+    "categoryName": "Chiropractic Care",
+    "location": {
+      "city": "Sioux Falls",
+      "state": "SD",
+      "zip": "",
+      "virtual": false
+    },
+    "google": {
+      "rating": 0,
+      "reviewCount": 0,
+      "description": "Back in Balance Family Chiropractic is a chiropractic clinic in Sioux Falls, SD. Uses the Gonstead System for specific adjustments for infants, kids, athletes, pregnant women and seniors."
+    },
+    "practice": {
+      "description": "Back in Balance Family Chiropractic is a chiropractic clinic in Sioux Falls, SD. Uses the Gonstead System for specific adjustments for infants, kids, athletes, pregnant women and seniors.",
+      "newPatients": true,
+      "about": [
+        "Uses the Gonstead System for specific adjustments for infants, kids, athletes, pregnant women and seniors.",
+        "Chiropractic care from Dr. Adam Renelt, DC.",
+        "A good fit if you want Gonstead-style specific adjusting for the whole family.",
+        "Located at 4301 W 57th St Ste 140 in Sioux Falls."
+      ]
+    },
+    "specialtyTags": [
+      "Chiropractor",
+      "Gonstead technique",
+      "Pediatric chiropractic",
+      "Prenatal chiropractic",
+      "Sports chiropractic"
+    ],
+    "services": [
+      "Chiropractic adjustment",
+      "Gonstead adjusting",
+      "Care for kids",
+      "Prenatal care"
+    ],
+    "provider": null,
+    "episode": null,
+    "contact": {
+      "phone": null,
+      "website": "https://backinbalancefamilychiropractic.com",
+      "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/back-in-balance-family-chiropractic"
+    },
+    "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/back-in-balance-family-chiropractic",
+    "_enrichment": {
+      "status": "manual",
+      "source": "dih-chiropractor-guide-2027-research",
+      "generatedAt": "2026-12-30T23:30:00.000Z"
+    }
+  },
+  "brandon-chiropractic-health-center": {
+    "name": "Brandon Chiropractic Health Center",
+    "slug": "brandon-chiropractic-health-center",
+    "tier": "listed",
+    "category": "chiropractic-care",
+    "categoryName": "Chiropractic Care",
+    "location": {
+      "city": "Brandon",
+      "state": "SD",
+      "zip": "",
+      "virtual": false
+    },
+    "google": {
+      "rating": 0,
+      "reviewCount": 0,
+      "description": "Brandon Chiropractic Health Center is a chiropractic clinic in Brandon, SD. A long-running Brandon family clinic with on-site x-ray and care for kids."
+    },
+    "practice": {
+      "description": "Brandon Chiropractic Health Center is a chiropractic clinic in Brandon, SD. A long-running Brandon family clinic with on-site x-ray and care for kids.",
+      "newPatients": true,
+      "about": [
+        "A long-running Brandon family clinic with on-site x-ray and care for kids.",
+        "Chiropractic care from Dr. David Ward, DC · Dr. Charles Ward, DC.",
+        "A good fit if you live in Brandon and want a long-established family clinic.",
+        "Located at 1302 E Rushmore Dr in Brandon."
+      ]
+    },
+    "specialtyTags": [
+      "Chiropractor",
+      "Pediatric chiropractic"
+    ],
+    "services": [
+      "Chiropractic adjustment",
+      "Care for kids"
+    ],
+    "provider": null,
+    "episode": null,
+    "contact": {
+      "phone": null,
+      "website": "https://www.brandonchirohealth.com",
+      "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/brandon-chiropractic-health-center"
+    },
+    "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/brandon-chiropractic-health-center",
+    "_enrichment": {
+      "status": "manual",
+      "source": "dih-chiropractor-guide-2027-research",
+      "generatedAt": "2026-12-30T23:30:00.000Z"
+    }
+  },
+  "chiroway-of-sioux-falls": {
+    "name": "ChiroWay of Sioux Falls",
+    "slug": "chiroway-of-sioux-falls",
+    "tier": "listed",
+    "category": "chiropractic-care",
+    "categoryName": "Chiropractic Care",
+    "location": {
+      "city": "Sioux Falls",
+      "state": "SD",
+      "zip": "",
+      "virtual": false
+    },
+    "google": {
+      "rating": 0,
+      "reviewCount": 0,
+      "description": "ChiroWay of Sioux Falls is a chiropractic clinic in Sioux Falls, SD. A gentle, tonal approach on set-price care plans instead of insurance, with walk-in visits. Opened 2025."
+    },
+    "practice": {
+      "description": "ChiroWay of Sioux Falls is a chiropractic clinic in Sioux Falls, SD. A gentle, tonal approach on set-price care plans instead of insurance, with walk-in visits. Opened 2025.",
+      "newPatients": true,
+      "about": [
+        "A gentle, tonal approach on set-price care plans instead of insurance, with walk-in visits. Opened 2025.",
+        "Chiropractic care from Dr. Carson Park, DC.",
+        "A good fit if you prefer set-price membership care and walk-ins over insurance billing.",
+        "Located at 4712 E 41st St in Sioux Falls."
+      ]
+    },
+    "specialtyTags": [
+      "Chiropractor",
+      "Walk-ins",
+      "Pediatric chiropractic"
+    ],
+    "services": [
+      "Chiropractic adjustment",
+      "Care for kids"
+    ],
+    "provider": null,
+    "episode": null,
+    "contact": {
+      "phone": null,
+      "website": "https://www.chiroway.com/chiropractor-near-me/sioux-falls-chiropractic-care/",
+      "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/chiroway-of-sioux-falls"
+    },
+    "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/chiroway-of-sioux-falls",
+    "_enrichment": {
+      "status": "manual",
+      "source": "dih-chiropractor-guide-2027-research",
+      "generatedAt": "2026-12-30T23:30:00.000Z"
+    }
+  },
+  "dr-ashley-family-chiropractic": {
+    "name": "Dr. Ashley Family Chiropractic",
+    "slug": "dr-ashley-family-chiropractic",
+    "tier": "listed",
+    "category": "chiropractic-care",
+    "categoryName": "Chiropractic Care",
+    "location": {
+      "city": "Sioux Falls",
+      "state": "SD",
+      "zip": "",
+      "virtual": false
+    },
+    "google": {
+      "rating": 0,
+      "reviewCount": 0,
+      "description": "Dr. Ashley Family Chiropractic is a chiropractic clinic in Sioux Falls, SD. Focused on prenatal, postpartum and pediatric care, including Webster technique and breech baby support."
+    },
+    "practice": {
+      "description": "Dr. Ashley Family Chiropractic is a chiropractic clinic in Sioux Falls, SD. Focused on prenatal, postpartum and pediatric care, including Webster technique and breech baby support.",
+      "newPatients": true,
+      "about": [
+        "Focused on prenatal, postpartum and pediatric care, including Webster technique and breech baby support.",
+        "Chiropractic care from Dr. Ashley Pfaff, DC (Webster technique).",
+        "A good fit if you are pregnant, postpartum or bringing in an infant.",
+        "Located at 1911 W 57th St Ste 104 in Sioux Falls."
+      ]
+    },
+    "specialtyTags": [
+      "Chiropractor",
+      "Pediatric chiropractic",
+      "Prenatal chiropractic"
+    ],
+    "services": [
+      "Chiropractic adjustment",
+      "Care for kids",
+      "Prenatal care"
+    ],
+    "provider": null,
+    "episode": null,
+    "contact": {
+      "phone": null,
+      "website": "https://drashleyfamilychiropractic.com",
+      "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/dr-ashley-family-chiropractic"
+    },
+    "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/dr-ashley-family-chiropractic",
+    "_enrichment": {
+      "status": "manual",
+      "source": "dih-chiropractor-guide-2027-research",
+      "generatedAt": "2026-12-30T23:30:00.000Z"
+    }
+  },
+  "dynamic-spine-and-neuropathy": {
+    "name": "Dynamic Spine & Neuropathy",
+    "slug": "dynamic-spine-and-neuropathy",
+    "tier": "listed",
+    "category": "chiropractic-care",
+    "categoryName": "Chiropractic Care",
+    "location": {
+      "city": "Sioux Falls",
+      "state": "SD",
+      "zip": "",
+      "virtual": false
+    },
+    "google": {
+      "rating": 0,
+      "reviewCount": 0,
+      "description": "Dynamic Spine & Neuropathy is a chiropractic clinic in Sioux Falls, SD. Bases care on x-ray or MRI and uses instrument-focused adjusting such as the Arthrostim."
+    },
+    "practice": {
+      "description": "Dynamic Spine & Neuropathy is a chiropractic clinic in Sioux Falls, SD. Bases care on x-ray or MRI and uses instrument-focused adjusting such as the Arthrostim.",
+      "newPatients": true,
+      "about": [
+        "Bases care on x-ray or MRI and uses instrument-focused adjusting such as the Arthrostim.",
+        "Chiropractic care from Dr. Jeff Watson, DC.",
+        "A good fit if you want instrument-based adjusting or care for disc issues and neuropathy.",
+        "Located at 5023 S Bur Oak Pl in Sioux Falls."
+      ]
+    },
+    "specialtyTags": [
+      "Chiropractor",
+      "Spinal decompression",
+      "Laser therapy",
+      "Activator Method"
+    ],
+    "services": [
+      "Chiropractic adjustment",
+      "Spinal decompression",
+      "Cold laser therapy",
+      "Activator adjusting"
+    ],
+    "provider": null,
+    "episode": null,
+    "contact": {
+      "phone": null,
+      "website": "https://www.dynamicspinehealth.com",
+      "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/dynamic-spine-and-neuropathy"
+    },
+    "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/dynamic-spine-and-neuropathy",
+    "_enrichment": {
+      "status": "manual",
+      "source": "dih-chiropractor-guide-2027-research",
+      "generatedAt": "2026-12-30T23:30:00.000Z"
+    }
+  },
+  "evolve-chiropractic-and-rehab": {
+    "name": "Evolve Chiropractic & Rehab",
+    "slug": "evolve-chiropractic-and-rehab",
+    "tier": "listed",
+    "category": "chiropractic-care",
+    "categoryName": "Chiropractic Care",
+    "location": {
+      "city": "Harrisburg",
+      "state": "SD",
+      "zip": "",
+      "virtual": false
+    },
+    "google": {
+      "rating": 0,
+      "reviewCount": 0,
+      "description": "Evolve Chiropractic & Rehab is a chiropractic clinic in Harrisburg, SD. Rehab-focused care for pregnancy, children, sports injuries and headaches."
+    },
+    "practice": {
+      "description": "Evolve Chiropractic & Rehab is a chiropractic clinic in Harrisburg, SD. Rehab-focused care for pregnancy, children, sports injuries and headaches.",
+      "newPatients": true,
+      "about": [
+        "Rehab-focused care for pregnancy, children, sports injuries and headaches.",
+        "Chiropractic care from Dr. Derek Klatt, DC.",
+        "A good fit if you live in Harrisburg and want rehab-focused care.",
+        "Located at 225 N Cliff Ave Ste 6 in Harrisburg."
+      ]
+    },
+    "specialtyTags": [
+      "Chiropractor",
+      "Prenatal chiropractic",
+      "Pediatric chiropractic",
+      "Sports chiropractic",
+      "Rehab exercise",
+      "Evening or Saturday hours"
+    ],
+    "services": [
+      "Chiropractic adjustment",
+      "Prenatal care",
+      "Care for kids",
+      "Rehab exercise"
+    ],
+    "provider": null,
+    "episode": null,
+    "contact": {
+      "phone": null,
+      "website": "https://www.evolvechiropracticsd.com",
+      "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/evolve-chiropractic-and-rehab"
+    },
+    "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/evolve-chiropractic-and-rehab",
+    "_enrichment": {
+      "status": "manual",
+      "source": "dih-chiropractor-guide-2027-research",
+      "generatedAt": "2026-12-30T23:30:00.000Z"
+    }
+  },
+  "excel-chiropractic": {
+    "name": "Excel Chiropractic",
+    "slug": "excel-chiropractic",
+    "tier": "listed",
+    "category": "chiropractic-care",
+    "categoryName": "Chiropractic Care",
+    "location": {
+      "city": "Sioux Falls",
+      "state": "SD",
+      "zip": "",
+      "virtual": false
+    },
+    "google": {
+      "rating": 0,
+      "reviewCount": 0,
+      "description": "Excel Chiropractic is a chiropractic clinic in Sioux Falls, SD. Offers Diversified, Activator and drop table adjusting plus DOT physicals, opening at 6 a.m. on weekdays."
+    },
+    "practice": {
+      "description": "Excel Chiropractic is a chiropractic clinic in Sioux Falls, SD. Offers Diversified, Activator and drop table adjusting plus DOT physicals, opening at 6 a.m. on weekdays.",
+      "newPatients": true,
+      "about": [
+        "Offers Diversified, Activator and drop table adjusting plus DOT physicals, opening at 6 a.m. on weekdays.",
+        "Chiropractic care from Dr. Corey Touney, DC.",
+        "A good fit if you need early-morning appointments or a DOT physical.",
+        "Located at 4309 S Racket Dr in Sioux Falls."
+      ]
+    },
+    "specialtyTags": [
+      "Chiropractor",
+      "Activator Method"
+    ],
+    "services": [
+      "Chiropractic adjustment",
+      "Activator adjusting"
+    ],
+    "provider": null,
+    "episode": null,
+    "contact": {
+      "phone": null,
+      "website": "https://www.excelchiros.com",
+      "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/excel-chiropractic"
+    },
+    "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/excel-chiropractic",
+    "_enrichment": {
+      "status": "manual",
+      "source": "dih-chiropractor-guide-2027-research",
+      "generatedAt": "2026-12-30T23:30:00.000Z"
+    }
+  },
+  "falls-edge-chiropractic": {
+    "name": "Falls Edge Chiropractic",
+    "slug": "falls-edge-chiropractic",
+    "tier": "listed",
+    "category": "chiropractic-care",
+    "categoryName": "Chiropractic Care",
+    "location": {
+      "city": "Sioux Falls",
+      "state": "SD",
+      "zip": "",
+      "virtual": false
+    },
+    "google": {
+      "rating": 0,
+      "reviewCount": 0,
+      "description": "Falls Edge Chiropractic is a chiropractic clinic in Sioux Falls, SD. A newer east-side clinic combining adjustments with soft tissue work, rehab exercise, decompression and shockwave."
+    },
+    "practice": {
+      "description": "Falls Edge Chiropractic is a chiropractic clinic in Sioux Falls, SD. A newer east-side clinic combining adjustments with soft tissue work, rehab exercise, decompression and shockwave.",
+      "newPatients": true,
+      "about": [
+        "A newer east-side clinic combining adjustments with soft tissue work, rehab exercise, decompression and shockwave.",
+        "Chiropractic care from Dr. Jade Larson.",
+        "A good fit if you want adjustments paired with rehab and shockwave on the east side.",
+        "Located at 4925 E 26th St in Sioux Falls."
+      ]
+    },
+    "specialtyTags": [
+      "Chiropractor",
+      "Pediatric chiropractic",
+      "Prenatal chiropractic",
+      "Sports chiropractic",
+      "Rehab exercise",
+      "Spinal decompression",
+      "Shockwave therapy"
+    ],
+    "services": [
+      "Chiropractic adjustment",
+      "Care for kids",
+      "Prenatal care",
+      "Rehab exercise",
+      "Spinal decompression",
+      "Shockwave therapy"
+    ],
+    "provider": null,
+    "episode": null,
+    "contact": {
+      "phone": null,
+      "website": "https://www.fallsedgechiro.com",
+      "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/falls-edge-chiropractic"
+    },
+    "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/falls-edge-chiropractic",
+    "_enrichment": {
+      "status": "manual",
+      "source": "dih-chiropractor-guide-2027-research",
+      "generatedAt": "2026-12-30T23:30:00.000Z"
+    }
+  },
+  "fit-for-life-chiropractic": {
+    "name": "Fit For Life Chiropractic",
+    "slug": "fit-for-life-chiropractic",
+    "tier": "listed",
+    "category": "chiropractic-care",
+    "categoryName": "Chiropractic Care",
+    "location": {
+      "city": "Brandon",
+      "state": "SD",
+      "zip": "",
+      "virtual": false
+    },
+    "google": {
+      "rating": 0,
+      "reviewCount": 0,
+      "description": "Fit For Life Chiropractic is a chiropractic clinic in Brandon, SD. Adjustments, spinal decompression and rehab for kids, athletes and grandparents. Approved provider for Wellmark BCBS, Sanford and UnitedHealthcare."
+    },
+    "practice": {
+      "description": "Fit For Life Chiropractic is a chiropractic clinic in Brandon, SD. Adjustments, spinal decompression and rehab for kids, athletes and grandparents. Approved provider for Wellmark BCBS, Sanford and UnitedHealthcare.",
+      "newPatients": true,
+      "about": [
+        "Adjustments, spinal decompression and rehab for kids, athletes and grandparents. Approved provider for Wellmark BCBS, Sanford and UnitedHealthcare.",
+        "Chiropractic care from Dr. Cody Kruckenberg, DC · Dr. Tracey Kruckenberg, DC.",
+        "A good fit if you are in Brandon and want decompression or rehab with adjustments.",
+        "Located at 700 N Splitrock Blvd in Brandon."
+      ]
+    },
+    "specialtyTags": [
+      "Chiropractor",
+      "Spinal decompression",
+      "Rehab exercise"
+    ],
+    "services": [
+      "Chiropractic adjustment",
+      "Spinal decompression",
+      "Rehab exercise"
+    ],
+    "provider": null,
+    "episode": null,
+    "contact": {
+      "phone": null,
+      "website": "https://www.fitforlifesd.com",
+      "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/fit-for-life-chiropractic"
+    },
+    "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/fit-for-life-chiropractic",
+    "_enrichment": {
+      "status": "manual",
+      "source": "dih-chiropractor-guide-2027-research",
+      "generatedAt": "2026-12-30T23:30:00.000Z"
+    }
+  },
+  "lane-family-chiropractic": {
+    "name": "Lane Family Chiropractic",
+    "slug": "lane-family-chiropractic",
+    "tier": "listed",
+    "category": "chiropractic-care",
+    "categoryName": "Chiropractic Care",
+    "location": {
+      "city": "Sioux Falls",
+      "state": "SD",
+      "zip": "",
+      "virtual": false
+    },
+    "google": {
+      "rating": 0,
+      "reviewCount": 0,
+      "description": "Lane Family Chiropractic is a chiropractic clinic in Sioux Falls, SD. Chiropractic and acupuncture for all ages since 2007, plus hormone testing with the DUTCH test."
+    },
+    "practice": {
+      "description": "Lane Family Chiropractic is a chiropractic clinic in Sioux Falls, SD. Chiropractic and acupuncture for all ages since 2007, plus hormone testing with the DUTCH test.",
+      "newPatients": true,
+      "about": [
+        "Chiropractic and acupuncture for all ages since 2007, plus hormone testing with the DUTCH test.",
+        "Chiropractic care from Dr. Stephanie Lane, DC, certified chiropractic acupuncturist.",
+        "A good fit if you want chiropractic and acupuncture from the same doctor.",
+        "Located at 300 S Thompson Ave in Sioux Falls."
+      ]
+    },
+    "specialtyTags": [
+      "Chiropractor",
+      "Acupuncture",
+      "Prenatal chiropractic",
+      "Pediatric chiropractic",
+      "Functional medicine",
+      "Evening or Saturday hours"
+    ],
+    "services": [
+      "Chiropractic adjustment",
+      "Acupuncture",
+      "Prenatal care",
+      "Care for kids"
+    ],
+    "provider": null,
+    "episode": null,
+    "contact": {
+      "phone": null,
+      "website": "https://www.lanefamilychiro.com",
+      "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/lane-family-chiropractic"
+    },
+    "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/lane-family-chiropractic",
+    "_enrichment": {
+      "status": "manual",
+      "source": "dih-chiropractor-guide-2027-research",
+      "generatedAt": "2026-12-30T23:30:00.000Z"
+    }
+  },
+  "liberty-chiropractic": {
+    "name": "Liberty Chiropractic",
+    "slug": "liberty-chiropractic",
+    "tier": "listed",
+    "category": "chiropractic-care",
+    "categoryName": "Chiropractic Care",
+    "location": {
+      "city": "Sioux Falls",
+      "state": "SD",
+      "zip": "",
+      "virtual": false
+    },
+    "google": {
+      "rating": 0,
+      "reviewCount": 0,
+      "description": "Liberty Chiropractic is a chiropractic clinic in Sioux Falls, SD. A chiropractic wellness center using a specific adjusting protocol, with a time-of-service fee instead of insurance billing."
+    },
+    "practice": {
+      "description": "Liberty Chiropractic is a chiropractic clinic in Sioux Falls, SD. A chiropractic wellness center using a specific adjusting protocol, with a time-of-service fee instead of insurance billing.",
+      "newPatients": true,
+      "about": [
+        "A chiropractic wellness center using a specific adjusting protocol, with a time-of-service fee instead of insurance billing.",
+        "Chiropractic care from Dr. Ross DeBoer, DC.",
+        "A good fit if you want specific, Gonstead-style adjusting and are fine paying at the visit.",
+        "Located at 5132 S Cliff Ave Ste 4 in Sioux Falls."
+      ]
+    },
+    "specialtyTags": [
+      "Chiropractor",
+      "Gonstead technique",
+      "Evening or Saturday hours"
+    ],
+    "services": [
+      "Chiropractic adjustment",
+      "Gonstead adjusting"
+    ],
+    "provider": null,
+    "episode": null,
+    "contact": {
+      "phone": null,
+      "website": "http://www.libertychiropractic.org",
+      "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/liberty-chiropractic"
+    },
+    "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/liberty-chiropractic",
+    "_enrichment": {
+      "status": "manual",
+      "source": "dih-chiropractor-guide-2027-research",
+      "generatedAt": "2026-12-30T23:30:00.000Z"
+    }
+  },
+  "nurture-family-chiropractic": {
+    "name": "Nurture Family Chiropractic",
+    "slug": "nurture-family-chiropractic",
+    "tier": "listed",
+    "category": "chiropractic-care",
+    "categoryName": "Chiropractic Care",
+    "location": {
+      "city": "Hartford",
+      "state": "SD",
+      "zip": "",
+      "virtual": false
+    },
+    "google": {
+      "rating": 0,
+      "reviewCount": 0,
+      "description": "Nurture Family Chiropractic is a chiropractic clinic in Hartford, SD. Built around care for pregnant and postpartum moms, babies and kids, with Webster technique and craniosacral therapy."
+    },
+    "practice": {
+      "description": "Nurture Family Chiropractic is a chiropractic clinic in Hartford, SD. Built around care for pregnant and postpartum moms, babies and kids, with Webster technique and craniosacral therapy.",
+      "newPatients": true,
+      "about": [
+        "Built around care for pregnant and postpartum moms, babies and kids, with Webster technique and craniosacral therapy.",
+        "Chiropractic care from Dr. Emily Keefer, DC, CACCP · Dr. Bailee Schultz, DC (both Webster certified).",
+        "A good fit if you are pregnant, postpartum or have a baby with feeding or colic concerns.",
+        "Located at 100 SD-38 Ste K in Hartford."
+      ]
+    },
+    "specialtyTags": [
+      "Chiropractor",
+      "Pediatric chiropractic",
+      "Prenatal chiropractic",
+      "Activator Method"
+    ],
+    "services": [
+      "Chiropractic adjustment",
+      "Care for kids",
+      "Prenatal care",
+      "Activator adjusting"
+    ],
+    "provider": null,
+    "episode": null,
+    "contact": {
+      "phone": null,
+      "website": "https://www.nurturefamilychiropracticsd.com",
+      "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/nurture-family-chiropractic"
+    },
+    "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/nurture-family-chiropractic",
+    "_enrichment": {
+      "status": "manual",
+      "source": "dih-chiropractor-guide-2027-research",
+      "generatedAt": "2026-12-30T23:30:00.000Z"
+    }
+  },
+  "oien-family-chiropractic": {
+    "name": "Oien Family Chiropractic",
+    "slug": "oien-family-chiropractic",
+    "tier": "listed",
+    "category": "chiropractic-care",
+    "categoryName": "Chiropractic Care",
+    "location": {
+      "city": "Sioux Falls",
+      "state": "SD",
+      "zip": "",
+      "virtual": false
+    },
+    "google": {
+      "rating": 0,
+      "reviewCount": 0,
+      "description": "Oien Family Chiropractic is a chiropractic clinic in Sioux Falls, SD. Pairs adjustments with corrective exercises, lifestyle advice and nutrition consultations."
+    },
+    "practice": {
+      "description": "Oien Family Chiropractic is a chiropractic clinic in Sioux Falls, SD. Pairs adjustments with corrective exercises, lifestyle advice and nutrition consultations.",
+      "newPatients": true,
+      "about": [
+        "Pairs adjustments with corrective exercises, lifestyle advice and nutrition consultations.",
+        "Chiropractic care from Dr. Benjamin Oien, DC.",
+        "A good fit if you want a long-running central Sioux Falls clinic.",
+        "Located at 600 W 37th St in Sioux Falls."
+      ]
+    },
+    "specialtyTags": [
+      "Chiropractor",
+      "Rehab exercise"
+    ],
+    "services": [
+      "Chiropractic adjustment",
+      "Rehab exercise"
+    ],
+    "provider": null,
+    "episode": null,
+    "contact": {
+      "phone": null,
+      "website": "https://www.oienfamilychiropractic.com",
+      "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/oien-family-chiropractic"
+    },
+    "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/oien-family-chiropractic",
+    "_enrichment": {
+      "status": "manual",
+      "source": "dih-chiropractor-guide-2027-research",
+      "generatedAt": "2026-12-30T23:30:00.000Z"
+    }
+  },
+  "river-ridge-spine-and-rehabilitation-center": {
+    "name": "River Ridge Spine & Rehabilitation Center",
+    "slug": "river-ridge-spine-and-rehabilitation-center",
+    "tier": "listed",
+    "category": "chiropractic-care",
+    "categoryName": "Chiropractic Care",
+    "location": {
+      "city": "Sioux Falls",
+      "state": "SD",
+      "zip": "",
+      "virtual": false
+    },
+    "google": {
+      "rating": 0,
+      "reviewCount": 0,
+      "description": "River Ridge Spine & Rehabilitation Center is a chiropractic clinic in Sioux Falls, SD. Adjustments, rehab therapy, spinal decompression, custom orthotics and nutrition consultation."
+    },
+    "practice": {
+      "description": "River Ridge Spine & Rehabilitation Center is a chiropractic clinic in Sioux Falls, SD. Adjustments, rehab therapy, spinal decompression, custom orthotics and nutrition consultation.",
+      "newPatients": true,
+      "about": [
+        "Adjustments, rehab therapy, spinal decompression, custom orthotics and nutrition consultation.",
+        "Chiropractic care from Dr. Roger Van Riper, DC.",
+        "A good fit if you want non-surgical or post-surgery rehab options.",
+        "Located at 4925 E 26th St in Sioux Falls."
+      ]
+    },
+    "specialtyTags": [
+      "Chiropractor",
+      "Rehab exercise",
+      "Spinal decompression"
+    ],
+    "services": [
+      "Chiropractic adjustment",
+      "Rehab exercise",
+      "Spinal decompression"
+    ],
+    "provider": null,
+    "episode": null,
+    "contact": {
+      "phone": null,
+      "website": "https://www.riverridge-spine.com",
+      "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/river-ridge-spine-and-rehabilitation-center"
+    },
+    "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/river-ridge-spine-and-rehabilitation-center",
+    "_enrichment": {
+      "status": "manual",
+      "source": "dih-chiropractor-guide-2027-research",
+      "generatedAt": "2026-12-30T23:30:00.000Z"
+    }
+  },
+  "sea-chiropractic": {
+    "name": "Sea Chiropractic",
+    "slug": "sea-chiropractic",
+    "tier": "listed",
+    "category": "chiropractic-care",
+    "categoryName": "Chiropractic Care",
+    "location": {
+      "city": "Sioux Falls",
+      "state": "SD",
+      "zip": "",
+      "virtual": false
+    },
+    "google": {
+      "rating": 0,
+      "reviewCount": 0,
+      "description": "Sea Chiropractic is a chiropractic clinic in Sioux Falls, SD. A long-tenured solo chiropractor focused on wellness care, using Activator and spinal correction techniques."
+    },
+    "practice": {
+      "description": "Sea Chiropractic is a chiropractic clinic in Sioux Falls, SD. A long-tenured solo chiropractor focused on wellness care, using Activator and spinal correction techniques.",
+      "newPatients": true,
+      "about": [
+        "A long-tenured solo chiropractor focused on wellness care, using Activator and spinal correction techniques.",
+        "Chiropractic care from Dr. Trent Gusso, DC.",
+        "A good fit if you want a long-tenured solo chiropractor on the west side.",
+        "Located at 2523 S Shirley Ave in Sioux Falls."
+      ]
+    },
+    "specialtyTags": [
+      "Chiropractor",
+      "Activator Method"
+    ],
+    "services": [
+      "Chiropractic adjustment",
+      "Activator adjusting"
+    ],
+    "provider": null,
+    "episode": null,
+    "contact": {
+      "phone": null,
+      "website": "https://www.seachiropractic.com",
+      "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/sea-chiropractic"
+    },
+    "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/sea-chiropractic",
+    "_enrichment": {
+      "status": "manual",
+      "source": "dih-chiropractor-guide-2027-research",
+      "generatedAt": "2026-12-30T23:30:00.000Z"
+    }
+  },
+  "splitrock-chiropractic-center": {
+    "name": "Splitrock Chiropractic Center",
+    "slug": "splitrock-chiropractic-center",
+    "tier": "listed",
+    "category": "chiropractic-care",
+    "categoryName": "Chiropractic Care",
+    "location": {
+      "city": "Brandon",
+      "state": "SD",
+      "zip": "",
+      "virtual": false
+    },
+    "google": {
+      "rating": 0,
+      "reviewCount": 0,
+      "description": "Splitrock Chiropractic Center is a chiropractic clinic in Brandon, SD. Convenient, affordable chiropractic in a family-oriented Brandon office where kids get adjusted too."
+    },
+    "practice": {
+      "description": "Splitrock Chiropractic Center is a chiropractic clinic in Brandon, SD. Convenient, affordable chiropractic in a family-oriented Brandon office where kids get adjusted too.",
+      "newPatients": true,
+      "about": [
+        "Convenient, affordable chiropractic in a family-oriented Brandon office where kids get adjusted too.",
+        "Chiropractic care from Dr. Benjamin Simonson, DC.",
+        "A good fit if you want convenient, affordable adjustments in Brandon.",
+        "Located at 314 S Splitrock Blvd Ste 1 in Brandon."
+      ]
+    },
+    "specialtyTags": [
+      "Chiropractor",
+      "Pediatric chiropractic"
+    ],
+    "services": [
+      "Chiropractic adjustment",
+      "Care for kids"
+    ],
+    "provider": null,
+    "episode": null,
+    "contact": {
+      "phone": null,
+      "website": "https://www.splitrockchiropractic.com",
+      "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/splitrock-chiropractic-center"
+    },
+    "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/splitrock-chiropractic-center",
+    "_enrichment": {
+      "status": "manual",
+      "source": "dih-chiropractor-guide-2027-research",
+      "generatedAt": "2026-12-30T23:30:00.000Z"
+    }
+  },
+  "tea-chiropractic-and-rehab": {
+    "name": "Tea Chiropractic & Rehab",
+    "slug": "tea-chiropractic-and-rehab",
+    "tier": "listed",
+    "category": "chiropractic-care",
+    "categoryName": "Chiropractic Care",
+    "location": {
+      "city": "Tea",
+      "state": "SD",
+      "zip": "",
+      "virtual": false
+    },
+    "google": {
+      "rating": 0,
+      "reviewCount": 0,
+      "description": "Tea Chiropractic & Rehab is a chiropractic clinic in Tea, SD. Clear explanations and effective treatment, with soft tissue work, massage, rehab and ARP Wave therapy."
+    },
+    "practice": {
+      "description": "Tea Chiropractic & Rehab is a chiropractic clinic in Tea, SD. Clear explanations and effective treatment, with soft tissue work, massage, rehab and ARP Wave therapy.",
+      "newPatients": true,
+      "about": [
+        "Clear explanations and effective treatment, with soft tissue work, massage, rehab and ARP Wave therapy.",
+        "Chiropractic care from Dr. Christopher Lane, DC.",
+        "A good fit if you live in Tea and want adjustments with soft tissue work and rehab.",
+        "Located at 725 Figzel Ct Ste 104 in Tea."
+      ]
+    },
+    "specialtyTags": [
+      "Chiropractor",
+      "Massage",
+      "Rehab exercise",
+      "Sports chiropractic"
+    ],
+    "services": [
+      "Chiropractic adjustment",
+      "Massage",
+      "Rehab exercise"
+    ],
+    "provider": null,
+    "episode": null,
+    "contact": {
+      "phone": null,
+      "website": "https://www.teachiropractic.com",
+      "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/tea-chiropractic-and-rehab"
+    },
+    "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/tea-chiropractic-and-rehab",
+    "_enrichment": {
+      "status": "manual",
+      "source": "dih-chiropractor-guide-2027-research",
+      "generatedAt": "2026-12-30T23:30:00.000Z"
+    }
+  },
+  "upper-cervical-of-sioux-falls": {
+    "name": "Upper Cervical of Sioux Falls",
+    "slug": "upper-cervical-of-sioux-falls",
+    "tier": "listed",
+    "category": "chiropractic-care",
+    "categoryName": "Chiropractic Care",
+    "location": {
+      "city": "Sioux Falls",
+      "state": "SD",
+      "zip": "",
+      "virtual": false
+    },
+    "google": {
+      "rating": 0,
+      "reviewCount": 0,
+      "description": "Upper Cervical of Sioux Falls is a chiropractic clinic in Sioux Falls, SD. Uses the Blair upper cervical technique with x-ray analysis and thermographic imaging, and adjusts only when needed."
+    },
+    "practice": {
+      "description": "Upper Cervical of Sioux Falls is a chiropractic clinic in Sioux Falls, SD. Uses the Blair upper cervical technique with x-ray analysis and thermographic imaging, and adjusts only when needed.",
+      "newPatients": true,
+      "about": [
+        "Uses the Blair upper cervical technique with x-ray analysis and thermographic imaging, and adjusts only when needed.",
+        "Chiropractic care from Dr. Casey Weerheim, DC.",
+        "A good fit if you want a precise upper cervical approach for migraines, vertigo or neck problems.",
+        "Located at 4944 E 57th St in Sioux Falls."
+      ]
+    },
+    "specialtyTags": [
+      "Chiropractor",
+      "Upper cervical"
+    ],
+    "services": [
+      "Chiropractic adjustment",
+      "Upper cervical care"
+    ],
+    "provider": null,
+    "episode": null,
+    "contact": {
+      "phone": null,
+      "website": "https://www.ucsiouxfalls.com",
+      "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/upper-cervical-of-sioux-falls"
+    },
+    "profileUrl": "https://www.dialedin.health/directory/chiropractic-care/upper-cervical-of-sioux-falls",
+    "_enrichment": {
+      "status": "manual",
+      "source": "dih-chiropractor-guide-2027-research",
+      "generatedAt": "2026-12-30T23:30:00.000Z"
     }
   }
 }
