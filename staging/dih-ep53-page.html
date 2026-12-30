@@ -1,0 +1,853 @@
+<style>
+:root{--forest:#222222;--forest-dk:#1a1a1a;--forest-lt:rgba(0,191,178,.08);--forest-bd:rgba(0,191,178,.4);--lime:#00bfb2;--white:#fff;--bg:#f6f3ee;--border:#ddd7cd;--text:#1a1612;--muted:#6b6054;--dim:#a89880;}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}body{background:var(--bg);font-family:'DM Sans',sans-serif;color:var(--text);}a{text-decoration:none;color:inherit;}
+.ephero{background:var(--forest-dk);padding:60px 48px 52px;}
+.ephero-i{max-width:1100px;margin:0 auto;}
+.htag{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.24em;text-transform:uppercase;color:var(--lime);margin-bottom:18px;display:flex;align-items:center;gap:10px;}
+.htag::before{content:'';width:28px;height:1px;background:var(--lime);}
+.eph1{font-family:'Playfair Display',serif;font-size:clamp(28px,3.4vw,44px);color:#fff;line-height:1.1;margin-bottom:16px;letter-spacing:-.02em;}
+.eph1 em{font-style:italic;color:#a3d4bc;}
+.epsub{font-size:14px;color:rgba(255,255,255,.52);line-height:1.7;max-width:640px;margin-bottom:18px;}
+.eptags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px;}
+.tag{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:var(--forest);padding:3px 9px;border-radius:3px;border:1px solid rgba(255,255,255,.18);}
+.epbyline{font-size:12px;color:rgba(255,255,255,.5);}
+.dih-pl{background:#fff;border-top:1px solid #ddd7cd;border-bottom:1px solid #ddd7cd;padding:22px 18px;display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center;justify-content:center;}
+.dih-pl-label{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#6b6054;font-weight:600;}
+.dih-pl-btns{display:flex;flex-wrap:wrap;gap:10px 12px;justify-content:center;}
+.dih-pl a{color:#1a1612;font-size:14px;font-weight:600;padding:9px 18px;border:1px solid #1a1612;border-radius:999px;}
+.dih-pl a:hover{background:#00bfb2;border-color:#00bfb2;color:#fff;}
+.body{max-width:1100px;margin:0 auto;padding:52px 48px 80px;display:grid;grid-template-columns:1fr 280px;gap:48px;align-items:start;}
+.sh{font-family:'Playfair Display',serif;font-size:22px;color:var(--text);margin:34px 0 18px;}.sh em{font-style:italic;color:var(--forest);}
+.sh:first-child{margin-top:0;}
+.answer{background:var(--forest-lt);border-left:3px solid var(--lime);border-radius:0 8px 8px 0;padding:20px 22px;font-size:15px;line-height:1.75;color:var(--text);margin-bottom:30px;}
+.vwrap{position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:var(--forest-dk);margin-bottom:22px;}
+.vwrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
+.spot{border-radius:12px;overflow:hidden;margin-bottom:8px;}
+.chapters{list-style:none;display:grid;gap:2px;}
+.chapters li a{display:flex;gap:12px;padding:8px 10px;border-radius:6px;font-size:13.5px;color:var(--text);line-height:1.5;}
+.chapters li a:hover{background:var(--forest-lt);}
+.chapters .t{font-family:'DM Mono',monospace;font-size:11.5px;color:var(--forest);min-width:48px;font-weight:700;}
+.klist{list-style:none;display:grid;gap:10px;}
+.klist li{position:relative;padding-left:22px;font-size:14px;line-height:1.7;color:var(--text);}
+.klist li::before{content:'';position:absolute;left:0;top:9px;width:8px;height:8px;border-radius:2px;background:var(--lime);}
+.qa{background:var(--white);border:1.5px solid var(--border);border-radius:10px;padding:20px 22px;margin-bottom:12px;}
+.qa h3{font-family:'Playfair Display',serif;font-size:17px;color:var(--text);margin-bottom:8px;line-height:1.35;}
+.qa p{font-size:14px;color:var(--muted);line-height:1.72;}
+.myth{background:var(--white);border:1.5px solid var(--border);border-left:3px solid var(--lime);border-radius:0 10px 10px 0;padding:16px 20px;margin-bottom:10px;}
+.myth-q{font-size:13px;font-weight:700;color:var(--forest);margin-bottom:5px;}
+.myth-a{font-size:14px;color:var(--muted);line-height:1.7;}
+.prose p{font-size:14.5px;line-height:1.8;color:var(--text);margin-bottom:16px;}
+.prose h3{font-family:'Playfair Display',serif;font-size:18px;color:var(--text);margin:26px 0 10px;line-height:1.35;}
+.tr{background:var(--white);border:1.5px solid var(--border);border-radius:10px;padding:24px;max-height:620px;overflow-y:auto;}
+.tr p{font-size:13.5px;line-height:1.78;color:var(--muted);margin-bottom:14px;}
+.tr .ts{font-family:'DM Mono',monospace;font-size:11px;color:var(--forest);font-weight:700;margin-right:6px;}
+.crisis{background:var(--forest-lt);border:1.5px solid var(--forest-bd);border-radius:10px;padding:20px 22px;margin-top:26px;}
+.crisis p{font-size:13.5px;line-height:1.7;color:var(--text);margin-bottom:8px;}
+.disc{font-size:12px;color:var(--dim);line-height:1.7;margin-top:26px;font-style:italic;}
+.sb-card{background:var(--white);border:1.5px solid var(--border);border-radius:12px;padding:24px;margin-bottom:20px;}
+.sb-eyebrow{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);margin-bottom:8px;}
+.sb-h{font-family:'Playfair Display',serif;font-size:17px;color:var(--text);margin-bottom:8px;line-height:1.3;}
+.sb-p{font-size:12px;color:var(--muted);line-height:1.65;margin-bottom:14px;}
+.sb-btn{display:block;width:100%;padding:12px;background:var(--forest);color:#fff;border-radius:4px;text-align:center;font-size:12px;font-weight:700;}
+.email-in{width:100%;padding:10px 13px;border:1.5px solid var(--border);border-radius:4px;font-size:13px;background:var(--bg);margin-bottom:8px;display:block;}
+.prov-dark{background:var(--forest-dk);border:1.5px solid var(--forest);border-radius:12px;padding:24px;margin-bottom:20px;}
+.prov-tag{font-family:'DM Mono',monospace;font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:var(--lime);margin-bottom:10px;}
+.prov-h{font-family:'Playfair Display',serif;font-size:18px;color:#fff;margin-bottom:8px;}
+.prov-p{font-size:12px;color:rgba(255,255,255,.45);line-height:1.65;margin-bottom:16px;}
+.prov-btn{display:block;width:100%;padding:12px;background:var(--lime);color:var(--forest-dk);border-radius:4px;text-align:center;font-size:11.5px;font-weight:800;}
+.dir-card{background:var(--forest-lt);border:1.5px solid var(--forest-bd);border-radius:12px;padding:22px;margin-bottom:20px;}
+.dir-h{font-family:'Playfair Display',serif;font-size:17px;color:var(--forest);margin-bottom:6px;}
+.dir-p{font-size:12px;color:var(--muted);line-height:1.6;margin-bottom:14px;}
+.dir-btn{display:block;width:100%;padding:11px;background:var(--forest);color:#fff;border-radius:4px;text-align:center;font-size:11.5px;font-weight:700;}
+@media(max-width:860px){.body{grid-template-columns:1fr!important;padding:32px 20px 56px!important;}.ephero{padding:36px 20px!important;}.tr{max-height:none;}}
+html,body{overflow-x:hidden;}
+.bcrumb{font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:20px;}
+.bcrumb a{color:var(--forest);font-weight:700;}
+.bcrumb span{color:var(--dim);margin:0 6px;}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "PodcastEpisode",
+ "@id": "https://dialedin.health/podcast/episode-53-pelvic-floor-after-baby#episode",
+ "url": "https://dialedin.health/podcast/episode-53-pelvic-floor-after-baby",
+ "name": "Pelvic Floor Therapy After Baby: What's Normal and What's Not",
+ "episodeNumber": 53,
+ "description": "Leaking after baby is common, not normal. Pelvic floor PT Dr. Marysa Warnhoff explains what helps before, during and after birth.",
+ "datePublished": "2026-12-30",
+ "duration": "PT48M10S",
+ "inLanguage": "en-US",
+ "image": "https://img.youtube.com/vi/QgNOt1bVCCQ/maxresdefault.jpg",
+ "thumbnailUrl": "https://img.youtube.com/vi/QgNOt1bVCCQ/maxresdefault.jpg",
+ "associatedMedia": {
+  "@type": "AudioObject",
+  "contentUrl": "https://traffic.libsyn.com/secure/51d69b27-5ec5-4ebb-8595-fd5f6bbeae36/UpRise_Pelvic_Health_Main_Audio.mp3?dest-id=5338270",
+  "encodingFormat": "audio/mpeg",
+  "duration": "PT48M10S"
+ },
+ "audio": {
+  "@type": "AudioObject",
+  "contentUrl": "https://traffic.libsyn.com/secure/51d69b27-5ec5-4ebb-8595-fd5f6bbeae36/UpRise_Pelvic_Health_Main_Audio.mp3?dest-id=5338270",
+  "encodingFormat": "audio/mpeg",
+  "duration": "PT48M10S"
+ },
+ "author": {
+  "@id": "https://dialedin.health/#melissa-goodwin"
+ },
+ "actor": [
+  {
+   "@id": "https://www.uprisepelvichealth.com/#marysa-warnhoff"
+  }
+ ],
+ "partOfSeries": {
+  "@type": "PodcastSeries",
+  "name": "Dialed In Health",
+  "url": "https://dialedin.health/podcast",
+  "author": {
+   "@id": "https://dialedin.health/#melissa-goodwin"
+  }
+ },
+ "about": [{"@type":"Thing","name":"Pelvic floor therapy"},{"@type":"Thing","name":"Postpartum recovery"},{"@type":"Thing","name":"Preparing for birth"}]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "VideoObject",
+ "@id": "https://dialedin.health/podcast/episode-53-pelvic-floor-after-baby#video",
+ "name": "Pelvic Floor Therapy After Baby: What's Normal and What's Not",
+ "description": "Leaking after baby is common, not normal. Pelvic floor PT Dr. Marysa Warnhoff explains what helps before, during and after birth.",
+ "thumbnailUrl": "https://img.youtube.com/vi/QgNOt1bVCCQ/maxresdefault.jpg",
+ "uploadDate": "2026-12-30",
+ "duration": "PT48M10S",
+ "contentUrl": "https://www.youtube.com/watch?v=QgNOt1bVCCQ",
+ "embedUrl": "https://www.youtube.com/embed/QgNOt1bVCCQ",
+ "publisher": {
+  "@type": "Organization",
+  "name": "Dialed In Health",
+  "url": "https://dialedin.health"
+ },
+ "hasPart": [
+ {
+  "@type": "Clip",
+  "name": "Leaking after baby is common, not normal",
+  "startOffset": 0,
+  "endOffset": 88,
+  "url": "https://www.youtube.com/watch?v=QgNOt1bVCCQ&t=0s"
+ },
+ {
+  "@type": "Clip",
+  "name": "Meet Dr. Marysa Warnhoff of Uprise Pelvic Health",
+  "startOffset": 88,
+  "endOffset": 244,
+  "url": "https://www.youtube.com/watch?v=QgNOt1bVCCQ&t=88s"
+ },
+ {
+  "@type": "Clip",
+  "name": "Can pelvic floor PT help prevent problems later?",
+  "startOffset": 244,
+  "endOffset": 368,
+  "url": "https://www.youtube.com/watch?v=QgNOt1bVCCQ&t=244s"
+ },
+ {
+  "@type": "Clip",
+  "name": "What is the pelvic floor and what does it do?",
+  "startOffset": 368,
+  "endOffset": 440,
+  "url": "https://www.youtube.com/watch?v=QgNOt1bVCCQ&t=368s"
+ },
+ {
+  "@type": "Clip",
+  "name": "Signs you are disconnected from your pelvic floor",
+  "startOffset": 440,
+  "endOffset": 505,
+  "url": "https://www.youtube.com/watch?v=QgNOt1bVCCQ&t=440s"
+ },
+ {
+  "@type": "Clip",
+  "name": "Should you see a pelvic floor PT before pregnancy?",
+  "startOffset": 505,
+  "endOffset": 566,
+  "url": "https://www.youtube.com/watch?v=QgNOt1bVCCQ&t=505s"
+ },
+ {
+  "@type": "Clip",
+  "name": "What happens at a first pelvic floor PT visit",
+  "startOffset": 566,
+  "endOffset": 657,
+  "url": "https://www.youtube.com/watch?v=QgNOt1bVCCQ&t=566s"
+ },
+ {
+  "@type": "Clip",
+  "name": "Kegels vs learning to relax your pelvic floor",
+  "startOffset": 657,
+  "endOffset": 728,
+  "url": "https://www.youtube.com/watch?v=QgNOt1bVCCQ&t=657s"
+ },
+ {
+  "@type": "Clip",
+  "name": "Pelvic floor therapy on a fertility journey",
+  "startOffset": 728,
+  "endOffset": 804,
+  "url": "https://www.youtube.com/watch?v=QgNOt1bVCCQ&t=728s"
+ },
+ {
+  "@type": "Clip",
+  "name": "Fascia, organs and visceral manipulation",
+  "startOffset": 804,
+  "endOffset": 896,
+  "url": "https://www.youtube.com/watch?v=QgNOt1bVCCQ&t=804s"
+ },
+ {
+  "@type": "Clip",
+  "name": "Prenatal yoga and a free postpartum support group",
+  "startOffset": 896,
+  "endOffset": 1071,
+  "url": "https://www.youtube.com/watch?v=QgNOt1bVCCQ&t=896s"
+ },
+ {
+  "@type": "Clip",
+  "name": "What clients notice after pelvic floor work",
+  "startOffset": 1071,
+  "endOffset": 1106,
+  "url": "https://www.youtube.com/watch?v=QgNOt1bVCCQ&t=1071s"
+ },
+ {
+  "@type": "Clip",
+  "name": "When to see a pelvic floor PT in pregnancy",
+  "startOffset": 1106,
+  "endOffset": 1141,
+  "url": "https://www.youtube.com/watch?v=QgNOt1bVCCQ&t=1106s"
+ },
+ {
+  "@type": "Clip",
+  "name": "Why see a pelvic floor PT two weeks after birth",
+  "startOffset": 1141,
+  "endOffset": 1302,
+  "url": "https://www.youtube.com/watch?v=QgNOt1bVCCQ&t=1141s"
+ },
+ {
+  "@type": "Clip",
+  "name": "What is diastasis recti and does it heal?",
+  "startOffset": 1302,
+  "endOffset": 1424,
+  "url": "https://www.youtube.com/watch?v=QgNOt1bVCCQ&t=1302s"
+ },
+ {
+  "@type": "Clip",
+  "name": "Can you fix diastasis recti years later?",
+  "startOffset": 1424,
+  "endOffset": 1460,
+  "url": "https://www.youtube.com/watch?v=QgNOt1bVCCQ&t=1424s"
+ },
+ {
+  "@type": "Clip",
+  "name": "Birth Lab: how baby moves through the pelvis",
+  "startOffset": 1460,
+  "endOffset": 1631,
+  "url": "https://www.youtube.com/watch?v=QgNOt1bVCCQ&t=1460s"
+ },
+ {
+  "@type": "Clip",
+  "name": "How to push with an epidural",
+  "startOffset": 1631,
+  "endOffset": 1746,
+  "url": "https://www.youtube.com/watch?v=QgNOt1bVCCQ&t=1631s"
+ },
+ {
+  "@type": "Clip",
+  "name": "What is normal in the first six weeks after birth",
+  "startOffset": 1746,
+  "endOffset": 1840,
+  "url": "https://www.youtube.com/watch?v=QgNOt1bVCCQ&t=1746s"
+ },
+ {
+  "@type": "Clip",
+  "name": "Do you need pelvic floor PT after a C-section?",
+  "startOffset": 1840,
+  "endOffset": 1933,
+  "url": "https://www.youtube.com/watch?v=QgNOt1bVCCQ&t=1840s"
+ },
+ {
+  "@type": "Clip",
+  "name": "What new moms struggle with most",
+  "startOffset": 1933,
+  "endOffset": 2049,
+  "url": "https://www.youtube.com/watch?v=QgNOt1bVCCQ&t=1933s"
+ },
+ {
+  "@type": "Clip",
+  "name": "When can you run or lift after baby?",
+  "startOffset": 2049,
+  "endOffset": 2121,
+  "url": "https://www.youtube.com/watch?v=QgNOt1bVCCQ&t=2049s"
+ },
+ {
+  "@type": "Clip",
+  "name": "Sit-ups in pregnancy: what has changed",
+  "startOffset": 2121,
+  "endOffset": 2170,
+  "url": "https://www.youtube.com/watch?v=QgNOt1bVCCQ&t=2121s"
+ },
+ {
+  "@type": "Clip",
+  "name": "Sex after baby: cleared at six weeks vs ready",
+  "startOffset": 2170,
+  "endOffset": 2310,
+  "url": "https://www.youtube.com/watch?v=QgNOt1bVCCQ&t=2170s"
+ },
+ {
+  "@type": "Clip",
+  "name": "Tilted uterus: does it matter?",
+  "startOffset": 2310,
+  "endOffset": 2401,
+  "url": "https://www.youtube.com/watch?v=QgNOt1bVCCQ&t=2310s"
+ },
+ {
+  "@type": "Clip",
+  "name": "Pelvic floor changes in perimenopause and menopause",
+  "startOffset": 2401,
+  "endOffset": 2495,
+  "url": "https://www.youtube.com/watch?v=QgNOt1bVCCQ&t=2401s"
+ },
+ {
+  "@type": "Clip",
+  "name": "Lubricants and devices: what to look for",
+  "startOffset": 2495,
+  "endOffset": 2623,
+  "url": "https://www.youtube.com/watch?v=QgNOt1bVCCQ&t=2495s"
+ },
+ {
+  "@type": "Clip",
+  "name": "The biggest mistake: ignoring it",
+  "startOffset": 2623,
+  "endOffset": 2642,
+  "url": "https://www.youtube.com/watch?v=QgNOt1bVCCQ&t=2623s"
+ },
+ {
+  "@type": "Clip",
+  "name": "Pelvic floor therapy for men",
+  "startOffset": 2642,
+  "endOffset": 2745,
+  "url": "https://www.youtube.com/watch?v=QgNOt1bVCCQ&t=2642s"
+ },
+ {
+  "@type": "Clip",
+  "name": "Pelvic floor PT for teen athletes",
+  "startOffset": 2745,
+  "endOffset": 2801,
+  "url": "https://www.youtube.com/watch?v=QgNOt1bVCCQ&t=2745s"
+ },
+ {
+  "@type": "Clip",
+  "name": "Common, but you don't have to live with it",
+  "startOffset": 2801,
+  "endOffset": 2849,
+  "url": "https://www.youtube.com/watch?v=QgNOt1bVCCQ&t=2801s"
+ },
+ {
+  "@type": "Clip",
+  "name": "How to find Uprise Pelvic Health",
+  "startOffset": 2849,
+  "endOffset": 2890,
+  "url": "https://www.youtube.com/watch?v=QgNOt1bVCCQ&t=2849s"
+ }
+]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "@id": "https://dialedin.health/podcast/episode-53-pelvic-floor-after-baby#faq",
+ "mainEntity": [
+ {
+  "@type": "Question",
+  "name": "Is it normal to leak urine after having a baby?",
+  "acceptedAnswer": {
+   "@type": "Answer",
+   "text": "Leaking after a baby is common, but it is not normal. Dr. Marysa Warnhoff, a pelvic floor physical therapist in Sioux Falls, says some leaking in the first two weeks is expected. If leaking with a cough, sneeze or walk keeps going after that, pelvic floor therapy can help."
+  }
+ },
+ {
+  "@type": "Question",
+  "name": "When should I see a pelvic floor physical therapist during pregnancy?",
+  "acceptedAnswer": {
+   "@type": "Answer",
+   "text": "In a pregnancy that is going well, Dr. Marysa Warnhoff likes to see someone around 20 weeks. Visits then follow the OB schedule: monthly, then every other week near the due date. The third trimester focuses on birth prep, positions and connecting breath to the pelvic floor."
+  }
+ },
+ {
+  "@type": "Question",
+  "name": "How soon after birth should I see a pelvic floor PT?",
+  "acceptedAnswer": {
+   "@type": "Answer",
+   "text": "Dr. Marysa Warnhoff likes to see new moms around two weeks after birth. There is no pelvic floor exam at that point. The visit covers headaches, shoulder and back pain, sitting, and bathroom questions, so a new mom has a trusted professional to go to."
+  }
+ },
+ {
+  "@type": "Question",
+  "name": "Do I need pelvic floor therapy after a C-section?",
+  "acceptedAnswer": {
+   "@type": "Answer",
+   "text": "Yes. A C-section is major abdominal surgery through several layers, including muscle, and rehab follows any surgery. The pelvic floor also carried nine months of pregnancy. Dr. Marysa Warnhoff says some women leak after a C-section, often from pressure management and coordination."
+  }
+ },
+ {
+  "@type": "Question",
+  "name": "Can diastasis recti be fixed years after having a baby?",
+  "acceptedAnswer": {
+   "@type": "Answer",
+   "text": "Dr. Marysa Warnhoff says it is never too late to rehab diastasis recti. It is easier in the early postpartum months, but later work still helps. It starts with breathing, connecting to the pelvic floor and activating the deep core in daily life and workouts."
+  }
+ },
+ {
+  "@type": "Question",
+  "name": "When can I start running after having a baby?",
+  "acceptedAnswer": {
+   "@type": "Answer",
+   "text": "Dr. Marysa Warnhoff generally suggests waiting about 12 weeks to run after having a baby. That time lets the glutes rebuild after pregnancy and gives healing tissues a break from impact. Lifting can come back sooner, with lighter weights and a gradual build."
+  }
+ },
+ {
+  "@type": "Question",
+  "name": "Why does sex hurt after giving birth?",
+  "acceptedAnswer": {
+   "@type": "Answer",
+   "text": "Dr. Marysa Warnhoff says pelvic floor muscles are often tense after birth, not loose. That tension can cause pain, and pain sets off a cycle of fear and more tension. Lower hormones while nursing can also make tissue drier. Pelvic floor therapy helps break that cycle."
+  }
+ },
+ {
+  "@type": "Question",
+  "name": "Where can I find pelvic floor therapy in Sioux Falls?",
+  "acceptedAnswer": {
+   "@type": "Answer",
+   "text": "Uprise Pelvic Health, owned by Dr. Marysa Warnhoff, PT, DPT, PCES, offers pelvic floor therapy at 117 W 39th St in Sioux Falls, South Dakota. Services include one on one pelvic floor therapy, fertility support, prenatal yoga, massage, a Birth Lab workshop and a free postpartum group."
+  }
+ }
+]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "MedicalWebPage",
+ "@id": "https://dialedin.health/podcast/episode-53-pelvic-floor-after-baby#medical",
+ "url": "https://dialedin.health/podcast/episode-53-pelvic-floor-after-baby",
+ "name": "Pelvic Floor Therapy After Baby: What's Normal and What's Not",
+ "description": "Leaking after baby is common, not normal. Pelvic floor PT Dr. Marysa Warnhoff explains what helps before, during and after birth.",
+ "lastReviewed": "2026-12-30",
+ "inLanguage": "en-US",
+ "specialty": {
+  "@type": "MedicalSpecialty",
+  "name": "Physical therapy"
+ },
+ "audience": {
+  "@type": "Audience",
+  "audienceType": "People who are pregnant, postpartum or planning a pregnancy"
+ },
+ "reviewedBy": {
+  "@id": "https://www.uprisepelvichealth.com/#marysa-warnhoff"
+ },
+ "isPartOf": {
+  "@id": "https://dialedin.health/podcast/episode-53-pelvic-floor-after-baby#episode"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Person",
+ "@id": "https://dialedin.health/#melissa-goodwin",
+ "name": "Melissa Goodwin",
+ "jobTitle": "Host, Dialed In Health",
+ "url": "https://dialedin.health",
+ "sameAs": [
+  "https://www.youtube.com/@dialedinhealth"
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Person",
+ "@id": "https://www.uprisepelvichealth.com/#marysa-warnhoff",
+ "name": "Dr. Marysa Warnhoff",
+ "jobTitle": "PT, DPT, PCES",
+ "url": "https://www.uprisepelvichealth.com",
+ "worksFor": {
+  "@type": "Organization",
+  "name": "Uprise Pelvic Health",
+  "url": "https://www.uprisepelvichealth.com",
+  "telephone": "+16052235909",
+  "email": "info@uprisepelvichealth.com",
+  "areaServed": ["Sioux Falls, SD"]
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "@id": "https://dialedin.health/podcast/episode-53-pelvic-floor-after-baby#breadcrumb",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Dialed In Health",
+   "item": "https://dialedin.health"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Podcast",
+   "item": "https://dialedin.health/podcast"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Episode 53: Pelvic Floor Therapy After Baby",
+   "item": "https://dialedin.health/podcast/episode-53-pelvic-floor-after-baby"
+  }
+ ]
+}
+</script>
+<script>
+(function(){
+  var T="Pelvic Floor Therapy After Baby: What's Normal and What's Not", D="Leaking after baby is common, not normal. Pelvic floor PT Dr. Marysa Warnhoff explains what helps before, during and after birth.", U="https://dialedin.health/podcast/episode-53-pelvic-floor-after-baby", I="https://img.youtube.com/vi/QgNOt1bVCCQ/maxresdefault.jpg";
+  try{ document.title = T; }catch(e){}
+  function meta(sel,attr,val,content){var m=document.querySelector(sel);if(!m){m=document.createElement('meta');m.setAttribute(attr,val);document.head.appendChild(m);}m.setAttribute('content',content);}
+  meta('meta[property="og:title"]','property','og:title',T);
+  meta('meta[property="og:description"]','property','og:description',D);
+  meta('meta[property="og:url"]','property','og:url',U);
+  meta('meta[property="og:image"]','property','og:image',I);
+  meta('meta[name="twitter:title"]','name','twitter:title',T);
+  meta('meta[name="twitter:description"]','name','twitter:description',D);
+  meta('meta[name="twitter:image"]','name','twitter:image',I);
+})();
+</script>
+<section class="ephero"><div class="ephero-i">
+  <div class="htag">Dialed In Health &middot; Episode 53</div>
+  <h1 class="eph1">Pelvic Floor Therapy After Baby: <em>What's Normal and What's Not</em></h1>
+  <p class="epsub">A pelvic floor PT on getting ready for birth, how to push, what is common after baby, and when to get help. Full transcript.</p>
+  <div class="eptags"><span class="tag">Pelvic Floor</span><span class="tag">Pregnancy</span><span class="tag">Postpartum</span><span class="tag">Women's Health</span></div>
+  <div class="epbyline">December 30, 2026 &middot; 48 min &middot; Dr. Marysa Warnhoff &middot; PT, DPT, PCES, Uprise Pelvic Health</div>
+</div></section>
+<div class="body">
+<main>
+<div class="bcrumb"><a href="https://dialedin.health">Dialed In Health</a><span>/</span><a href="/podcast">Podcast</a><span>/</span>Episode 53</div>
+<div class="answer">Leaking after baby is common, but it is not normal, and pelvic floor therapy can help. <strong>Dr. Marysa Warnhoff</strong>, PT, DPT, PCES, owner of Uprise Pelvic Health in Sioux Falls, South Dakota, explains that the first two weeks after birth bring a lot of pressure and discomfort. If leaking, heaviness or pain keeps going after that, a pelvic floor physical therapist is the next call.</div>
+<div class="vwrap" id="video"><iframe src="https://www.youtube.com/embed/QgNOt1bVCCQ?enablejsapi=1" title="Pelvic Floor Therapy After Baby: What's Normal and What's Not" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+<div class="dih-pl"><span class="dih-pl-label">Listen &amp; subscribe</span><div class="dih-pl-btns"><a href="https://www.youtube.com/watch?v=QgNOt1bVCCQ" target="_blank" rel="noopener">YouTube</a><a href="https://open.spotify.com/episode/1pC3vzoGvRf9fQ0olHNby7" target="_blank" rel="noopener">Spotify</a><a href="https://podcasts.apple.com/us/podcast/dialed-in-health/id1885383990?i=1000810110161" target="_blank" rel="noopener">Apple Podcasts</a><a href="https://www.iheart.com/podcast/263-dialed-in-health-326899524" target="_blank" rel="noopener">iHeartRadio</a></div></div>
+<div class="spot"><iframe src="https://open.spotify.com/embed/episode/1pC3vzoGvRf9fQ0olHNby7?utm_source=generator" width="100%" height="152" frameborder="0" loading="lazy" title="Dialed In Health Episode 53 on Spotify" allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe></div>
+<div class="sh">Episode <em>Chapters</em></div>
+<ul class="chapters">
+<li><a href="#video" data-t="0"><span class="t">0:00</span> Leaking after baby is common, not normal</a></li>
+<li><a href="#video" data-t="88"><span class="t">1:28</span> Meet Dr. Marysa Warnhoff of Uprise Pelvic Health</a></li>
+<li><a href="#video" data-t="244"><span class="t">4:04</span> Can pelvic floor PT help prevent problems later?</a></li>
+<li><a href="#video" data-t="368"><span class="t">6:08</span> What is the pelvic floor and what does it do?</a></li>
+<li><a href="#video" data-t="440"><span class="t">7:20</span> Signs you are disconnected from your pelvic floor</a></li>
+<li><a href="#video" data-t="505"><span class="t">8:25</span> Should you see a pelvic floor PT before pregnancy?</a></li>
+<li><a href="#video" data-t="566"><span class="t">9:26</span> What happens at a first pelvic floor PT visit</a></li>
+<li><a href="#video" data-t="657"><span class="t">10:57</span> Kegels vs learning to relax your pelvic floor</a></li>
+<li><a href="#video" data-t="728"><span class="t">12:08</span> Pelvic floor therapy on a fertility journey</a></li>
+<li><a href="#video" data-t="804"><span class="t">13:24</span> Fascia, organs and visceral manipulation</a></li>
+<li><a href="#video" data-t="896"><span class="t">14:56</span> Prenatal yoga and a free postpartum support group</a></li>
+<li><a href="#video" data-t="1071"><span class="t">17:51</span> What clients notice after pelvic floor work</a></li>
+<li><a href="#video" data-t="1106"><span class="t">18:26</span> When to see a pelvic floor PT in pregnancy</a></li>
+<li><a href="#video" data-t="1141"><span class="t">19:01</span> Why see a pelvic floor PT two weeks after birth</a></li>
+<li><a href="#video" data-t="1302"><span class="t">21:42</span> What is diastasis recti and does it heal?</a></li>
+<li><a href="#video" data-t="1424"><span class="t">23:44</span> Can you fix diastasis recti years later?</a></li>
+<li><a href="#video" data-t="1460"><span class="t">24:20</span> Birth Lab: how baby moves through the pelvis</a></li>
+<li><a href="#video" data-t="1631"><span class="t">27:11</span> How to push with an epidural</a></li>
+<li><a href="#video" data-t="1746"><span class="t">29:06</span> What is normal in the first six weeks after birth</a></li>
+<li><a href="#video" data-t="1840"><span class="t">30:40</span> Do you need pelvic floor PT after a C-section?</a></li>
+<li><a href="#video" data-t="1933"><span class="t">32:13</span> What new moms struggle with most</a></li>
+<li><a href="#video" data-t="2049"><span class="t">34:09</span> When can you run or lift after baby?</a></li>
+<li><a href="#video" data-t="2121"><span class="t">35:21</span> Sit-ups in pregnancy: what has changed</a></li>
+<li><a href="#video" data-t="2170"><span class="t">36:10</span> Sex after baby: cleared at six weeks vs ready</a></li>
+<li><a href="#video" data-t="2310"><span class="t">38:30</span> Tilted uterus: does it matter?</a></li>
+<li><a href="#video" data-t="2401"><span class="t">40:01</span> Pelvic floor changes in perimenopause and menopause</a></li>
+<li><a href="#video" data-t="2495"><span class="t">41:35</span> Lubricants and devices: what to look for</a></li>
+<li><a href="#video" data-t="2623"><span class="t">43:43</span> The biggest mistake: ignoring it</a></li>
+<li><a href="#video" data-t="2642"><span class="t">44:02</span> Pelvic floor therapy for men</a></li>
+<li><a href="#video" data-t="2745"><span class="t">45:45</span> Pelvic floor PT for teen athletes</a></li>
+<li><a href="#video" data-t="2801"><span class="t">46:41</span> Common, but you don't have to live with it</a></li>
+<li><a href="#video" data-t="2849"><span class="t">47:29</span> How to find Uprise Pelvic Health</a></li>
+</ul>
+<div class="sh">Key <em>Takeaways</em></div>
+<ul class="klist">
+<li>Leaking after baby is common, but you don't have to live with it.</li>
+<li>The pelvic floor should both contract and relax, and it moves with your breath.</li>
+<li>A first visit at Uprise runs a little over an hour, with conversation first.</li>
+<li>See a pelvic floor PT around 20 weeks of pregnancy and around two weeks after birth.</li>
+<li>Practice pushing before your due date. With an epidural you can still change positions.</li>
+<li>A C-section does not spare the pelvic floor.</li>
+<li>Generally wait about 12 weeks to run after baby.</li>
+<li>Cleared at six weeks means healed enough, not ready for everything.</li>
+<li>It is never too late to rehab diastasis recti or pelvic floor symptoms.</li>
+<li>Men and teen athletes benefit from pelvic floor therapy too.</li>
+</ul>
+<div class="answer"><strong>Free Pelvic Floor Guide.</strong> One page from this episode. <a href="https://dialedinhealth.kit.com/8796ab1741" target="_blank" rel="noopener" style="text-decoration:underline">Get the guide</a></div>
+<div class="sh">Questions <em>Answered</em></div>
+<div class="qa"><h3>Is it normal to leak urine after having a baby?</h3><p>Leaking after a baby is common, but it is not normal. Dr. Marysa Warnhoff, a pelvic floor physical therapist in Sioux Falls, says some leaking in the first two weeks is expected. If leaking with a cough, sneeze or walk keeps going after that, pelvic floor therapy can help.</p></div>
+<div class="qa"><h3>When should I see a pelvic floor physical therapist during pregnancy?</h3><p>In a pregnancy that is going well, Dr. Marysa Warnhoff likes to see someone around 20 weeks. Visits then follow the OB schedule: monthly, then every other week near the due date. The third trimester focuses on birth prep, positions and connecting breath to the pelvic floor.</p></div>
+<div class="qa"><h3>How soon after birth should I see a pelvic floor PT?</h3><p>Dr. Marysa Warnhoff likes to see new moms around two weeks after birth. There is no pelvic floor exam at that point. The visit covers headaches, shoulder and back pain, sitting, and bathroom questions, so a new mom has a trusted professional to go to.</p></div>
+<div class="qa"><h3>Do I need pelvic floor therapy after a C-section?</h3><p>Yes. A C-section is major abdominal surgery through several layers, including muscle, and rehab follows any surgery. The pelvic floor also carried nine months of pregnancy. Dr. Marysa Warnhoff says some women leak after a C-section, often from pressure management and coordination.</p></div>
+<div class="qa"><h3>Can diastasis recti be fixed years after having a baby?</h3><p>Dr. Marysa Warnhoff says it is never too late to rehab diastasis recti. It is easier in the early postpartum months, but later work still helps. It starts with breathing, connecting to the pelvic floor and activating the deep core in daily life and workouts.</p></div>
+<div class="qa"><h3>When can I start running after having a baby?</h3><p>Dr. Marysa Warnhoff generally suggests waiting about 12 weeks to run after having a baby. That time lets the glutes rebuild after pregnancy and gives healing tissues a break from impact. Lifting can come back sooner, with lighter weights and a gradual build.</p></div>
+<div class="qa"><h3>Why does sex hurt after giving birth?</h3><p>Dr. Marysa Warnhoff says pelvic floor muscles are often tense after birth, not loose. That tension can cause pain, and pain sets off a cycle of fear and more tension. Lower hormones while nursing can also make tissue drier. Pelvic floor therapy helps break that cycle.</p></div>
+<div class="qa"><h3>Where can I find pelvic floor therapy in Sioux Falls?</h3><p>Uprise Pelvic Health, owned by Dr. Marysa Warnhoff, PT, DPT, PCES, offers pelvic floor therapy at 117 W 39th St in Sioux Falls, South Dakota. Services include one on one pelvic floor therapy, fertility support, prenatal yoga, massage, a Birth Lab workshop and a free postpartum group.</p></div>
+<div class="sh">Myth <em>Busters</em></div>
+<div class="myth"><div class="myth-q">Myth: Pelvic floor therapy is just squeezing.</div><div class="myth-a">Marysa says many people never learned to relax the pelvic floor. It needs to work when it needs to work, and turn off when it needs to turn off.</div></div>
+<div class="myth"><div class="myth-q">Myth: A C-section spares your pelvic floor.</div><div class="myth-a">The pelvic floor still carried nine months of pregnancy, and the surgery cuts through muscle. Marysa says rehab matters almost as much, or more, after a C-section.</div></div>
+<div class="myth"><div class="myth-q">Myth: Cleared at six weeks means back to everything.</div><div class="myth-a">That clearance means the tissue is past the acute phase of healing. Marysa says it is not a green light to do whatever you want.</div></div>
+<div class="myth"><div class="myth-q">Myth: An epidural means you have to stay on your back.</div><div class="myth-a">You can switch positions with an epidural. Marysa says you have to ask, and your birth team helps you do it.</div></div>
+<div class="myth"><div class="myth-q">Myth: It has been years, so it is too late.</div><div class="myth-a">Early postpartum is the easier window, but Marysa says it is never too late to rehab.</div></div>
+<div class="sh">About <em>This Episode</em></div>
+<div class="prose">
+<p>Dr. Marysa Warnhoff, PT, DPT, PCES, opened Uprise Pelvic Health in Sioux Falls five years ago. She started in orthopedic physical therapy, then trained in pelvic health at a Boston hospital. Uprise offers one on one pelvic floor therapy, fertility support, prenatal yoga, massage therapy, a Birth Lab workshop and a free postpartum support group. She also treats men and teen athletes.</p>
+<h3>What does the pelvic floor do?</h3>
+<p>The pelvic floor is a group of muscles at the base of the pelvis. It runs from the pubic bone to the tailbone and side to side between the sit bones. Marysa explains that it supports your organs, holds pee and poop in and lets them out, and works with your abdominal and hip muscles as part of your core.</p>
+<p>It also moves with your breath. When you inhale there should be a subtle opening. When you exhale, a gentle contraction. Tension in the neck, shoulders and jaw can be a sign you are breathing high and not connecting to that space.</p>
+<h3>What happens at a first pelvic floor PT visit?</h3>
+<p>At Uprise, a first visit runs a little over an hour. The first 20 minutes or so are conversation: your goals, your history, your stress, your work and your family. Then comes a physical exam of posture, strength, breathing and tissue.</p>
+<p>With your consent, Marysa does an internal exam. It is different from an OB exam. There are no stirrups. She checks whether the muscles can squeeze, and whether they can relax. Many women, she says, do not know how to relax their pelvic floor.</p>
+<h3>When should you see a pelvic floor PT in pregnancy and after birth?</h3>
+<p>Marysa believes anyone thinking about having a baby benefits from a visit. In a pregnancy that is going well, she likes to see someone around 20 weeks, then monthly, then every other week close to the due date. The third trimester shifts to birth prep.</p>
+<p>After birth she likes to see people around two weeks. No pelvic floor exam yet. The visit covers headaches, shoulder and back pain, sitting, and bathroom questions, with a professional you already know.</p>
+<h3>How do you prepare to push?</h3>
+<p>Marysa hears it often: the first time a woman was told to push was in the delivery room. In pelvic floor therapy she practices birthing positions and connecting breath to the pelvic floor ahead of time.</p>
+<p>Uprise also runs Birth Lab, a two and a half hour workshop on how baby moves through the pelvis, positions and movement, epidurals, support people and the early postpartum days. With an epidural, she notes, you can still switch positions. You just have to ask.</p>
+<h3>What is normal in the first six weeks?</h3>
+<p>In the first two weeks, Marysa says almost anything can be considered normal: pressure, bleeding, discomfort, pain and even some leaking. After two weeks, symptoms that persist or get worse are a reason to reach out. Bleeding that tapered off and then started again is a red flag to talk to your provider.</p>
+<p>The pelvic floor signs she sees most are leaking with a cough, sneeze or walk, heaviness that can point to prolapse, and pain from a tear, a C-section or long hours feeding a baby.</p>
+<h3>Do you need pelvic floor therapy after a C-section?</h3>
+<p>Yes, Marysa says, almost as much or more. A C-section is major abdominal surgery through seven layers, including muscle, and you would get rehab after any surgery. The pelvic floor also carried nine months of pregnancy. Some women are surprised to leak after a C-section. It usually comes down to pressure management and the pelvic floor's ability to turn on and off.</p>
+<h3>What is diastasis recti, and is it too late to fix?</h3>
+<p>Diastasis recti is a stretch of the connective tissue between the abdominal muscles as baby grows. Marysa says it happens in every pregnancy. Healing depends partly on genetics and partly on daily movement. She teaches new moms to get out of bed, lift the car seat and pick up the baby without holding their breath and bearing down.</p>
+<p>And years later? It is never too late to rehab. The work starts with breath, the pelvic floor and the deep core.</p>
+<h3>When can you run, lift and have sex again?</h3>
+<p>Marysa generally suggests waiting about 12 weeks to run, while the glutes and healing tissues rebuild. Lifting comes back sooner with lighter weights and a gradual build.</p>
+<p>Most women are cleared for sex at six weeks. That clearance means the tissue is past acute healing. It is not a green light for everything. Muscles are often tense after birth, and pain can set off a cycle of fear and more tension. Pelvic floor therapy helps break that cycle.</p>
+<h3>What changes in perimenopause and menopause?</h3>
+<p>Marysa says it often goes back to postpartum. Things that were never addressed get louder with the hormone shifts of perimenopause and menopause: prolapse symptoms, more leaking, painful sex and bowel changes. The work is the same as postpartum: reconnect with the pelvis, the breath and the core, and learn the basics. Pee every two to four hours. Poop daily without straining. Stay hydrated.</p>
+<p>Her advice on devices: get an assessment first, so you know whether your pelvic floor tends to be too tense or underactive.</p>
+<h3>Is pelvic floor therapy only for women?</h3>
+<p>No. Uprise treats men with back, tailbone and genital pain, urinary hesitancy and dribbling, and men recovering from prostate surgery. Marysa also sees teen athletes as young as 15 or 16, often with a tense pelvic floor that cannot absorb impact. As she puts it, the pelvic floor should work like a trampoline, not a brick wall.</p>
+<h3>Uprise Pelvic Health</h3>
+<p>Phone: <a href="tel:+16052235909">(605) 223-5909</a><br>Email: <a href="mailto:info@uprisepelvichealth.com">info@uprisepelvichealth.com</a><br>Directory listing: <a href="/directory/physical-therapy/uprise-pelvic-health">Uprise Pelvic Health on Dialed In Health</a></p>
+</div>
+<div class="sh">Full <em>Transcript</em></div>
+<div class="tr">
+<p><span class="ts">[0:00]</span> You might be laughing, sneezing, a little bit of leaking. Maybe you just got cleared after your six-week appointment after your baby was born, but something still feels off. Everyone says it's just part of being a mom. Well, it's not, and you're lucky because today I'm joined by Dr.</p>
+<p><span class="ts">[0:17]</span> Marysa Warnhoff, who is a doctor of physical therapy, and she specializes in pelvic health. If you're thinking about becoming a mom, but also women of all ages, so I'm super excited. Excited to have you here on the show today. You work, you're also a fertility specialist, yes, from what I hear.</p>
+<p><span class="ts">[0:35]</span> So five years ago, you opened Uprise Pelvic Health. You help women before, during, after babies. I'm really glad you're on the show because there's all kinds of questions. I've been peppering you with questions up up until we started filming. So there's a lot of information out there.</p>
+<p><span class="ts">[0:50]</span> Yeah, absolutely. So I'm so excited to have you on the show today. We're going to talk a little bit about how to get your body ready for birth. How to push, what happens after your baby, what's common and what's not normal. So let's get dialed in. Health and wellness is confusing.</p>
+<p><span class="ts">[1:06]</span> There's a new trend every week. Everyone's got an opinion, and it's hard to tell what's real versus what's good marketing. This is Dialed In Health, and I'm your host, Melissa Goodwin. Every episode, we sit down with real providers doing the work and ask them the questions you would ask if you were sitting in this chair.</p>
+<p><span class="ts">[1:22]</span> Let's get dialed in.</p>
+<p><span class="ts">[1:28]</span> Welcome, Marysa. Now your your business just turned five. Now I can't imagine, you know, when I I was sort of saying when we were talking here earlier, I'm a Gen Xer. Pelvic health PT was not language. Even that I, well, honestly, I never even really heard about it until I started doing this show.</p>
+<p><span class="ts">[1:46]</span> So I'm really excited to hear. What made you interested in this space? Tell us a little bit about your background and what drew you to pelvic health. Yeah, so my background is a physical therapist. So I actually started out in the orthopedic world. So I did a couple of years treating, you know, low back pain, neck pain, whatever comes through the door, I treated it.</p>
+<p><span class="ts">[2:06]</span> But I was really looking for like my thing, like what is gonna, what's my passion in all of this? And about that time when I was like going through that, like. Transformation, I should say. Yeah. We moved out to Boston, and a job opening at a hospital I wanted to work at had an opening for a pelvic floor therapist, and they said no experience necessary, we'll train you.</p>
+<p><span class="ts">[2:29]</span> And I said, interesting. I think I'll go for it. So I think that was definitely a nudge to just get into this space. And then once I took my first training course, that's when I was just blown away with what I didn't know. And how impactful that this work can be, and once I started treating patients with pelvic health concerns, they were getting better quickly.</p>
+<p><span class="ts">[2:49]</span> It was changing their lives. It was just really rewarding to be in this space. So you said that they they didn't ask for a specific training. What was driving the need? Like, was there was the hospital seeing a huge need for huge need help at the time? I mean, when I was at That hospital, it was because somebody was leaving.</p>
+<p><span class="ts">[3:07]</span> That's why they were hiring someone. But while I was at that space, there was me and one other pelvic floor therapist, and we had wait wait lists six months long. Wow! So it was a crazy demand. So who who are you seeing when you started?</p>
+<p><span class="ts">[3:23]</span> When I started, so again, this is a little bit different population, but I was seeing mostly older women, actually, who had leakage issues, pain issues. Also seeing women after babies, yeah, who are struggling recovering, so either with strength issues, pain, leakage, prolapse, that type of thing.</p>
+<p><span class="ts">[3:45]</span> Yeah, so really everything when I was at the hospital, like and weird things, you know, diagnoses that I don't see very often here anymore, but Lots of different. Yeah, lots of different things. What was what's interesting, you know, we I kind of joked that as a Gen Xer, we didn't have lots of conversations about this.</p>
+<p><span class="ts">[4:04]</span> It was sort of, I see a lot of women my age and friends that are maybe a little bit older that have either had the mesh or they've had some kind of stim device. There's implants and things. And so when I started talking to you and you said, well, there's things you can do before you have your baby or right after you have your baby, and I was like, What?</p>
+<p><span class="ts">[4:23]</span> What do we? What are we supposed to be doing? So, tell us a little bit about the specialization during that child during your childbearing years. Yes. So, I love talking about this time period because it's so transformational. Yeah. And there is a really huge potential to prevent things down the line.</p>
+<p><span class="ts">[4:42]</span> So, when we're looking at things like mesh surgery or prolapse surgery, if Strength deficits would have been addressed postpartum, maybe we can prevent all of these surgeries in the later years. So when we're talking about, let's say, during pregnancy, we see a lot of women who want to prepare to have a better delivery, which we love, but it's also about staying strong and active and mobile during your pregnancy.</p>
+<p><span class="ts">[5:08]</span> Learning how to effectively connect to your pelvic space. So a lot of people are just completely like dissociated from their pelvic area. So how do we connect with that space? So when you are pushing a baby out, you can actually feel what you're doing, and it's not the first time you hear, "Okay, now push." So a lot of times I'll hear women come back after they've had a baby, and they're like, "I didn't know what I was doing.</p>
+<p><span class="ts">[5:33]</span> That's the first time anybody had ever told me to push." So I want To prevent that, yeah. So we practice it when you come in for pelvic floor therapy. We practice different birthing positions. We practice how to connect your breath to what your pelvic floor is doing, and so you feel more empowered when you're in that birth suite and you know what you're doing.</p>
+<p><span class="ts">[5:51]</span> Yeah, I was the one you just talked about where they're like push, and you're like, what am I, what am I pushing? What am I doing? Yeah. So you talked about the connection between many women are disconnected, and we're gonna get we're gonna get back to that in a second, but before we dive into that. Tell us what is the pelvic floor?</p>
+<p><span class="ts">[6:08]</span> What is, what is it doing all day? Tell us a little bit of a just basic information. An overview. Yep. So the pelvic floor at its most basic level is a collection of muscles that lives at the base of your pelvis. It runs from the front of your pelvic bone to the back of your tailbone, and then side to side in between your sitz bones.</p>
+<p><span class="ts">[6:27]</span> And it provides support for your internal organs. It's also where your sphincters are, so where your urethra is, where your booty hole is. So it's letting keeping pee and poop in, and also allowing it to be eliminated. So that's a huge important piece of the pelvic floor.</p>
+<p><span class="ts">[6:43]</span> It's deeply connected to your breath. So your diaphragm, your respiratory diaphragm, and your pelvic floor or pelvic diaphragm move together. So when you're talking about what it's doing all day long. It should be moving with your breath very subtly, and that helps with digestion and things like that that are happening in your abdomen.</p>
+<p><span class="ts">[7:05]</span> It's also helping to provide stability to your core. So I include the pelvic floor as part of your core when we're talking about core strengthening. So it works synergistically with your abdominal muscles and with your hip muscles to help you.</p>
+<p><span class="ts">[7:20]</span> Stay together. Yeah. So if you feel like you said a lot of women feel like they're dissociated. What might be some indications that you are dissociated? What what might you not notice, or what might you notice? Yeah, I think a big thing that you can notice is tension in your upper traps, like in your shoulders and in your neck and jaw, because that means that you're likely breathing up here in your neck and you're not breathing down into your diaphragm.</p>
+<p><span class="ts">[7:48]</span> So I just encourage people to take a moment to sit and try to breathe down into their pelvic bones and see if they can do that, or see if they can even like feel any movement in their pelvic floor when they're breathing. So there should be that subtle shift of opening when you inhale, and then when you exhale, kind of a contraction.</p>
+<p><span class="ts">[8:08]</span> Now I'm thinking about how I'm breathing as you're saying this, but that's like the most obvious thing that you can be like, oh yeah, I have that. What's happening down below because they're so connected. Okay, so if someone says I feel like I might be disconnected, what might be a what might be a trigger to come and see you?</p>
+<p><span class="ts">[8:25]</span> So you'd mentioned the childbearing years. Should everybody see a pelvic health therapist if they're thinking about having a baby? I believe so. Yes, I think that it's so important to feel empowered when you're birthing. Not that we can control everything or know what's going to happen.</p>
+<p><span class="ts">[8:42]</span> The baby has an agenda of its own, but we can at least know the language around it and know what to expect when you walk into a hospital room. What does the bed look like? What's gonna, what's the general vibe gonna be like? So I think that's super important when you're pregnant.</p>
+<p><span class="ts">[8:58]</span> But even like going back to conception, how can we prepare our pelvic space to receive a baby? So a lot of the work that I do can be mechanical in nature, meaning we're looking at blood flow to the uterus and to the pelvic organs, myofascial release to the internal pelvic organs and to the pelvic floor to making sure that there's like really good blood flow to support implantation and things like that.</p>
+<p><span class="ts">[9:26]</span> Okay, so if you're thinking about having a baby, come in. What like what does your visit look like? If you're maybe your first visit, what might somebody expect? Yep. So the first visit with us is usually a little bit over an hour long. We'll spend the first, you know, 20 minutes or so chatting.</p>
+<p><span class="ts">[9:42]</span> So I want to know why you're here. What your goals are, your medical history, and what your life looks like. So I'm not just asking about your pelvic floor symptoms, like what's your when when do you leak and things like that, but I'm also asking, like, what does your stress level look like? What do you do for work?</p>
+<p><span class="ts">[9:58]</span> Are you a mom? What are your kids doing? Yeah. What's everything look like? Because I want to look at you as a whole person and take that into account when we're talking about, you know, what should you be doing at home? Do you have the capacity to do what I'm asking you to do? So we spent the first time, the first part of the visit talking, and then we'll do a physical exam.</p>
+<p><span class="ts">[10:19]</span> So initially, that looks a lot like checking your posture, looking at your strength, your core strength. How do you breathe? What do your tissues feel like? You know, are they really tense or are they kind of relaxed? Are they allowing for a good flow of energy or are they kind of bound up? And then after that, with your consent, we'd do an internal pelvic floor exam.</p>
+<p><span class="ts">[10:39]</span> So that's different than like an OB obstetric exam. We're going to be looking at the pelvic floor muscles. So there's no stirrups or anything like that. You'd just be like laying on a bed. Therapist glove finger assesses the pelvic floor muscle tone. So again, do those muscles feel tense or do they feel kind of relaxed?</p>
+<p><span class="ts">[10:57]</span> Are you able to squeeze and get a good squeeze all the way around? And then are you able to relax? So a lot of times we find that we don't know how to relax our pelvic floor. Okay. So we're assessing that coordination. Yeah, and you say relax because that's what's interesting is you always hear about like, you know, my generation was Kegels, right?</p>
+<p><span class="ts">[11:19]</span> You don't hear about like relaxing, right? So that's interesting to hear that. Yeah, it's just like any other group of muscles. You want it to be able to work when it needs to work and turn off when it needs to turn off. Particularly in your pelvic floor, that's a space where we register like safety.</p>
+<p><span class="ts">[11:36]</span> And so, a lot of women in our world today don't feel safe, right? We're running from thing to thing. We are stressed. We are anxious. Yeah. And our pelvic floor muscles feel that, and they will tense up and not let go because you, again, we're disconnected.</p>
+<p><span class="ts">[11:52]</span> We're not feeling that tension until you start leaking, until you can't poop, until you have pain with intercourse. Those are the symptoms that kind of make people come in, but it's been living under the surface for a while. So, as a fertility expert, so tell me about.</p>
+<p><span class="ts">[12:08]</span> I had never thought about your pelvic floor as part of a fertility journey. I just think the shots and the stomach, right? Just all of the things that people, you know, just what a crazy journey that so many people go through. What do you do as a pelvic floor expert in fertility that helps them from a from a physical standpoint?</p>
+<p><span class="ts">[12:27]</span> Yes. So it again takes that holistic lens because again, if you're going that medical route with fertility, which I have been there, okay, it is very Scientific. It's a little cold. It doesn't allow for the processing of emotions around it.</p>
+<p><span class="ts">[12:44]</span> So this is a safe space for that for sure, but allowing your body to release some of that tension. So whether that's through myofascial release, something called visceral manipulation, which is addressing the organs and their restriction patterns. Or internal pelvic floor massage, getting that blood flow to return and that feeling of safety to return is really important.</p>
+<p><span class="ts">[13:07]</span> But also, your uterus could be kind of off center; it could be tipped back, which can limit again the blood flow and the like flow of sperm to find where they need to go. Okay, I never thought. Yeah, you you can manipulate organs.</p>
+<p><span class="ts">[13:24]</span> What? Yeah, it's crazy, right? Tell me about this. Yes. So there's something called fascia that lives in your body. It's all throughout all of your organs, all of your muscles, all of your bones, and it can hold certain patterns. So if that fascia, let's say, is around your uterus and it's tighter on one side, it can pull an organ off to that side.</p>
+<p><span class="ts">[13:44]</span> And so to restore normal mobility and motility of that organ, we need to get it. Back in place and make sure that it's free to move. If everything's like stuck off to one side, you can see how that would limit its function, the organ's function.</p>
+<p><span class="ts">[14:00]</span> Yeah. Right. And especially for fertility, when we're looking at the ovaries, the ovaries express hormone. Like hormones are released from your ovaries. So if those ovaries are really like bound up, they're not going to do that as well. Okay. I've never heard of this before.</p>
+<p><span class="ts">[14:16]</span> This is fascinating. So for in your journey, what did you did you have to do this as well for yourself? Well, no. Okay. So this is why I'm doing it. Okay. Yeah, so I. Had went through a fertility journey to conceive my first, and again, I was very involved in like the traditional Western medicine world, yeah.</p>
+<p><span class="ts">[14:36]</span> And so that's just how I approached everything, right? Yes, I took care of my pelvic floor when I was pregnant, but again, that was like another like canon event of having a baby and being like, whoa, I've been doing this work for at that point. Three years, I think, and I still had no idea about the recovery involved in having a baby.</p>
+<p><span class="ts">[14:56]</span> And like, it's a totally different perspective that I can bring into the clinic now to support people on their journeys. Yeah, how does yoga? So you incorporate a lot of things. So you you'd mentioned you've got some, you're here at the Selah Space Building.</p>
+<p><span class="ts">[15:12]</span> There's you've got a massage therapist. Yes, you've got yoga. You've got other things. Tell tell me about the support that you have. In place here too. So, particularly with yoga, we saw a need for prenatal yoga, and that again is coming from my journey. I did a lot of prenatal yoga with my first pregnancy, first and second pregnancies, and I just didn't see that in the Sioux Falls community, and it was so important for me again from that connection piece.</p>
+<p><span class="ts">[15:37]</span> Yeah, being able to connect with my baby, connect to the pelvic space and to the breath, and just move in different ways. I think it's so important, and that community aspect. So connecting with other moms who are along the same path as you at the same time is really cool.</p>
+<p><span class="ts">[15:53]</span> So we love to offer prenatal yoga. It's been a very popular offering for us. And then we also have, along with Sarah Vaca, we run a postpartum support group. So that meets twice a month and that's free and you can just come and bring your baby and We can chat.</p>
+<p><span class="ts">[16:10]</span> We bring in other professionals from the community who support moms and babies, so you can kind of form your village because that's a missing piece in our community as well. Yeah, absolutely. Yeah, and then massage therapy, it's not as prescriptive as physical therapy, right?</p>
+<p><span class="ts">[16:26]</span> Usually in physical therapy, we're working on something pretty specific, but. There's the need for just more supported relaxation. Again, getting those muscles and that fascia to release on a regular basis is really important. Our massage therapist specializes in something called Maya abdominal massage, which also addresses organs and making sure that they have good blood flow and good mobility.</p>
+<p><span class="ts">[16:51]</span> So yeah, there's lots of different avenues to come into this work. Yeah, that's interesting. I guess I thought of fascia as like And I make tallow, so I have these like you tear apart the fat. There's like this like membraney stuff that is fascia. So I didn't realize that when I see the the TikTok things about fascia, it's usually like a like they're doing some crazy massage things.</p>
+<p><span class="ts">[17:15]</span> Yeah. So I didn't think about that with your organs. Yes. Yeah. It's everywhere. So it's literally everywhere. So I mean, some people specialize in like cranial work because there's fascia like in your cranial bones or around your cranial bones, but it's, you know, in your jaw and your neck and your abdomen.</p>
+<p><span class="ts">[17:33]</span> I think the abdomen and the core in general are just ignored a lot. Sure. Like when was the last time you massaged your belly? Never. Right. Never. And so it's so important. Like all of your vital organs are there. Yeah. So I just think it's so Essential that we start to connect with this part of our body.</p>
+<p><span class="ts">[17:51]</span> So, what are the results that you see when somebody comes in that is maybe trying to conceive, and they do this work with you before they get pregnant? What what are some of the things that they say or that you hear from your clients? I think it's a lot of recognizing patterns in their bodies that they've been carrying for a long time.</p>
+<p><span class="ts">[18:09]</span> Right. So, you could be a runner. And you come in, and I'm like, "Whoa, this hip is really tight. Like, what's going on there?" And we start working on addressing the tension there. We start addressing strength deficits, and so you're just more balanced. That's something that I hear a lot. I feel more balanced, and I feel lighter.</p>
+<p><span class="ts">[18:26]</span> Okay. Especially with fertility work, I feel like they're more connected. It's just like a sense of ease in movement. If you are pregnant, at what and maybe you didn't come before getting pregnant, what stage or at what point should should someone say, I think it's time to see a pelvic health specialist?</p>
+<p><span class="ts">[18:44]</span> Yeah. So if we're talking about a pregnancy that is going well, you're feeling pretty well generally, we like to see you around 20 weeks, and then we typically follow like the OB schedule. So once a month until we get closer to your due date, and then we're seeing you every other week.</p>
+<p><span class="ts">[19:01]</span> Okay. Yeah. And so once we shift into that third trimester space, we're doing more of that birth prep that I mentioned before. And then after you have the baby, what what what do you do then? Yeah, so a couple different things. I actually like to see people pretty early on, around two weeks.</p>
+<p><span class="ts">[19:18]</span> Okay. Because there's a lot going on. We're not going to do a pelvic floor assessment at that point, but a lot of moms are struggling with headaches. Shoulder pain, back pain, it hurts to sit. How do I poop? Like all of this stuff that's going on, and no, there's no reputable source to go to.</p>
+<p><span class="ts">[19:38]</span> So it's nice to come back to somebody that you've established a relationship with. I think that's the other huge piece of seeing somebody in pregnancy is you have a professional to come back to. Yeah, it's not the deluge of information that comes from Instagram. It's somebody that you trust.</p>
+<p><span class="ts">[19:54]</span> Yeah, and you know, for many moms, at least, and hopefully it's different now, but it's like, oh, that's gonna hurt. See you in six weeks, right? And you're like, you have no idea what to do. You're like, I didn't even know what a sitz bath was, but I was like, okay, I guess I have to go buy this sitz bath, right?</p>
+<p><span class="ts">[20:11]</span> At you know the drugstore. Hopefully things are different now. It feels like I'm I came from the 1920s, but this was in the 2000s, the mid 2000s, and it was still like that. It's not a whole lot better if you don't prepare yourself. Yeah. So that's another piece that we do in pregnancy is preparing you for postpartum.</p>
+<p><span class="ts">[20:29]</span> Hey, this is the stuff you should have on hand. This is the stuff you should talk to your partner about so you know what to expect and they know what to expect. Right. So it's really It's better and it's not better, right? If you just kind of went along your way and went along the traditional path, it leaves a lot to be desired.</p>
+<p><span class="ts">[20:47]</span> And that's when we see women postpartum who have a lot of trauma and are really disappointed, yeah, because they didn't have that preparation piece, right? So. Well, and the thing is, is I joked about it. So, my mother, who you know, they were doing like Twilight babies back in the day, they put them out, or so they didn't have a lot of information either.</p>
+<p><span class="ts">[21:08]</span> So, even when you talk about a village, the village has lost a lot of that kind of tribal knowledge that maybe was hundreds of years ago. Women knew how to take care of some of these things. So we're all sort of flying blind, right? We're flying blind, and then, like I said, all of the information online is hard to sort through.</p>
+<p><span class="ts">[21:25]</span> Yeah, what's real? Out like it's crazy. Even just like from me having my first baby to my last baby, that's five years difference. Right. The amount of information that is on the internet has grown exponentially for worse and for better.</p>
+<p><span class="ts">[21:42]</span> Right. So one thing that I'd love to talk with you about because I I saw this on Instagram like a few years ago, and I was like, what is diastasis recti? She was doing exercises to help with this. Yes. And she had had a baby and was a fitness, you know, influencer. And I was like, "Well, what is this thing?</p>
+<p><span class="ts">[21:58]</span> I've never heard of it, but it sounds like a lot of women have it," according to, according to TikTok. Tell me what is it, and how is that something that you treat as well? Yes, it's something that we treat. Diastasis recti is just a word for the split in the abdominal wall that happens when baby is growing.</p>
+<p><span class="ts">[22:16]</span> Okay. So and split sounds aggressive. It does. It's a stretch, I should say, of the fascia that connects the the line of your abdomen, the muscles of your abdomen. So it happens in 100% of pregnancies, right? Because baby has to grow, your abdomen has to grow, and so that fascia stretches.</p>
+<p><span class="ts">[22:35]</span> When we're talking about fixing a diastasis recti or rehabbing a diastasis recti, it's how quickly are those muscle bellies coming back together? Okay, and it's never going to be the same because fascia does not heal in that way. Okay, but there's a lot of factors that go into healing diastasis recti.</p>
+<p><span class="ts">[22:53]</span> A lot of it has to do with genetics, like how stretchy is your connective tissue? Is it pretty firm or is it really lax? That's going to affect how completely you can heal from that. But then that influences through exercise and through daily activity.</p>
+<p><span class="ts">[23:09]</span> So. When you are postpartum, we have a really ripe time to influence how the tissues heal. Okay. So I like to teach you how to get in and out of bed, how to pick up the car seat, how to pick up your baby, so that you're kind of approximating those muscles.</p>
+<p><span class="ts">[23:25]</span> You're making those muscles come back together in a healthy way, rather than holding your breath and bearing down and maybe like opening that space up more. Okay, that makes sense. Yeah, it does. And then just targeted exercises to help with those deeper layers of the core, so that they're coming back on on online.</p>
+<p><span class="ts">[23:44]</span> Okay, yeah, no, that makes sense. Is there anything you can do for it after the fact, like years after? Years after, yes, it's never too late to rehab. It's obviously easier during that time when everything is reorganizing and rearranging, but it's never too late to come back to it.</p>
+<p><span class="ts">[24:01]</span> So a lot of times that look that looks like again connecting to your breath, connecting to your pelvic floor. Can you contract and relax? And then how are you able to activate the deeper layers of your core? Yeah. Can you do that with your daily activities? Can you do that properly when you're doing your workouts?</p>
+<p><span class="ts">[24:20]</span> That's kind of what we look at. Okay. So tell me about like during the actual birth process. You have something called the birth lab, right? That talks about how the baby moves through the pelvis. Walk us through what that what that process is like and what you guys do at the birth lab. Yeah, so the birth lab is a couple hour.</p>
+<p><span class="ts">[24:37]</span> We're still fine tuning it. We're finding we need a little bit of extra time. So it's like a two and a half hour interactive workshop where we're talking about the basics of birth. So we're talking about how the baby navigates through the bony pelvis during birth and how we can use different positions and different movements to help facilitate that to make it easier for baby to navigate through some of those like bony areas in your pelvis.</p>
+<p><span class="ts">[25:03]</span> We're also talking about what it looks like when you have an epidural. We're talking about support staff, what you can ask for from your support staff and from your support person. We're talking about early days postpartum and how to prepare for that.</p>
+<p><span class="ts">[25:19]</span> And we're also walking people through different exercises to help them access the movements they'll need for birth. Okay. So that looks a lot like hip rotation movements, making sure that they have that range of motion. So when the baby is, let's say, going through the mid pelvis, they can rotate their hips and it's not.</p>
+<p><span class="ts">[25:38]</span> restrictive. Okay, so you're preparing them like for that early when you start having contractions, and they say, "Okay, you're at a three, you're at a four." Like, what kinds of movements that you should like, and how to connect? How do you know where the baby is? You don't know.</p>
+<p><span class="ts">[25:53]</span> It's really intuitive. So that's another piece we like to emphasize. Like, we can give you this information, but again, baby has its own agenda. Birth does not unfold how we plan it to, but In those early phases, we're trying to get baby to descend into the top of the pelvis, so we know that legs opened wider helps facilitate descent into the pelvis.</p>
+<p><span class="ts">[26:15]</span> Okay. Then, when things are picking up a little bit, your body may intuitively start to sway, and when that happens, now you know, oh, baby's getting lower through that mid pelvis, and I need rotation for that to happen. And then when we're in that final phase, we go through that pushing instruction again.</p>
+<p><span class="ts">[26:34]</span> So, how can we be supported? How where do you feel the strongest connection to your pelvic floor and your breath? So we walk them through that in birth lab too. We have yeah, that's amazing. I just remember being in the room and they're like, "Here's a ball. Here's a bathtub. Do what you need to do," you know, and I'm like, "I don't know what I'm doing." Yes.</p>
+<p><span class="ts">[26:53]</span> Yep. And so just try all the stuff and like, I don't, I was. Your birth team is there to support you, and they will walk you through it. But it feels better when you know a little bit more. Yeah. Especially because you're kind of in an out of body experience, or hopefully you're really in your body, but there's a lot going on, right?</p>
+<p><span class="ts">[27:11]</span> There's a lot of newness to this, especially if it's your first baby. So if you just have like a few familiar pieces, that can help things go a little bit easier. For those that do have an epidural, what how how do you help with that process? Because not everybody is gifted with the ability to do it naturally.</p>
+<p><span class="ts">[27:31]</span> So if you do need an epidural or something happens, or you're like you're planning for one, how does how does your work intersect with that? Yeah, so I think again it comes back to that connection piece with your pelvis. So I had epidurals with my first two babies and I could still feel pressure in my pelvis, and I still knew how to direct my breath to effectively push through my pelvic floor.</p>
+<p><span class="ts">[27:56]</span> Okay. So I think that's a really big piece of that. And then letting you know that you can switch positions when you have an epidural. You just have to ask for it. Okay. So your nurses will facilitate that. They will get you into different positions, usually every like 30 minutes.</p>
+<p><span class="ts">[28:13]</span> But let's say you feel like you want to switch a position. Learning how to use your voice to speak up for that, yeah, is something that's important. You don't have to birth on your back when you have an epidural. You could be on your side. You could be in a supported position on all fours if your birth team allows for that.</p>
+<p><span class="ts">[28:29]</span> So there are options. I think a lot of people just don't. realize it or understand. Yeah. Do you think a lot of the hospital staff, if you birth in a if you birth in a hospital, knows about what you do and these different techniques? I think so. I think it's changing.</p>
+<p><span class="ts">[28:45]</span> A lot of them have had like spinning babies training, which is a body of work that uses movement to help baby navigate the pelvis. So a lot of a lot more nurses have that knowledge. And I think especially when you work with a midwife, the midwife team at the hospitals, they are a lot more open to that, shifting position and changing.</p>
+<p><span class="ts">[29:06]</span> You know, tell us a little bit about what's normal in that first six weeks. You go home, maybe they, if someone hasn't had the opportunity to see a pelvic floor specialist. What would be a reason that they might notice, or something that would be a signal for them to get some assistance?</p>
+<p><span class="ts">[29:22]</span> Yeah, I would say in the first two weeks, almost anything would be considered like normal after having a baby. Yeah, right? Because there's a lot of pressure, there's bleeding, there's discomfort. There's pain, or there can be, right?</p>
+<p><span class="ts">[29:37]</span> There can even be some leakage, and that would still be like I wouldn't be too concerned about that. But after that two-week mark, if those symptoms are persisting or getting worse, certainly if your bleeding has tapered off and then started again, those would be kind of red flags to talk to your provider.</p>
+<p><span class="ts">[29:54]</span> But as far as the pelvic floor goes, what we see a lot of is leakage. So usually associated with activity, like you cough or you sneeze or you go for a walk and you're leaking. Heaviness, so that could be pelvic organ prolapse, which is where the bladder, the rectum, or the uterus kind of shift out of position.</p>
+<p><span class="ts">[30:15]</span> They kind of shift lower, and it feels kind of like there's something in your vagina and it's uncomfortable. So that's what prolapse feels like. Those are the two big things, and then pain. So sometimes there's pain associated with perineal tears or a C-section, or you have back pain because you're in a prolonged position for a long time, either during birth or after when you're feeding your baby.</p>
+<p><span class="ts">[30:40]</span> Breastfeeding is can be strenuous. Yeah, right. Right. Like holding a baby all day long and like kind of being in a weird position trying to get them to latch can be uncomfortable. Yeah, so those are things that we see a lot. What about a C-section? Do you still need do you still need pelvic floor support if you have a C-section?</p>
+<p><span class="ts">[30:58]</span> Yeah, almost even as much or not more. Okay, a C-section is a major abdominal surgery, so you are cut through seven layers. You're cut through your muscles, and so they need rehab. You would get rehab after any surgery.</p>
+<p><span class="ts">[31:13]</span> When they cut through your muscles, yeah, you need it postpartum as well. And then also your pelvic floor isn't necessarily spared during a C-section. You went through nine months of a pregnancy where the baby is pushing down on those tissues. It's a lot for your pelvic floor to go through, even if you didn't birth that way.</p>
+<p><span class="ts">[31:32]</span> So oftentimes there's a lot of rehab that needs to happen. Some women are surprised to see that they're leaking after they have a C-section and they don't understand why. Right, and usually it has to do with some sort of combination of pressure management in your abdomen and your pelvic floor's ability to turn on when it needs to turn on and turn off.</p>
+<p><span class="ts">[31:52]</span> Well, and some, you you might be start to have a baby and then realize, oh, we have to do an emergency C-section, so you kind of get the worst of both worlds. Yeah, that's not ideal, you know, and usually that's also when we see. Some of those emotional, psychological aspects come in with trauma when it's unexpected, yeah, and you didn't receive the support that you needed.</p>
+<p><span class="ts">[32:13]</span> So we're dealing with a lot postpartum, and I think that pelvic PT is essential for every woman to recover, but especially those women who are dealing with so so much, yeah, after they have a baby. What do you hear? You said you've got a postpartum group for moms. What do you hear the most from them in terms of like struggles or I mean.</p>
+<p><span class="ts">[32:32]</span> I'm sure no one ever comes in here and says I'm not stressed out. I can't imagine anybody. Yeah, I think it's just finding their way as a mom, you know, and is this normal? Is this not normal? It has a lot to do with the baby, which is something I want to talk about because, of course, as a new mom, you're going to be so focused on your baby, but moms are left behind, and we need to bring them into healing so that they can better support their babies.</p>
+<p><span class="ts">[32:59]</span> And so it's getting women to see that. So important. What do you mean by that? Say what she means. Say more. Say more. Okay. So, if your baby, let's say, has a tongue tie, you are going to do everything to support your baby through that. You're going to go get therapy for them, chiropractic work.</p>
+<p><span class="ts">[33:14]</span> You're going to get the surgery, like the laser surgery, and you're going to get your lactation support. They get so much support around that, which they absolutely should. But also, mom is over here struggling. Not only with her body, her new like sensations in her body, but also the emotional toll of having to make all these appointments and like, what's going on?</p>
+<p><span class="ts">[33:36]</span> Is this normal? You know, what does my life even look like? So it's a big transition that you need a lot of support for. Yeah, that's and that's just one of examples. I'm sure there's so many. Yeah, that's just. Yeah, one. Yes, and it continues, you know. Exactly, it doesn't get easier.</p>
+<p><span class="ts">[33:52]</span> I think again, if you learn how to do that as a brand new mom, then it gets easier when your kids are older. Yeah. So we do see a lot of moms whose kids are like in their elementary school years because that's finally when they had time to, yeah, gave themselves a break or been like, this it hasn't gone away.</p>
+<p><span class="ts">[34:09]</span> This is still an issue. Maybe I should do something about it. Yeah. So. So tell me a little bit, like for for the athletes out there, when is it okay to start running or lifting or doing sit-ups after you have a baby, or yeah, while you're having a while you're pregnant?</p>
+<p><span class="ts">[34:27]</span> Tell us more about that. Yes, everybody is so different, so it's hard to give just one blanket statement. Yeah, but I generally would say after you have a baby, waiting 12 weeks to run. Which is really hard for my runners, but you're rebuilding that glute strength, which is huge.</p>
+<p><span class="ts">[34:45]</span> Your glutes kind of go offline during pregnancy because you're trying to support yourself and not like tip over forward. Sure. So your glutes just kind of shut off, and so we need to get them back on board, especially if you're going to be running. And then, of course, the impact of running. So, like that impact on those fragile tissues that just gave birth, we want to give them some time to heal.</p>
+<p><span class="ts">[35:05]</span> Yeah, what about lifting? Lifting, I incorporate sooner, but it's a gradual increase. Lighter weights, maybe. Yeah, lighter weights. We have like essential moves that we want to get down, but we're using lighter weights and gradually working your way back up.</p>
+<p><span class="ts">[35:21]</span> Sit-ups, we actually do a little bit of during pregnancy, again to help with that diastasis recti, those six-pack muscles. We found recently, actually, so this. Field is always evolving. We're always learning more. We used to say absolutely not, like never do sit-ups when you're pregnant.</p>
+<p><span class="ts">[35:36]</span> That would cause diastasis to be worse. We're finding that it actually makes it better. Okay. So we've started incorporating that into pregnant workouts and then also postpartum, making sure that you're able to like bring everything together and then do a sit-up is really important.</p>
+<p><span class="ts">[35:53]</span> Kind of an unopposed sit-up where you're just like launching yourself up isn't the best move. Right. So it's just instruction. Different kinds of ways to get the sit-up muscles to work, but not maybe doing the traditional sit-up. Exactly, like again, connection with your breath and with those deeper layers.</p>
+<p><span class="ts">[36:10]</span> So, talk to us a little bit, and I I didn't think about this again until we were chatting about sex and your pelvic floor. Yes, how are those, you know, first of all, like when is it okay after your baby? Like, when is it a good idea to to re-engage?</p>
+<p><span class="ts">[36:27]</span> And then maybe you can tell us just more generally how those two things are connected. Absolutely. So typically you're cleared by your birth provider at six weeks to have intercourse again. And that clearance is really just okay, your your organ is healed enough to not be in an acute phase of healing.</p>
+<p><span class="ts">[36:47]</span> You're not bleeding. Right. Like you're you're okay. Yeah. So that clearance isn't necessarily like go do whatever you want. Right. I think that's a piece that is missed often. But as far as sex goes, it's really when you feel ready and connected.</p>
+<p><span class="ts">[37:03]</span> You know, a lot of women are cleared at that six week mark, but they don't have sex for several months later. Sure. A lot of that has to do with fear. Again, because you may have had a tear or you you had a lot go on during delivery, so maybe you don't want any sort of penetration.</p>
+<p><span class="ts">[37:20]</span> But oftentimes those muscles are really tense after birth, so you might think the opposite. Yeah, I would not imagine that. Like really open and loose, but that seems to be the opposite. So that can cause a lot of pain. So that like that clenching feeling or that clenching of the muscles can cause pain with penetration.</p>
+<p><span class="ts">[37:38]</span> Interesting. And then that pain kind of sets off the cycle in your brain to expect pain and fear it more. And tense more, and then it's more painful. So it's like this cycle that we have to break, and that's where pelvic floor physical therapy is really helpful, and helping to break that cycle.</p>
+<p><span class="ts">[37:56]</span> So, in general, how are how do you see intercourse and pelvic health therapy related? So, the pelvic floor is really essential in sexual health. It has to be, again. Healthy, have good blood flow, have good lubrication to have a pleasurable experience.</p>
+<p><span class="ts">[38:15]</span> It's also involved in orgasm. So, if your pelvic floor is tense and not getting good blood flow and going through hormonal changes after when you're nursing, you're basically in a menopausal state. So your tissues are drier.</p>
+<p><span class="ts">[38:30]</span> So, I didn't thought of it. Think about that. Yeah. So there's a lot of reasons where pain could be uncomfortable postpartum. Okay. Yeah. A lot of women hear like, and I've heard this too, like your uterus is tipped or it's angled or something, and that can happen because of birth or just naturally.</p>
+<p><span class="ts">[38:49]</span> What is that? How does that influence your pelvic health? Yeah. So what we would see, what I see most is that your uterus is tipped back, like towards your spine a little bit more. Got it. And so again, that can have implications in fertility. Because the path to the uterus isn't as direct, you're right.</p>
+<p><span class="ts">[39:08]</span> But also it has an impact on your bowel health. So if the uterus is tipped back, it's pushing on the rectum, and so when you go to have a bowel movement, it's you could need to strain more, it could put more pressure, it could just be harder to have a bowel movement, you could be more constipated.</p>
+<p><span class="ts">[39:25]</span> Okay, so that's kind of the biggest thing that I'd see. Can you tip it the right way? Kind of, sort of, right? I haven't seen where it just like fully reverses, but we can again create more movement. What we don't want is a stuck organ.</p>
+<p><span class="ts">[39:40]</span> We want it to have some movement. Sure, maybe it's tipped back a little bit, but it's not causing all the problems that I just mentioned. It has some freedom to move. Okay. When you're pregnant, it does tip forward. So if you have a retroverted uterus and you get pregnant and you carry that. Pregnancy to term, like your uterus does come up and over the pelvic bone, and so that's kind of an opportunity for a reset.</p>
+<p><span class="ts">[40:01]</span> Oh, okay, interesting. So tell me now, like the longer game for those of us that are maybe a little bit further from childbearing years, what happens that you see in fifties and beyond that is super common that should be a trigger to come in and get some pelvic health support.</p>
+<p><span class="ts">[40:22]</span> It's really interesting because it all goes back to postpartum. Yeah, things that weren't addressed. Yeah, after you had a baby, and then you hit some of these hormonal milestones, perimenopause, menopause, and your pelvic floor tissues are so sensitive to that hormonal change that then it's really obvious and it's loud.</p>
+<p><span class="ts">[40:42]</span> So you're getting prolapse symptoms where it doesn't just feel like something's in your vagina. You might actually see or feel a bulge coming out of the vagina. Sex might become pain more painful again. You can have leakage that all of a sudden gets worse, or bowel changes that again are getting worse.</p>
+<p><span class="ts">[41:00]</span> It's like these little things that you've ignored that then are just rearing their ugly heads again, and they're actually like getting worse. So, are there things you can do for that? Yeah, absolutely. It's the same things that we would do postpartum, which is so funny. So it's reconnecting with your pelvis, it's reconnecting with your breath and your core.</p>
+<p><span class="ts">[41:18]</span> It's learning basic pelvic health education. You know, you should be pooping every day without straining. You should be going to the bathroom. You should be peeing every two to four hours. You shouldn't be straining on the toilet. You should stay hydrated.</p>
+<p><span class="ts">[41:35]</span> Don't drink too many bladder irritants, things like that. Just like really basic stuff that we're never taught. Right. So there's a lot of Tools and things that are marketed towards this later stage of life, where whether it's different machines or different kinds of devices, what are some things that you would recommend?</p>
+<p><span class="ts">[41:58]</span> You know, I don't know if there is some of them that are more effective than others, but what are some things that you would recommend for for women that are in that fifties and beyond stage that makes sense? That makes sense. Most practical. Yes. Well. I'm going to go back to everybody should have an assessment of their pelvic floor to determine their needs.</p>
+<p><span class="ts">[42:18]</span> Okay. So you should know if you tend towards a pelvic floor that's too tense or a pelvic floor that's underactive. Okay. Or somewhere in between. Like, what are your actual needs? And then from there, I think everybody should have a very high quality lubricant.</p>
+<p><span class="ts">[42:34]</span> I don't know if I can necessarily recommend a device unless it's indicated for your specific issue. Okay. So always have an assessment first, so you know what you're treating. That makes a lot of sense. Okay. So, and then for the high quality lubricant, what should people look for?</p>
+<p><span class="ts">[42:51]</span> You should look for either a water based lubricant or a silicone based lubricant. In those later years, silicone can actually be a little bit nicer. It just is like a little bit more longer lasting. Okay. But you want something that isn't going to offset the pH in the vagina too much.</p>
+<p><span class="ts">[43:07]</span> So you can look. This is getting really scientific, but you can look at like the osmolality and osmolarity both of the lubricant, and there are resources online to look at that. But brands like Good Clean Love is a really good brand.</p>
+<p><span class="ts">[43:23]</span> But most of the things you can buy at the drugstore aren't actually good for you. Okay, like KY, not a good choice. Okay, so do your research. Good to know. Okay. You have all of these resources here. What what would you what are some of the most common things that you see women doing wrong when it comes to their pelvic floor?</p>
+<p><span class="ts">[43:43]</span> Ignoring it. Ignoring it. Probably the biggest thing. Yeah, I would say ignoring it, letting those symptoms kind of take over. Okay. And then it's really not slowing down enough to recognize that the symptoms are an issue or to address them.</p>
+<p><span class="ts">[44:02]</span> So it's not necessarily like one thing that you're doing wrong. It's just not paying attention to your body, and that leads to other issues. Right. Do you treat men? We do treat men. You do. Okay. What are common issues that men have?</p>
+<p><span class="ts">[44:18]</span> Yeah. So, very similar concern when the pelvic floor muscles are too tense and not getting enough blood flow. So we see a lot of back pain. Tailbone pain, scrotal pain, so any like genital pain in men is usually the pelvic floor.</p>
+<p><span class="ts">[44:35]</span> And then if that's also paired with like some urinary symptoms, so it could be hesitancy where they like go to pee and it takes a long time, or like they can't get the stream started, or maybe it's after they void where they're having some post-void dribble is what they call it, is where you have a little bit of leakage after they're done peeing.</p>
+<p><span class="ts">[44:55]</span> Those are things that can easily be addressed with pelvic floor therapy. We see a lot of like tight hips, tight back. We do a lot of dry needling with our patients to help with that. And then the other population, male population that we see is post prostatectomy.</p>
+<p><span class="ts">[45:11]</span> Okay. So men who have prostate cancer and have the prostate removed. The nerves can be involved, and the muscles are definitely involved. So if they can learn how to contract their pelvic floor effectively and use those muscles, because they've never thought about it before, yeah, they can get that incontinence under control.</p>
+<p><span class="ts">[45:28]</span> Because almost everybody has incontinence after that surgery. Usually people recover, but a lot of men are still living with incontinence after they have that surgery, and so they can address it with pelvic floor therapy. Oh wow! Okay, and then what about you? You'd mention that there are you. Treat as young as like 15, 16.</p>
+<p><span class="ts">[45:45]</span> A lot of athletes. What happens with with student athletes? With student athletes, we see a lot of tension in those muscles. So the pelvic floor is really tense, and again, they're not breathing very properly or like breathing low enough. So then everything just kind of becomes locked in the middle.</p>
+<p><span class="ts">[46:03]</span> So then when they're doing high impact activities like let's say tumbling or gymnastics, when the impact comes down on the pelvic floor, the muscles can't close. And prevent leakage. Okay. Okay. So we need it to be like a trampoline. Like your pelvic floor should be able to accept some pressure and contract.</p>
+<p><span class="ts">[46:22]</span> It needs that movement. It can't just be like hitting a brick wall. That could be your logo, a little trampoline. Yeah, I like it. So if there's, and it's wild because this is such an important part of how your body functions. It's wild that, you know, when you started, you said no one really knew what pelvic health or pelvic floor therapy was.</p>
+<p><span class="ts">[46:41]</span> Yeah. If you could put a billboard up, what would your billboard say? Probably it's common, but you don't have to live with it. I love that. Or a common but treatable. That's really kind of the slogan for pelvic floor therapy because again, just like what we talked about, we've had generations of women just living with this or accepting it as normal and Often it's simple, like it's simple fixes that can address these concerns.</p>
+<p><span class="ts">[47:11]</span> Well, Marysa, this has been awesome. Thank you so much for entertaining all my my nosy questions. This is really helpful, though. Just I think for a lot of people of all ages, really to understand the the opportunities out there to to strengthen their pelvic floor, maybe even pay attention to when when it might be.</p>
+<p><span class="ts">[47:29]</span> You know, something might be wrong. So, tell us, how do people find you? Where can they find you? You can find us at our website, which is www.uprisepelvichealth.com, or online. We're on Instagram at Uprise Pelvic PT. All right, wonderful.</p>
+<p><span class="ts">[47:44]</span> And if you're watching on YouTube, click on the description. We'll link to Marysa and all of her resources there. So, we'll link to your website and all of your social media. Thank you so much for being on the show. This was a great conversation. Yeah, thank you. That's our show for today.</p>
+<p><span class="ts">[47:59]</span> If someone came to mind while you were listening, please send it to them. You never know when a little piece of information might change someone's life. Make sure to subscribe so you don't miss the next one as well. I'm Melissa Goodwin. Thank you so much for listening. And for now, the line is open.</p>
+</div>
+<div class="crisis"><p><strong>Before you change anything about your care</strong></p>
+<p>Dr. Marysa Warnhoff is a physical therapist. What she shares here is general education, not a plan for your body. Bleeding that tapered off and started again, or symptoms that get worse, are reasons to call your birth provider. Talk with your own provider before you start, stop or change anything, including exercise after birth.</p>
+<p><strong>If you are in crisis</strong>, call or text 988 in the United States. For treatment referrals, the SAMHSA national helpline is 1-800-662-4357, free and confidential, 24 hours a day.</p></div>
+<p class="disc">This episode is educational and informational only. It is not medical advice and it is not a substitute for evaluation, diagnosis, or treatment by a licensed provider.</p>
+</main>
+<aside>
+  <div class="prov-dark">
+    <div class="prov-tag">Featured Provider</div>
+    <div class="prov-h">Uprise Pelvic Health</div>
+    <p class="prov-p">Pelvic floor physical therapy before, during and after baby, plus fertility support, prenatal yoga and a free postpartum support group. 117 W 39th St, Sioux Falls.</p>
+    <a class="prov-btn" href="/directory/physical-therapy/uprise-pelvic-health">View the listing</a>
+  </div>
+  <div class="dir-card">
+    <div class="dir-h">Find a provider like Marysa</div>
+    <p class="dir-p">Every provider in the Dialed In Health directory has been on the show. Search by what you actually need.</p>
+    <a class="dir-btn" href="/the-directory">Search the Directory</a>
+  </div>
+  <div class="sb-card">
+    <div class="sb-eyebrow">Free Newsletter</div>
+    <div class="sb-h">Get new episodes</div>
+    <p class="sb-p">Health and wellness news, provider spotlights, and insights.</p>
+    <input type="email" class="email-in" placeholder="your@email.com">
+    <a href="https://dialedinhealth.kit.com/bc70e0bc47" target="_blank" rel="noopener" class="sb-btn">Subscribe Free</a>
+  </div>
+  <div class="sb-card">
+    <div class="sb-eyebrow">More Episodes</div>
+    <div class="sb-h">Keep listening</div>
+    <p class="sb-p">More than fifty conversations with the providers you can actually book.</p>
+    <a href="/podcast" class="sb-btn">All Episodes</a>
+  </div>
+  <div class="prov-dark">
+    <div class="prov-tag">Are you a provider?</div>
+    <div class="prov-h">One conversation. Months of people finding you.</div>
+    <p class="prov-p">Every guest gets an episode page, transcript, directory listing, and clips, built and distributed for you.</p>
+    <a href="https://dialedinhealth.kit.com/39b0bb5dc1" target="_blank" rel="noopener" class="prov-btn">Apply to Be a Guest &rarr;</a>
+  </div>
+</aside>
+</div>
+<script>
+(function(){
+  var f=document.querySelector('.vwrap iframe'); if(!f) return;
+  document.querySelectorAll('.chapters a[data-t]').forEach(function(a){
+    a.addEventListener('click',function(){
+      var t=parseInt(a.getAttribute('data-t'),10)||0;
+      try{
+        f.contentWindow.postMessage(JSON.stringify({event:'command',func:'seekTo',args:[t,true]}),'*');
+        f.contentWindow.postMessage(JSON.stringify({event:'command',func:'playVideo',args:[]}),'*');
+      }catch(err){}
+    });
+  });
+})();
+</script>
