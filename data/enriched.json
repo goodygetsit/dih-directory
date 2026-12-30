@@ -8457,8 +8457,8 @@
     "name": "Integrative Wellness",
     "slug": "integrative-wellness",
     "tier": "listed",
-    "category": "integrative-naturopathic",
-    "categoryName": "Integrative & Naturopathic Medicine",
+    "category": "mental-health",
+    "categoryName": "Mental Health & Counseling",
     "location": {
       "city": "Sioux Falls",
       "state": "SD",
@@ -8468,41 +8468,29 @@
     "google": {
       "rating": 5,
       "reviewCount": 0,
-      "description": "Integrative Wellness. specializing in Integrative / Holistic. in the Functional, Integrative & Naturopathic Medicine category. located at 5010 S Broadband Ln Ste 100, Sioux Falls, SD 57108. Phone: (605) 271-1348. Michelle; highly recommended by family"
+      "description": "Integrative Wellness: a Sioux Falls group of mental health therapists offering counseling. 5010 S Broadband Ln Ste 100, Sioux Falls, SD 57108. Phone: (605) 271-1348."
     },
     "practice": {
-      "description": "Integrative Wellness. specializing in Integrative / Holistic. in the Functional, Integrative & Naturopathic Medicine category. located at 5010 S Broadband Ln Ste 100, Sioux Falls, SD 57108. Phone: (605) 271-1348. Michelle; highly recommended by family",
+      "description": "Integrative Wellness: a Sioux Falls group of mental health therapists offering counseling. 5010 S Broadband Ln Ste 100, Sioux Falls, SD 57108. Phone: (605) 271-1348.",
       "newPatients": true,
       "about": [
-        "Integrative and naturopathic medicine combines the best of conventional and natural medicine, treating the whole person, body, mind, and spirit. Sioux Falls practitioners offer holistic approaches to health that address root causes.",
-        "Integrative Wellness is a integrative & naturopathic medicine provider serving the Sioux Falls, SD community. Located at 5010 S Broadband Ln Ste 100 in Sioux Falls, they offer convenient access for clients throughout the area. Clients can reach Integrative Wellness by phone at (605) 271-1348 to schedule appointments or learn more about available services.",
-        "Integrative Wellness specializes in Functional Medicine Practitioner, Functional Medicine, Chronic Fatigue, with additional expertise in Autoimmune Conditions, Hormonal Imbalance, Holistic Approach. These specializations reflect a focused approach to care that allows Integrative Wellness to deliver targeted, expert-level services to their clients. Each area of specialty represents dedicated training, clinical experience, and a commitment to staying current with the latest research and best practices in the field.",
-        "Integrative medicine modalities include acupuncture, herbal medicine, craniosacral therapy, naturopathic medicine, homeopathy, nutrition counseling, mind-body medicine, and energy healing practices.",
-        "Naturopathic doctors undergo rigorous medical training and can order labs, perform physical exams, prescribe certain medications, and create treatment plans that combine natural therapeutics with conventional medicine when appropriate.",
-        "A growing body of research supports integrative approaches for chronic pain, digestive disorders, anxiety, autoimmune conditions, and stress-related illness. These modalities often succeed where conventional treatments alone have fallen short.",
-        "When visiting Integrative Wellness for the first time, clients can expect a welcoming environment focused on understanding their individual health concerns and goals. Initial consultations typically include a thorough health history review, discussion of current symptoms and lifestyle factors, and development of a personalized care plan. Integrative Wellness prioritizes client education, ensuring you understand your options and feel confident in your treatment journey.",
-        "For information about insurance acceptance, scheduling, and appointment availability, prospective clients are encouraged to contact Integrative Wellness directly. Many integrative & naturopathic medicine providers in the Sioux Falls area accept a range of insurance plans, and some also offer flexible payment options, payment plans, or sliding scale fees to ensure care remains accessible to the community.",
-        "Conveniently located in Sioux Falls, SD, Integrative Wellness is accessible to clients throughout the Sioux Empire region. Sioux Falls has emerged as a leader in health and wellness in the Upper Midwest, with a diverse network of providers committed to evidence-based care and community wellness. Whether you live in central Sioux Falls, the growing southern suburbs, or the surrounding communities, Integrative Wellness offers convenient access to quality care.",
-        "When choosing a integrative & naturopathic medicine provider, it's important to find one that aligns with your values, needs, and health goals. Integrative Wellness has been included in the Dialed In Health Directory because they meet our standards for quality, professionalism, and community reputation. We encourage prospective clients to visit the provider's website, read reviews, ask questions, and schedule a consultation to determine if Integrative Wellness is the right fit for their individual needs."
+        "Integrative Wellness is a group of mental health professionals in Sioux Falls offering counseling and therapy."
       ]
     },
     "specialtyTags": [
-      "Functional Medicine Practitioner",
-      "Functional Medicine",
-      "Chronic Fatigue",
-      "Autoimmune Conditions",
-      "Hormonal Imbalance",
-      "Holistic Approach"
+      "Counseling",
+      "Therapy",
+      "Mental Health"
     ],
     "services": [],
     "provider": null,
     "episode": null,
     "contact": {
       "phone": "(605) 271-1348",
-      "website": null,
-      "profileUrl": "https://www.dialedin.health/directory/integrative-naturopathic/integrative-wellness"
+      "website": "https://www.integrativewellnesssd.com",
+      "profileUrl": "https://www.dialedin.health/directory/mental-health/integrative-wellness"
     },
-    "profileUrl": "https://www.dialedin.health/directory/integrative-naturopathic/integrative-wellness",
+    "profileUrl": "https://www.dialedin.health/directory/mental-health/integrative-wellness",
     "_enrichment": {
       "status": "matched",
       "source": "vgl-enriched_providers",
@@ -17011,7 +16999,7 @@
     }
   },
   "hormones-gone-wild": {
-    "name": "Hormones Gone Wild",
+    "name": "Renew Health & Wellness (Hormones Gone Wild)",
     "slug": "hormones-gone-wild",
     "tier": "listed",
     "category": "hormone-therapy",
@@ -17020,44 +17008,40 @@
       "city": "Sioux Falls",
       "state": "SD",
       "zip": "57108",
-      "virtual": false
+      "virtual": true
     },
     "google": {
       "rating": 5,
       "reviewCount": 8,
-      "description": "Hormones Gone Wild. specializing in Functional Hormone / Fertility. in the Performance, Optimization & Biohacking category. located at 2001 W Trevi Pl, Sioux Falls, SD 57108. Phone: (605) 261-6872. Dr. Jennifer Redmond; fertility + cancer; 8 reviews"
+      "description": "Renew Health & Wellness (Hormones Gone Wild): functional medicine and menopause care with Dr. Jennifer Redmond, CNP, DNP, MSCP, a Menopause Society Certified Practitioner. 6709 S Minnesota Ave Ste 205, Sioux Falls, SD 57108."
     },
     "practice": {
-      "description": "Hormones Gone Wild. specializing in Functional Hormone / Fertility. in the Performance, Optimization & Biohacking category. located at 2001 W Trevi Pl, Sioux Falls, SD 57108. Phone: (605) 261-6872. Dr. Jennifer Redmond; fertility + cancer; 8 reviews",
+      "description": "Renew Health & Wellness (Hormones Gone Wild): functional medicine and menopause care with Dr. Jennifer Redmond, CNP, DNP, MSCP, a Menopause Society Certified Practitioner. 6709 S Minnesota Ave Ste 205, Sioux Falls, SD 57108.",
       "newPatients": true,
       "about": [
-        "Hormone therapy and optimization addresses imbalances in the endocrine system that affect energy, mood, metabolism, sexual health, and overall vitality. Sioux Falls providers offer evidence-based hormone management for men and women.",
-        "Hormones Gone Wild is a hormone therapy & optimization provider serving the Sioux Falls, SD community. Located at 2520 S Lorraine Pl in Sioux Falls, they offer convenient access for clients throughout the area.",
-        "Hormones Gone Wild specializes in Hormone Specialist, Hormone Therapy, Hormonal Imbalance, with additional expertise in Infertility, Cancer Support, Fertility Support. These specializations reflect a focused approach to care that allows Hormones Gone Wild to deliver targeted, expert-level services to their clients. Each area of specialty represents dedicated training, clinical experience, and a commitment to staying current with the latest research and best practices in the field.",
-        "Hormone therapy services include bioidentical hormone replacement (BHRT), testosterone optimization, thyroid management, peptide therapy, growth hormone optimization, and comprehensive endocrine lab testing.",
-        "Modern hormone optimization uses pellet therapy, topical creams, injections, and oral formulations tailored to individual lab results, symptoms, and health goals, with regular monitoring to ensure optimal outcomes.",
-        "Hormone levels naturally decline with age, and imbalances can begin as early as the 30s. Symptoms like fatigue, weight gain, brain fog, low libido, and mood changes are often dismissed but can be effectively treated with proper hormone management.",
-        "When visiting Hormones Gone Wild for the first time, clients can expect a welcoming environment focused on understanding their individual health concerns and goals. Initial consultations typically include a thorough health history review, discussion of current symptoms and lifestyle factors, and development of a personalized care plan. Hormones Gone Wild prioritizes client education, ensuring you understand your options and feel confident in your treatment journey.",
-        "For information about insurance acceptance, scheduling, and appointment availability, prospective clients are encouraged to contact Hormones Gone Wild directly. Many hormone therapy & optimization providers in the Sioux Falls area accept a range of insurance plans, and some also offer flexible payment options, payment plans, or sliding scale fees to ensure care remains accessible to the community.",
-        "Hormones Gone Wild maintains an impressive 5-star Google rating with 8 reviews, reflecting a dedication to quality service and positive client outcomes. Community members consistently praise the care and attention they receive.",
-        "Located in Sioux Falls, SD, Hormones Gone Wild is part of a growing healthcare and wellness community dedicated to serving the Sioux Empire region. The greater Sioux Falls area has seen significant growth in health and wellness services, reflecting a community-wide commitment to preventive care, holistic health, and client-centered medicine. Residents throughout Sioux Falls, Brandon, Hartford, Tea, Harrisburg, and the surrounding communities benefit from convenient access to quality providers like Hormones Gone Wild.",
-        "When choosing a hormone therapy & optimization provider, it's important to find one that aligns with your values, needs, and health goals. Hormones Gone Wild has been included in the Dialed In Health Directory because they meet our standards for quality, professionalism, and community reputation. We encourage prospective clients to visit the provider's website, read reviews, ask questions, and schedule a consultation to determine if Hormones Gone Wild is the right fit for their individual needs."
+        "Renew Health & Wellness is the Sioux Falls functional medicine practice of Dr. Jennifer Redmond, CNP, DNP, MSCP. She is a Menopause Society Certified Practitioner, and Hormones Gone Wild is her menopause education series.",
+        "Care covers menopause and perimenopause, women's hormones, PCOS, thyroid, fertility, medical weight loss including GLP-1, peptides, IV hydration and men's hormone care.",
+        "Telehealth visits are available for people in South Dakota, North Dakota, Nebraska, Iowa, Montana, Minnesota and Wyoming.",
+        "The practice does not bill insurance. HSA and FSA cards are accepted."
       ]
     },
     "specialtyTags": [
-      "Hormone Specialist",
-      "Hormone Therapy",
-      "Hormonal Imbalance",
-      "Infertility",
-      "Cancer Support",
-      "Fertility Support"
+      "Menopause",
+      "Perimenopause",
+      "Women's Hormones",
+      "Thyroid",
+      "PCOS",
+      "Fertility",
+      "Weight Loss",
+      "Peptides",
+      "Men's Hormones"
     ],
     "services": [],
     "provider": null,
     "episode": null,
     "contact": {
       "phone": "(605) 261-6872",
-      "website": null,
+      "website": "https://renewhealthsd.com",
       "profileUrl": "https://www.dialedin.health/directory/hormone-therapy/hormones-gone-wild"
     },
     "profileUrl": "https://www.dialedin.health/directory/hormone-therapy/hormones-gone-wild",
